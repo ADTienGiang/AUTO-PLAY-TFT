@@ -1,0 +1,4445 @@
+[
+  {
+    "title": "Jax Vệ Sĩ",
+    "champs": [
+      "jax",
+      "ksante",
+      "kennen",
+      "leona",
+      "lillia",
+      "nasus",
+      "seraphine",
+      "vi"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#4.18",
+    "avg_num": 4.1815,
+    "count": 117393,
+    "is_trending": true,
+    "pick_change": 0.04148209191100904,
+    "items": {
+      "seraphine": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "jax": [
+        "Bloodthirster",
+        "SpearOfShojin",
+        "TitansResolve"
+      ],
+      "nasus": [
+        "Crownguard",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "ksante": [
+        "Component_TearOfTheGoddess"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430010",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Jax"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Kennen"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Lillia"
+      },
+      {
+        "name": "Nasus"
+      },
+      {
+        "name": "Seraphine"
+      },
+      {
+        "name": "Vi"
+      }
+    ]
+  },
+  {
+    "title": "Ashe Dũng Sĩ",
+    "champs": [
+      "annie",
+      "ashe",
+      "lulu",
+      "syndra",
+      "taric",
+      "yorick",
+      "zac",
+      "ziggs"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#4.23",
+    "avg_num": 4.2301,
+    "count": 51617,
+    "is_trending": true,
+    "pick_change": 0.01921643731263891,
+    "items": {
+      "annie": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "GargoyleStoneplate"
+      ],
+      "ashe": [
+        "Deathblade",
+        "InfinityEdge",
+        "LastWhisper"
+      ],
+      "lulu": [
+        "RabadonsDeathcap",
+        "SpearOfShojin",
+        "SpearOfShojin"
+      ],
+      "taric": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430015",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Ashe"
+      },
+      {
+        "name": "Lulu"
+      },
+      {
+        "name": "Syndra"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Yorick"
+      },
+      {
+        "name": "Zac"
+      },
+      {
+        "name": "Ziggs"
+      }
+    ]
+  },
+  {
+    "title": "Kayle Tốc Kích",
+    "champs": [
+      "bard",
+      "galio",
+      "kayle",
+      "locke",
+      "mel",
+      "olaf",
+      "smeech",
+      "swain",
+      "yorick"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.25",
+    "avg_num": 4.2485,
+    "count": 118290,
+    "is_trending": true,
+    "pick_change": 0.03877520869368498,
+    "items": {
+      "kayle": [
+        "GuinsoosRageblade",
+        "JeweledGauntlet",
+        "StrikersFlail"
+      ],
+      "yorick": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "mel": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "locke": [
+        "EdgeOfNight",
+        "JeweledGauntlet",
+        "StrikersFlail"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430008",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Bard"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Kayle"
+      },
+      {
+        "name": "Locke"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Smeech"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Yorick"
+      }
+    ]
+  },
+  {
+    "title": "Aurora Ngoại Đạo",
+    "champs": [
+      "alistar",
+      "aurora",
+      "bard",
+      "galio",
+      "locke",
+      "mel",
+      "pyke",
+      "swain"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.38",
+    "avg_num": 4.3763,
+    "count": 91550,
+    "is_trending": true,
+    "pick_change": 0.017604787347890234,
+    "items": {
+      "alistar": [
+        "ProtectorsVow",
+        "ProtectorsVow",
+        "ProtectorsVow"
+      ],
+      "aurora": [
+        "JeweledGauntlet",
+        "SpearOfShojin",
+        "StrikersFlail"
+      ],
+      "mel": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "locke": [
+        "EdgeOfNight",
+        "HandOfJustice",
+        "JeweledGauntlet"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430044",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Alistar"
+      },
+      {
+        "name": "Aurora"
+      },
+      {
+        "name": "Bard"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Locke"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Pyke"
+      },
+      {
+        "name": "Swain"
+      }
+    ]
+  },
+  {
+    "title": "Thresh Cổ Điển",
+    "champs": [
+      "galio",
+      "jhin",
+      "ksante",
+      "lucian",
+      "mel",
+      "nasus",
+      "smeech",
+      "thresh",
+      "vladimir"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.33",
+    "avg_num": 4.3305,
+    "count": 159034,
+    "is_trending": false,
+    "pick_change": -0.004133284808336468,
+    "items": {
+      "jhin": [
+        "InfinityEdge",
+        "LastWhisper",
+        "Mosher19_Emblem"
+      ],
+      "vladimir": [
+        "BlueBuff",
+        "Morellonomicon",
+        "Mosher19_Emblem"
+      ],
+      "thresh": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "SpiritVisage"
+      ],
+      "mel": [
+        "RedBuff",
+        "SpearOfShojin",
+        "VoidStaff"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430000",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Jhin"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Lucian"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Nasus"
+      },
+      {
+        "name": "Smeech"
+      },
+      {
+        "name": "Thresh"
+      },
+      {
+        "name": "Vladimir"
+      }
+    ]
+  },
+  {
+    "title": "Qiyana Ngoại Đạo",
+    "champs": [
+      "ekko",
+      "evelynn",
+      "gragas",
+      "graves",
+      "ksante",
+      "kennen",
+      "qiyana"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#4.33",
+    "avg_num": 4.3325,
+    "count": 70806,
+    "is_trending": false,
+    "pick_change": -0.001674611141376299,
+    "items": {
+      "evelynn": [
+        "NashorsTooth",
+        "RabadonsDeathcap",
+        "StrikersFlail"
+      ],
+      "qiyana": [
+        "EdgeOfNight",
+        "HandOfJustice",
+        "HandOfJustice"
+      ],
+      "gragas": [
+        "Evenshroud",
+        "IonicSpark",
+        "SunfireCape"
+      ],
+      "ekko": [
+        "Evenshroud",
+        "IonicSpark",
+        "SunfireCape"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430037",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ekko"
+      },
+      {
+        "name": "Evelynn"
+      },
+      {
+        "name": "Gragas"
+      },
+      {
+        "name": "Graves"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Kennen"
+      },
+      {
+        "name": "Qiyana"
+      }
+    ]
+  },
+  {
+    "title": "Sett Heartsteel",
+    "champs": [
+      "alune",
+      "aphelios",
+      "ezreal",
+      "ksante",
+      "kayn",
+      "leona",
+      "sett",
+      "yone"
+    ],
+    "play_style": "lvl 5",
+    "avg_place": "#4.40",
+    "avg_num": 4.3988,
+    "count": 3215,
+    "is_trending": false,
+    "pick_change": -3.9134488679514736e-05,
+    "items": {
+      "sett": [
+        "HandOfJustice",
+        "InfinityEdge",
+        "StrikersFlail"
+      ],
+      "aphelios": [
+        "GuinsoosRageblade",
+        "InfinityEdge",
+        "KrakensFury"
+      ],
+      "leona": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "WarmogsArmor"
+      ],
+      "ksante": [
+        "Crownguard",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430023",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Alune"
+      },
+      {
+        "name": "Aphelios"
+      },
+      {
+        "name": "Ezreal"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Kayn"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Sett"
+      },
+      {
+        "name": "Yone"
+      }
+    ]
+  },
+  {
+    "title": "Vayne Dũng Sĩ",
+    "champs": [
+      "gnar",
+      "graves",
+      "olaf",
+      "pyke",
+      "taric",
+      "twistedfate",
+      "vayne",
+      "yorick",
+      "zac"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.40",
+    "avg_num": 4.4038,
+    "count": 143916,
+    "is_trending": false,
+    "pick_change": -0.01912193175810671,
+    "items": {
+      "vayne": [
+        "GuinsoosRageblade",
+        "KrakensFury",
+        "LastWhisper"
+      ],
+      "zac": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "graves": [
+        "HandOfJustice",
+        "SteraksGage",
+        "StrikersFlail"
+      ],
+      "pyke": [
+        "EdgeOfNight",
+        "HandOfJustice",
+        "InfinityEdge"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430002",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Gnar"
+      },
+      {
+        "name": "Graves"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Pyke"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Twistedfate"
+      },
+      {
+        "name": "Vayne"
+      },
+      {
+        "name": "Yorick"
+      },
+      {
+        "name": "Zac"
+      }
+    ]
+  },
+  {
+    "title": "Kennen Vệ Sĩ",
+    "champs": [
+      "ekko",
+      "jax",
+      "ksante",
+      "kennen",
+      "leona",
+      "lillia",
+      "nasus",
+      "yasuo"
+    ],
+    "play_style": "lvl 5",
+    "avg_place": "#4.41",
+    "avg_num": 4.4096,
+    "count": 3174,
+    "is_trending": false,
+    "pick_change": 0.00022096544140573276,
+    "items": {
+      "kennen": [
+        "HextechGunblade",
+        "JeweledGauntlet",
+        "StrikersFlail"
+      ],
+      "jax": [
+        "Bloodthirster",
+        "SpearOfShojin",
+        "TitansResolve"
+      ],
+      "nasus": [
+        "Crownguard",
+        "IonicSpark",
+        "SpiritVisage"
+      ],
+      "seraphine": [
+        "BlueBuff",
+        "Morellonomicon",
+        "VoidStaff"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430035",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ekko"
+      },
+      {
+        "name": "Jax"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Kennen"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Lillia"
+      },
+      {
+        "name": "Nasus"
+      },
+      {
+        "name": "Yasuo"
+      }
+    ]
+  },
+  {
+    "title": "Renekton Tốc Kích",
+    "champs": [
+      "ashe",
+      "bard",
+      "galio",
+      "jax",
+      "ksante",
+      "renekton",
+      "vi",
+      "zac"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#4.45",
+    "avg_num": 4.4499,
+    "count": 7409,
+    "is_trending": false,
+    "pick_change": -0.003027709136775987,
+    "items": {
+      "ashe": [
+        "Deathblade",
+        "KrakensFury",
+        "LastWhisper"
+      ],
+      "renekton": [
+        "InfinityEdge",
+        "SteraksGage",
+        "StrikersFlail"
+      ],
+      "ksante": [
+        "Crownguard",
+        "Evenshroud",
+        "GargoyleStoneplate"
+      ],
+      "bard": [
+        "RedBuff"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430003",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ashe"
+      },
+      {
+        "name": "Bard"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Jax"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Renekton"
+      },
+      {
+        "name": "Vi"
+      },
+      {
+        "name": "Zac"
+      }
+    ]
+  },
+  {
+    "title": "Mordekaiser Pentakill",
+    "champs": [
+      "gnar",
+      "karthus",
+      "kayle",
+      "locke",
+      "mordekaiser",
+      "olaf",
+      "swain",
+      "viego",
+      "yorick"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.45",
+    "avg_num": 4.45,
+    "count": 40544,
+    "is_trending": false,
+    "pick_change": 0.010549420459830478,
+    "items": {
+      "mordekaiser": [
+        "Bloodthirster",
+        "EdgeOfNight",
+        "GuinsoosRageblade"
+      ],
+      "kayle": [
+        "JeweledGauntlet",
+        "RedBuff",
+        "VoidStaff"
+      ],
+      "yorick": [
+        "Frontman19_Emblem",
+        "GargoyleStoneplate",
+        "WarmogsArmor"
+      ],
+      "locke": [
+        "HandOfJustice",
+        "JeweledGauntlet",
+        "Pentakill19_Emblem"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430025",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Gnar"
+      },
+      {
+        "name": "Karthus"
+      },
+      {
+        "name": "Kayle"
+      },
+      {
+        "name": "Locke"
+      },
+      {
+        "name": "Mordekaiser"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Viego"
+      },
+      {
+        "name": "Yorick"
+      }
+    ]
+  },
+  {
+    "title": "Viego Đồ Tể",
+    "champs": [
+      "amumu",
+      "briar",
+      "camille",
+      "kayn",
+      "viego",
+      "yasuo",
+      "yone"
+    ],
+    "play_style": "lvl 7",
+    "avg_place": "#4.47",
+    "avg_num": 4.4733,
+    "count": 25515,
+    "is_trending": false,
+    "pick_change": -0.0021474348977385174,
+    "items": {
+      "viego": [
+        "HandOfJustice",
+        "InfinityEdge",
+        "StrikersFlail"
+      ],
+      "briar": [
+        "Deathblade",
+        "SteraksGage",
+        "TitansResolve"
+      ],
+      "amumu": [
+        "GargoyleStoneplate",
+        "ProtectorsVow",
+        "SpiritVisage"
+      ],
+      "yasuo": [
+        "Bloodthirster",
+        "SteraksGage",
+        "TitansResolve"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430004",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Amumu"
+      },
+      {
+        "name": "Briar"
+      },
+      {
+        "name": "Camille"
+      },
+      {
+        "name": "Kayn"
+      },
+      {
+        "name": "Viego"
+      },
+      {
+        "name": "Yasuo"
+      },
+      {
+        "name": "Yone"
+      }
+    ]
+  },
+  {
+    "title": "Ahri Biên Đạo",
+    "champs": [
+      "ahri",
+      "alune",
+      "garen",
+      "ksante",
+      "leona",
+      "malzahar",
+      "viego",
+      "yone"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.48",
+    "avg_num": 4.4771,
+    "count": 136699,
+    "is_trending": false,
+    "pick_change": -0.05780978613564987,
+    "items": {
+      "ahri": [
+        "JeweledGauntlet",
+        "SpearOfShojin",
+        "StrikersFlail"
+      ],
+      "garen": [
+        "GargoyleStoneplate",
+        "SteraksGage",
+        "SteraksGage"
+      ],
+      "alune": [
+        "BlueBuff",
+        "Morellonomicon",
+        "VoidStaff"
+      ],
+      "leona": [
+        "Crownguard",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430001",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ahri"
+      },
+      {
+        "name": "Alune"
+      },
+      {
+        "name": "Garen"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Malzahar"
+      },
+      {
+        "name": "Viego"
+      },
+      {
+        "name": "Yone"
+      }
+    ]
+  },
+  {
+    "title": "Kobuko Hyperpop",
+    "champs": [
+      "garen",
+      "kobuko",
+      "lulu",
+      "seraphine",
+      "swain",
+      "teemo",
+      "tristana",
+      "ziggs"
+    ],
+    "play_style": "lvl 5",
+    "avg_place": "#4.48",
+    "avg_num": 4.478,
+    "count": 60376,
+    "is_trending": false,
+    "pick_change": -0.0028092187314925146,
+    "items": {
+      "seraphine": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "kobuko": [
+        "GargoyleStoneplate",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "teemo": [
+        "JeweledGauntlet",
+        "SpearOfShojin",
+        "StrikersFlail"
+      ],
+      "ziggs": [
+        "GiantSlayer",
+        "GuinsoosRageblade",
+        "RabadonsDeathcap"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430012",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Garen"
+      },
+      {
+        "name": "Kobuko"
+      },
+      {
+        "name": "Lulu"
+      },
+      {
+        "name": "Seraphine"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Teemo"
+      },
+      {
+        "name": "Tristana"
+      },
+      {
+        "name": "Ziggs"
+      }
+    ]
+  },
+  {
+    "title": "Draven Xạ Thuật Sư",
+    "champs": [
+      "braum",
+      "draven",
+      "gnar",
+      "gragas",
+      "kaisa",
+      "olaf",
+      "yorick"
+    ],
+    "play_style": "lvl 7",
+    "avg_place": "#4.49",
+    "avg_num": 4.4889,
+    "count": 36407,
+    "is_trending": false,
+    "pick_change": 0.012296214201077526,
+    "items": {
+      "draven": [
+        "Deathblade",
+        "InfinityEdge",
+        "SpearOfShojin"
+      ],
+      "braum": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "kaisa": [
+        "GuinsoosRageblade",
+        "KrakensFury",
+        "LastWhisper"
+      ],
+      "twistedfate": [
+        "RedBuff"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430026",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Draven"
+      },
+      {
+        "name": "Gnar"
+      },
+      {
+        "name": "Gragas"
+      },
+      {
+        "name": "Kaisa"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Yorick"
+      }
+    ]
+  },
+  {
+    "title": "Draven Illbeats",
+    "champs": [
+      "braum",
+      "draven",
+      "illaoi",
+      "kaisa",
+      "olaf",
+      "swain",
+      "vayne"
+    ],
+    "play_style": "lvl 7",
+    "avg_place": "#4.50",
+    "avg_num": 4.501,
+    "count": 24774,
+    "is_trending": false,
+    "pick_change": 0.011444471770204079,
+    "items": {
+      "draven": [
+        "InfinityEdge",
+        "SpearOfShojin",
+        "StrikersFlail"
+      ],
+      "braum": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "kaisa": [
+        "GuinsoosRageblade",
+        "KrakensFury",
+        "LastWhisper"
+      ],
+      "illaoi": [
+        "ProtectorsVow",
+        "ProtectorsVow",
+        "ProtectorsVow"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430032",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Draven"
+      },
+      {
+        "name": "Illaoi"
+      },
+      {
+        "name": "Kaisa"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Vayne"
+      }
+    ]
+  },
+  {
+    "title": "Vayne Xạ Thuật Sư",
+    "champs": [
+      "braum",
+      "draven",
+      "gnar",
+      "olaf",
+      "pyke",
+      "twistedfate",
+      "vayne",
+      "yorick",
+      "zac"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.51",
+    "avg_num": 4.5111,
+    "count": 20990,
+    "is_trending": false,
+    "pick_change": -0.010908583072813243,
+    "items": {
+      "vayne": [
+        "Deathblade",
+        "Deathblade",
+        "GuinsoosRageblade"
+      ],
+      "zac": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "twistedfate": [
+        "GiantSlayer",
+        "GuinsoosRageblade",
+        "VoidStaff"
+      ],
+      "yorick": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430005",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Draven"
+      },
+      {
+        "name": "Gnar"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Pyke"
+      },
+      {
+        "name": "Twistedfate"
+      },
+      {
+        "name": "Vayne"
+      },
+      {
+        "name": "Yorick"
+      },
+      {
+        "name": "Zac"
+      }
+    ]
+  },
+  {
+    "title": "Jinx Jazz",
+    "champs": [
+      "annie",
+      "braum",
+      "galio",
+      "jinx",
+      "lucian",
+      "mel",
+      "shyvana",
+      "smeech",
+      "yuumi"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.51",
+    "avg_num": 4.5112,
+    "count": 60026,
+    "is_trending": false,
+    "pick_change": -0.02884250599751434,
+    "items": {
+      "jinx": [
+        "GuinsoosRageblade",
+        "InfinityEdge",
+        "Mosher19_Emblem"
+      ],
+      "shyvana": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "yuumi": [
+        "JeweledGauntlet",
+        "RabadonsDeathcap",
+        "SpearOfShojin"
+      ],
+      "mel": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430007",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Jinx"
+      },
+      {
+        "name": "Lucian"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Shyvana"
+      },
+      {
+        "name": "Smeech"
+      },
+      {
+        "name": "Yuumi"
+      }
+    ]
+  },
+  {
+    "title": "Jinx Ionic Spark",
+    "champs": [
+      "annie",
+      "aurora",
+      "elise",
+      "gwen",
+      "jinx",
+      "leona",
+      "missfortune",
+      "shyvana",
+      "tibbers"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#4.53",
+    "avg_num": 4.5268,
+    "count": 47682,
+    "is_trending": false,
+    "pick_change": 0.012458445589404659,
+    "items": {
+      "jinx": [
+        "GuinsoosRageblade",
+        "InfinityEdge",
+        "StrikersFlail"
+      ],
+      "shyvana": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "gwen": [
+        "HandOfJustice",
+        "JeweledGauntlet",
+        "NashorsTooth"
+      ],
+      "aurora": [
+        "BlueBuff",
+        "Morellonomicon",
+        "VoidStaff"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430028",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Aurora"
+      },
+      {
+        "name": "Elise"
+      },
+      {
+        "name": "Gwen"
+      },
+      {
+        "name": "Jinx"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Missfortune"
+      },
+      {
+        "name": "Shyvana"
+      },
+      {
+        "name": "Tibbers"
+      }
+    ]
+  },
+  {
+    "title": "Elise Ionic Spark",
+    "champs": [
+      "annie",
+      "aurora",
+      "elise",
+      "gwen",
+      "jinx",
+      "shyvana",
+      "swain",
+      "tibbers"
+    ],
+    "play_style": "lvl 5",
+    "avg_place": "#4.54",
+    "avg_num": 4.5362,
+    "count": 1632,
+    "is_trending": false,
+    "pick_change": -1.360844603304017e-05,
+    "items": {
+      "elise": [
+        "HandOfJustice",
+        "IonicSpark",
+        "JeweledGauntlet"
+      ],
+      "shyvana": [
+        "GargoyleStoneplate",
+        "IonicSpark",
+        "WarmogsArmor"
+      ],
+      "gwen": [
+        "JeweledGauntlet",
+        "Morellonomicon",
+        "VoidStaff"
+      ],
+      "jinx": [
+        "GuinsoosRageblade",
+        "InfinityEdge",
+        "KrakensFury"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430016",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Aurora"
+      },
+      {
+        "name": "Elise"
+      },
+      {
+        "name": "Gwen"
+      },
+      {
+        "name": "Jinx"
+      },
+      {
+        "name": "Shyvana"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Tibbers"
+      }
+    ]
+  },
+  {
+    "title": "Xayah Cổ Phong",
+    "champs": [
+      "alune",
+      "drmundo",
+      "janna",
+      "ksante",
+      "leesin",
+      "leona",
+      "missfortune",
+      "ngkhng",
+      "xayah"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#4.58",
+    "avg_num": 4.5846,
+    "count": 36939,
+    "is_trending": false,
+    "pick_change": 0.006969965383923658,
+    "items": {
+      "xayah": [
+        "Heavenscale19_HeavenlyPrayer",
+        "InfinityEdge",
+        "SpearOfShojin"
+      ],
+      "ngkhng": [
+        "GargoyleStoneplate",
+        "Heavenscale19_HeavenlyPrayer",
+        "SpiritVisage"
+      ],
+      "leesin": [
+        "Bloodthirster",
+        "Heavenscale19_HeavenlyPrayer",
+        "SteraksGage"
+      ],
+      "janna": [
+        "AdaptiveHelm",
+        "Heavenscale19_HeavenlyPrayer",
+        "Morellonomicon"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430022",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Alune"
+      },
+      {
+        "name": "Drmundo"
+      },
+      {
+        "name": "Janna"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Leesin"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Missfortune"
+      },
+      {
+        "name": "Ngkhng"
+      },
+      {
+        "name": "Xayah"
+      }
+    ]
+  },
+  {
+    "title": "Garen Ahri Biên Đạo",
+    "champs": [
+      "ahri",
+      "drmundo",
+      "galio",
+      "garen",
+      "ksante",
+      "leona",
+      "mel",
+      "smeech",
+      "swain"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.60",
+    "avg_num": 4.6035,
+    "count": 35570,
+    "is_trending": false,
+    "pick_change": -0.0014588747453587562,
+    "items": {
+      "ahri": [
+        "JeweledGauntlet",
+        "Mosher19_Emblem",
+        "SpearOfShojin"
+      ],
+      "garen": [
+        "GargoyleStoneplate",
+        "SteraksGage",
+        "SteraksGage"
+      ],
+      "mel": [
+        "Morellonomicon",
+        "Mosher19_Emblem",
+        "VoidStaff"
+      ],
+      "leona": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430024",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ahri"
+      },
+      {
+        "name": "Drmundo"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Garen"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Smeech"
+      },
+      {
+        "name": "Swain"
+      }
+    ]
+  },
+  {
+    "title": "Zac Beach Pop",
+    "champs": [
+      "graves",
+      "illaoi",
+      "pyke",
+      "renekton",
+      "taliyah",
+      "taric",
+      "yuumi",
+      "zac",
+      "zoe"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.61",
+    "avg_num": 4.6143,
+    "count": 26835,
+    "is_trending": false,
+    "pick_change": -0.004785214426106793,
+    "items": {
+      "zac": [
+        "Frontman19_Emblem",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "taliyah": [
+        "BlueBuff",
+        "JeweledGauntlet",
+        "RabadonsDeathcap"
+      ],
+      "yuumi": [
+        "Morellonomicon",
+        "Oceansong19_Emblem",
+        "VoidStaff"
+      ],
+      "graves": [
+        "HandOfJustice",
+        "Juggernaut19_Emblem",
+        "SteraksGage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430009",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Graves"
+      },
+      {
+        "name": "Illaoi"
+      },
+      {
+        "name": "Pyke"
+      },
+      {
+        "name": "Renekton"
+      },
+      {
+        "name": "Taliyah"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Yuumi"
+      },
+      {
+        "name": "Zac"
+      },
+      {
+        "name": "Zoe"
+      }
+    ]
+  },
+  {
+    "title": "Annie Ionic Spark",
+    "champs": [
+      "annie",
+      "aurora",
+      "elise",
+      "gwen",
+      "ksante",
+      "lux",
+      "shyvana",
+      "tibbers"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#4.62",
+    "avg_num": 4.6167,
+    "count": 4373,
+    "is_trending": false,
+    "pick_change": 0.0004188135351128391,
+    "items": {
+      "annie": [
+        "JeweledGauntlet",
+        "SpearOfShojin",
+        "StrikersFlail"
+      ],
+      "tibbers": [
+        "Frontman19_Emblem",
+        "GargoyleStoneplate",
+        "WarmogsArmor"
+      ],
+      "gwen": [
+        "BlueBuff",
+        "Morellonomicon",
+        "VoidStaff"
+      ],
+      "shyvana": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430017",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Aurora"
+      },
+      {
+        "name": "Elise"
+      },
+      {
+        "name": "Gwen"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Lux"
+      },
+      {
+        "name": "Shyvana"
+      },
+      {
+        "name": "Tibbers"
+      }
+    ]
+  },
+  {
+    "title": "Lillia K/DA",
+    "champs": [
+      "akalikda",
+      "ekko",
+      "evelynn",
+      "gragas",
+      "leona",
+      "lillia",
+      "neeko",
+      "seraphine"
+    ],
+    "play_style": "lvl 5",
+    "avg_place": "#4.62",
+    "avg_num": 4.6228,
+    "count": 2182,
+    "is_trending": false,
+    "pick_change": 0.00018597982771054113,
+    "items": {
+      "lillia": [
+        "Bloodthirster",
+        "SpearOfShojin",
+        "TitansResolve"
+      ],
+      "seraphine": [
+        "KDA19_Emblem",
+        "Morellonomicon",
+        "VoidStaff"
+      ],
+      "gragas": [
+        "GargoyleStoneplate",
+        "WarmogsArmor",
+        "WarmogsArmor"
+      ],
+      "neeko": [
+        "BlueBuff",
+        "JeweledGauntlet",
+        "StrikersFlail"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430019",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Akalikda"
+      },
+      {
+        "name": "Ekko"
+      },
+      {
+        "name": "Evelynn"
+      },
+      {
+        "name": "Gragas"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Lillia"
+      },
+      {
+        "name": "Neeko"
+      },
+      {
+        "name": "Seraphine"
+      }
+    ]
+  },
+  {
+    "title": "Graves Ngoại Đạo",
+    "champs": [
+      "aurora",
+      "evelynn",
+      "graves",
+      "pyke",
+      "samira",
+      "taric",
+      "yorick",
+      "zac"
+    ],
+    "play_style": "Standard",
+    "avg_place": "#4.63",
+    "avg_num": 4.6272,
+    "count": 6454,
+    "is_trending": false,
+    "pick_change": -0.0017463378583049407,
+    "items": {
+      "graves": [
+        "Deathblade",
+        "HandOfJustice",
+        "SteraksGage"
+      ],
+      "aurora": [
+        "Morellonomicon",
+        "NashorsTooth",
+        "VoidStaff"
+      ],
+      "qiyana": [
+        "Deathblade",
+        "EdgeOfNight",
+        "HandOfJustice"
+      ],
+      "zac": [
+        "Evenshroud",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430033",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Aurora"
+      },
+      {
+        "name": "Evelynn"
+      },
+      {
+        "name": "Graves"
+      },
+      {
+        "name": "Pyke"
+      },
+      {
+        "name": "Samira"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Yorick"
+      },
+      {
+        "name": "Zac"
+      }
+    ]
+  },
+  {
+    "title": "Malzahar Phi Thường",
+    "champs": [
+      "alune",
+      "amumu",
+      "braum",
+      "ekko",
+      "lux",
+      "malzahar",
+      "neeko"
+    ],
+    "play_style": "lvl 7",
+    "avg_place": "#4.63",
+    "avg_num": 4.6317,
+    "count": 26177,
+    "is_trending": false,
+    "pick_change": 0.0005824125722662925,
+    "items": {
+      "malzahar": [
+        "JeweledGauntlet",
+        "RabadonsDeathcap",
+        "StrikersFlail"
+      ],
+      "amumu": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "TFT_Emblem_CHANGEME"
+      ],
+      "alune": [
+        "HextechGunblade",
+        "Morellonomicon",
+        "VoidStaff"
+      ],
+      "ekko": [
+        "GargoyleStoneplate",
+        "SteadfastHeart",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430011",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Alune"
+      },
+      {
+        "name": "Amumu"
+      },
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Ekko"
+      },
+      {
+        "name": "Lux"
+      },
+      {
+        "name": "Malzahar"
+      },
+      {
+        "name": "Neeko"
+      }
+    ]
+  },
+  {
+    "title": "Yasuo True Damage",
+    "champs": [
+      "akali",
+      "drmundo",
+      "ekko",
+      "kennen",
+      "leona",
+      "missfortune",
+      "senna",
+      "yasuo",
+      "yone"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.66",
+    "avg_num": 4.6552,
+    "count": 8382,
+    "is_trending": false,
+    "pick_change": -0.0005057885158215054,
+    "items": {
+      "yasuo": [
+        "Bloodthirster",
+        "Hitmaker19_Emblem",
+        "SteraksGage"
+      ],
+      "senna": [
+        "InfinityEdge",
+        "SpearOfShojin",
+        "SpearOfShojin"
+      ],
+      "akali": [
+        "Bloodthirster",
+        "HandOfJustice",
+        "JeweledGauntlet"
+      ],
+      "yone": [
+        "Bloodthirster",
+        "SteraksGage",
+        "TrueDamage19_Emblem"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430047",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Akali"
+      },
+      {
+        "name": "Drmundo"
+      },
+      {
+        "name": "Ekko"
+      },
+      {
+        "name": "Kennen"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Missfortune"
+      },
+      {
+        "name": "Senna"
+      },
+      {
+        "name": "Yasuo"
+      },
+      {
+        "name": "Yone"
+      }
+    ]
+  },
+  {
+    "title": "Seraphine Jax Vệ Sĩ",
+    "champs": [
+      "jax",
+      "ksante",
+      "kennen",
+      "leona",
+      "lillia",
+      "nasus",
+      "seraphine",
+      "vi",
+      "zeri"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#4.67",
+    "avg_num": 4.6704,
+    "count": 9806,
+    "is_trending": false,
+    "pick_change": 0.0026707051635452158,
+    "items": {
+      "jax": [
+        "Bloodthirster",
+        "SpearOfShojin",
+        "TitansResolve"
+      ],
+      "seraphine": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "leona": [
+        "SpiritVisage",
+        "SteadfastHeart",
+        "WarmogsArmor"
+      ],
+      "ksante": [
+        "Crownguard",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430058",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Jax"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Kennen"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Lillia"
+      },
+      {
+        "name": "Nasus"
+      },
+      {
+        "name": "Seraphine"
+      },
+      {
+        "name": "Vi"
+      },
+      {
+        "name": "Zeri"
+      }
+    ]
+  },
+  {
+    "title": "Olaf Dũng Sĩ",
+    "champs": [
+      "annie",
+      "braum",
+      "graves",
+      "karthus",
+      "olaf",
+      "taric",
+      "yorick",
+      "zac"
+    ],
+    "play_style": "lvl 5",
+    "avg_place": "#4.67",
+    "avg_num": 4.6722,
+    "count": 3093,
+    "is_trending": false,
+    "pick_change": -0.00016818678452234148,
+    "items": {
+      "olaf": [
+        "GuinsoosRageblade",
+        "InfinityEdge",
+        "Swiftstriker19_Emblem"
+      ],
+      "zac": [
+        "GargoyleStoneplate",
+        "ProtectorsVow",
+        "WarmogsArmor"
+      ],
+      "karthus": [
+        "JeweledGauntlet",
+        "NashorsTooth",
+        "RabadonsDeathcap"
+      ],
+      "annie": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "SteadfastHeart"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430013",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Graves"
+      },
+      {
+        "name": "Karthus"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Yorick"
+      },
+      {
+        "name": "Zac"
+      }
+    ]
+  },
+  {
+    "title": "Rell Vayne Xạ Thuật Sư",
+    "champs": [
+      "galio",
+      "pyke",
+      "rell",
+      "samira",
+      "smeech",
+      "swain",
+      "vayne",
+      "vladimir",
+      "yone"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#4.70",
+    "avg_num": 4.6983,
+    "count": 6009,
+    "is_trending": false,
+    "pick_change": -0.006711052790754792,
+    "items": {
+      "vayne": [
+        "GuinsoosRageblade",
+        "KrakensFury",
+        "RedBuff"
+      ],
+      "rell": [
+        "GargoyleStoneplate",
+        "GargoyleStoneplate",
+        "ProtectorsVow"
+      ],
+      "vladimir": [
+        "ArchangelsStaff",
+        "BlueBuff",
+        "Morellonomicon"
+      ],
+      "pyke": [
+        "Deathblade",
+        "EdgeOfNight",
+        "HandOfJustice"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430039",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Pyke"
+      },
+      {
+        "name": "Rell"
+      },
+      {
+        "name": "Samira"
+      },
+      {
+        "name": "Smeech"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Vayne"
+      },
+      {
+        "name": "Vladimir"
+      },
+      {
+        "name": "Yone"
+      }
+    ]
+  },
+  {
+    "title": "Gragas K/DA",
+    "champs": [
+      "akalikda",
+      "ekko",
+      "evelynn",
+      "gragas",
+      "lillia",
+      "neeko",
+      "seraphine"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#4.71",
+    "avg_num": 4.7138,
+    "count": 55040,
+    "is_trending": false,
+    "pick_change": -0.022844236393078116,
+    "items": {
+      "seraphine": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "gragas": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "WarmogsArmor"
+      ],
+      "evelynn": [
+        "JeweledGauntlet",
+        "SpearOfShojin",
+        "StrikersFlail"
+      ],
+      "neeko": [
+        "JeweledGauntlet",
+        "SpearOfShojin",
+        "StrikersFlail"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430027",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Akalikda"
+      },
+      {
+        "name": "Ekko"
+      },
+      {
+        "name": "Evelynn"
+      },
+      {
+        "name": "Gragas"
+      },
+      {
+        "name": "Lillia"
+      },
+      {
+        "name": "Neeko"
+      },
+      {
+        "name": "Seraphine"
+      }
+    ]
+  },
+  {
+    "title": "Zeri Tốc Kích",
+    "champs": [
+      "bard",
+      "drmundo",
+      "galio",
+      "gragas",
+      "jax",
+      "leona",
+      "nunuwillump",
+      "vi",
+      "zeri"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#4.74",
+    "avg_num": 4.7407,
+    "count": 95441,
+    "is_trending": false,
+    "pick_change": -0.01547055094174802,
+    "items": {
+      "zeri": [
+        "InfinityEdge",
+        "Mosher19_Emblem",
+        "SpearOfShojin"
+      ],
+      "drmundo": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "vi": [
+        "Bloodthirster",
+        "SteraksGage",
+        "TitansResolve"
+      ],
+      "nunuwillump": [
+        "AdaptiveHelm",
+        "IonicSpark",
+        "Morellonomicon"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430053",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Bard"
+      },
+      {
+        "name": "Drmundo"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Gragas"
+      },
+      {
+        "name": "Jax"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Nunuwillump"
+      },
+      {
+        "name": "Vi"
+      },
+      {
+        "name": "Zeri"
+      }
+    ]
+  },
+  {
+    "title": "Zac Tốc Kích",
+    "champs": [
+      "graves",
+      "kayle",
+      "locke",
+      "olaf",
+      "pyke",
+      "taric",
+      "yorick",
+      "zac"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.75",
+    "avg_num": 4.7503,
+    "count": 6859,
+    "is_trending": false,
+    "pick_change": -0.0014798436596399184,
+    "items": {
+      "graves": [
+        "EdgeOfNight",
+        "HandOfJustice",
+        "Swiftstriker19_Emblem"
+      ],
+      "zac": [
+        "Evenshroud",
+        "ProtectorsVow",
+        "WarmogsArmor"
+      ],
+      "kayle": [
+        "GuinsoosRageblade",
+        "RabadonsDeathcap",
+        "RedBuff"
+      ],
+      "yorick": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430034",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Graves"
+      },
+      {
+        "name": "Kayle"
+      },
+      {
+        "name": "Locke"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Pyke"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Yorick"
+      },
+      {
+        "name": "Zac"
+      }
+    ]
+  },
+  {
+    "title": "Ngộ Không Xayah Cổ Phong",
+    "champs": [
+      "galio",
+      "illaoi",
+      "janna",
+      "leesin",
+      "lucian",
+      "rell",
+      "ngkhng",
+      "xayah",
+      "yuumi"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.75",
+    "avg_num": 4.7523,
+    "count": 17124,
+    "is_trending": false,
+    "pick_change": 0.0050047935070729075,
+    "items": {
+      "xayah": [
+        "Heavenscale19_HeavenlyPrayer",
+        "LastWhisper",
+        "SpearOfShojin"
+      ],
+      "ngkhng": [
+        "GargoyleStoneplate",
+        "Heavenscale19_HeavenlyPrayer",
+        "SpiritVisage"
+      ],
+      "leesin": [
+        "Bloodthirster",
+        "Heavenscale19_HeavenlyPrayer",
+        "SteraksGage"
+      ],
+      "janna": [
+        "AdaptiveHelm",
+        "Heavenscale19_HeavenlyPrayer",
+        "Morellonomicon"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430040",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Illaoi"
+      },
+      {
+        "name": "Janna"
+      },
+      {
+        "name": "Leesin"
+      },
+      {
+        "name": "Lucian"
+      },
+      {
+        "name": "Rell"
+      },
+      {
+        "name": "Ngkhng"
+      },
+      {
+        "name": "Xayah"
+      },
+      {
+        "name": "Yuumi"
+      }
+    ]
+  },
+  {
+    "title": "Bard Tốc Kích",
+    "champs": [
+      "amumu",
+      "bard",
+      "galio",
+      "jax",
+      "ksante",
+      "mel",
+      "swain"
+    ],
+    "play_style": "lvl 7",
+    "avg_place": "#4.78",
+    "avg_num": 4.7822,
+    "count": 11499,
+    "is_trending": false,
+    "pick_change": -0.0022676212909908174,
+    "items": {
+      "bard": [
+        "RabadonsDeathcap",
+        "RabadonsDeathcap",
+        "SpearOfShojin"
+      ],
+      "amumu": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "mel": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "galio": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430021",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Amumu"
+      },
+      {
+        "name": "Bard"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Jax"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Swain"
+      }
+    ]
+  },
+  {
+    "title": "Draven K/DA",
+    "champs": [
+      "braum",
+      "draven",
+      "gragas",
+      "kaisa",
+      "leona",
+      "lillia",
+      "samira"
+    ],
+    "play_style": "lvl 7",
+    "avg_place": "#4.80",
+    "avg_num": 4.8005,
+    "count": 5880,
+    "is_trending": false,
+    "pick_change": 5.574529811859432e-05,
+    "items": {
+      "kaisa": [
+        "GuinsoosRageblade",
+        "KrakensFury",
+        "KrakensFury"
+      ],
+      "draven": [
+        "InfinityEdge",
+        "SpearOfShojin",
+        "StrikersFlail"
+      ],
+      "braum": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "WarmogsArmor"
+      ],
+      "gragas": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430031",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Draven"
+      },
+      {
+        "name": "Gragas"
+      },
+      {
+        "name": "Kaisa"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Lillia"
+      },
+      {
+        "name": "Samira"
+      }
+    ]
+  },
+  {
+    "title": "Senna True Damage",
+    "champs": [
+      "akali",
+      "amumu",
+      "ekko",
+      "kennen",
+      "senna",
+      "xayah",
+      "yasuo",
+      "yone"
+    ],
+    "play_style": "lvl 7",
+    "avg_place": "#4.84",
+    "avg_num": 4.8367,
+    "count": 26899,
+    "is_trending": false,
+    "pick_change": 0.0025169739508214706,
+    "items": {
+      "senna": [
+        "InfinityEdge",
+        "SpearOfShojin",
+        "SpearOfShojin"
+      ],
+      "amumu": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "yasuo": [
+        "EdgeOfNight",
+        "HandOfJustice",
+        "InfinityEdge"
+      ],
+      "ekko": [
+        "Evenshroud",
+        "SunfireCape",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430052",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Akali"
+      },
+      {
+        "name": "Amumu"
+      },
+      {
+        "name": "Ekko"
+      },
+      {
+        "name": "Kennen"
+      },
+      {
+        "name": "Senna"
+      },
+      {
+        "name": "Xayah"
+      },
+      {
+        "name": "Yasuo"
+      },
+      {
+        "name": "Yone"
+      }
+    ]
+  },
+  {
+    "title": "Vayne Rock",
+    "champs": [
+      "camille",
+      "gnar",
+      "locke",
+      "olaf",
+      "pyke",
+      "swain",
+      "varus",
+      "vayne",
+      "yorick"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.85",
+    "avg_num": 4.8524,
+    "count": 7082,
+    "is_trending": false,
+    "pick_change": -0.0010949372688741528,
+    "items": {
+      "vayne": [
+        "InfinityEdge",
+        "LastWhisper",
+        "Swiftstriker19_Emblem"
+      ],
+      "yorick": [
+        "Evenshroud",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "pyke": [
+        "EdgeOfNight",
+        "GiantSlayer",
+        "HandOfJustice"
+      ],
+      "locke": [
+        "EdgeOfNight",
+        "JeweledGauntlet",
+        "RabadonsDeathcap"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430014",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Camille"
+      },
+      {
+        "name": "Gnar"
+      },
+      {
+        "name": "Locke"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Pyke"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Varus"
+      },
+      {
+        "name": "Vayne"
+      },
+      {
+        "name": "Yorick"
+      }
+    ]
+  },
+  {
+    "title": "Karthus Dũng Sĩ",
+    "champs": [
+      "annie",
+      "braum",
+      "karthus",
+      "olaf",
+      "seraphine",
+      "taric",
+      "yorick",
+      "zac"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#4.86",
+    "avg_num": 4.8603,
+    "count": 4325,
+    "is_trending": false,
+    "pick_change": -0.0006843483383325321,
+    "items": {
+      "karthus": [
+        "BlueBuff",
+        "RabadonsDeathcap",
+        "RabadonsDeathcap"
+      ],
+      "annie": [
+        "Crownguard",
+        "DragonsClaw",
+        "SpiritVisage"
+      ],
+      "seraphine": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "gragas": [
+        "GargoyleStoneplate",
+        "ProtectorsVow",
+        "SteadfastHeart"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430006",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Karthus"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Seraphine"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Yorick"
+      },
+      {
+        "name": "Zac"
+      }
+    ]
+  },
+  {
+    "title": "Braum Draven Xạ Thuật Sư",
+    "champs": [
+      "braum",
+      "draven",
+      "gnar",
+      "kaisa",
+      "viego",
+      "yone",
+      "yorick"
+    ],
+    "play_style": "lvl 7",
+    "avg_place": "#4.94",
+    "avg_num": 4.937,
+    "count": 4048,
+    "is_trending": false,
+    "pick_change": -0.0023432077034255833,
+    "items": {
+      "draven": [
+        "Deathblade",
+        "RedBuff",
+        "SpearOfShojin"
+      ],
+      "braum": [
+        "GargoyleStoneplate",
+        "WarmogsArmor",
+        "WarmogsArmor"
+      ],
+      "viego": [
+        "Bloodthirster",
+        "EdgeOfNight",
+        "SteraksGage"
+      ],
+      "yorick": [
+        "Evenshroud",
+        "SunfireCape"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430020",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Draven"
+      },
+      {
+        "name": "Gnar"
+      },
+      {
+        "name": "Kaisa"
+      },
+      {
+        "name": "Viego"
+      },
+      {
+        "name": "Yone"
+      },
+      {
+        "name": "Yorick"
+      }
+    ]
+  },
+  {
+    "title": "Yone Đồ Tể",
+    "champs": [
+      "briar",
+      "camille",
+      "garen",
+      "ksante",
+      "kayn",
+      "viego",
+      "yasuo",
+      "yone"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#4.96",
+    "avg_num": 4.965,
+    "count": 2343,
+    "is_trending": false,
+    "pick_change": -0.0001664466044858663,
+    "items": {
+      "yone": [
+        "HandOfJustice",
+        "InfinityEdge",
+        "TitansResolve"
+      ],
+      "yasuo": [
+        "EdgeOfNight",
+        "HandOfJustice",
+        "TitansResolve"
+      ],
+      "garen": [
+        "GargoyleStoneplate",
+        "GargoyleStoneplate",
+        "SteraksGage"
+      ],
+      "aphelios": [
+        "LastWhisper",
+        "Mosher19_Emblem",
+        "RedBuff"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430043",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Briar"
+      },
+      {
+        "name": "Camille"
+      },
+      {
+        "name": "Garen"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Kayn"
+      },
+      {
+        "name": "Viego"
+      },
+      {
+        "name": "Yasuo"
+      },
+      {
+        "name": "Yone"
+      }
+    ]
+  },
+  {
+    "title": "Ahri K/DA",
+    "champs": [
+      "ahri",
+      "akalikda",
+      "evelynn",
+      "gragas",
+      "kaisa",
+      "leona",
+      "lillia",
+      "neeko"
+    ],
+    "play_style": "Standard",
+    "avg_place": "#4.98",
+    "avg_num": 4.982,
+    "count": 4011,
+    "is_trending": false,
+    "pick_change": -0.0006119190853774311,
+    "items": {
+      "ahri": [
+        "JeweledGauntlet",
+        "Renegade19_Emblem",
+        "SpearOfShojin"
+      ],
+      "evelynn": [
+        "HandOfJustice",
+        "NashorsTooth",
+        "RabadonsDeathcap"
+      ],
+      "leona": [
+        "GargoyleStoneplate",
+        "ProtectorsVow",
+        "SunfireCape"
+      ],
+      "akalikda": [
+        "Bloodthirster",
+        "HandOfJustice",
+        "InfinityEdge"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430042",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ahri"
+      },
+      {
+        "name": "Akalikda"
+      },
+      {
+        "name": "Evelynn"
+      },
+      {
+        "name": "Gragas"
+      },
+      {
+        "name": "Kaisa"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Lillia"
+      },
+      {
+        "name": "Neeko"
+      }
+    ]
+  },
+  {
+    "title": "Aurora Beach Pop",
+    "champs": [
+      "annie",
+      "aurora",
+      "graves",
+      "renekton",
+      "shyvana",
+      "taliyah",
+      "zac",
+      "zoe"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#5.04",
+    "avg_num": 5.0432,
+    "count": 2200,
+    "is_trending": false,
+    "pick_change": -0.0007531424351410576,
+    "items": {
+      "graves": [
+        "HandOfJustice",
+        "SteraksGage",
+        "StrikersFlail"
+      ],
+      "aurora": [
+        "Morellonomicon",
+        "RabadonsDeathcap",
+        "SpearOfShojin"
+      ],
+      "zac": [
+        "Frontman19_Emblem",
+        "GargoyleStoneplate",
+        "WarmogsArmor"
+      ],
+      "shyvana": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430029",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Aurora"
+      },
+      {
+        "name": "Graves"
+      },
+      {
+        "name": "Renekton"
+      },
+      {
+        "name": "Shyvana"
+      },
+      {
+        "name": "Taliyah"
+      },
+      {
+        "name": "Zac"
+      },
+      {
+        "name": "Zoe"
+      }
+    ]
+  },
+  {
+    "title": "Renekton Beach Pop",
+    "champs": [
+      "ashe",
+      "braum",
+      "elise",
+      "illaoi",
+      "renekton",
+      "shyvana",
+      "taric",
+      "yunara"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#5.09",
+    "avg_num": 5.0902,
+    "count": 2196,
+    "is_trending": false,
+    "pick_change": 0.00024091542329016937,
+    "items": {
+      "renekton": [
+        "Deathblade",
+        "InfinityEdge",
+        "SteraksGage"
+      ],
+      "ashe": [
+        "GiantSlayer",
+        "InfinityEdge",
+        "LastWhisper"
+      ],
+      "illaoi": [
+        "AdaptiveHelm",
+        "GargoyleStoneplate",
+        "ProtectorsVow"
+      ],
+      "zac": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430018",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ashe"
+      },
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Elise"
+      },
+      {
+        "name": "Illaoi"
+      },
+      {
+        "name": "Renekton"
+      },
+      {
+        "name": "Shyvana"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Yunara"
+      }
+    ]
+  },
+  {
+    "title": "Olaf Pentakill",
+    "champs": [
+      "gnar",
+      "karthus",
+      "kayle",
+      "mordekaiser",
+      "olaf",
+      "swain",
+      "viego",
+      "yorick"
+    ],
+    "play_style": "lvl 5",
+    "avg_place": "#5.10",
+    "avg_num": 5.0989,
+    "count": 364,
+    "is_trending": false,
+    "pick_change": -2.1739492537781397e-05,
+    "items": {
+      "olaf": [
+        "GiantSlayer",
+        "GuinsoosRageblade",
+        "InfinityEdge"
+      ],
+      "yorick": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "mordekaiser": [
+        "Bloodthirster",
+        "EdgeOfNight",
+        "GuinsoosRageblade"
+      ],
+      "kayle": [
+        "ArchangelsStaff",
+        "GuinsoosRageblade",
+        "JeweledGauntlet"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430041",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Gnar"
+      },
+      {
+        "name": "Karthus"
+      },
+      {
+        "name": "Kayle"
+      },
+      {
+        "name": "Mordekaiser"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Viego"
+      },
+      {
+        "name": "Yorick"
+      }
+    ]
+  },
+  {
+    "title": "Aphelios Heartsteel",
+    "champs": [
+      "alune",
+      "aphelios",
+      "drmundo",
+      "ezreal",
+      "ksante",
+      "kayn",
+      "leona",
+      "sett",
+      "yone"
+    ],
+    "play_style": "Fast 8",
+    "avg_place": "#5.11",
+    "avg_num": 5.1136,
+    "count": 22868,
+    "is_trending": false,
+    "pick_change": 0.007064001447067717,
+    "items": {
+      "aphelios": [
+        "GuinsoosRageblade",
+        "InfinityEdge",
+        "LastWhisper"
+      ],
+      "yone": [
+        "Bloodthirster",
+        "Deathblade",
+        "EdgeOfNight"
+      ],
+      "leona": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "alune": [
+        "JeweledGauntlet",
+        "RedBuff",
+        "SpearOfShojin"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430048",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Alune"
+      },
+      {
+        "name": "Aphelios"
+      },
+      {
+        "name": "Drmundo"
+      },
+      {
+        "name": "Ezreal"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Kayn"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Sett"
+      },
+      {
+        "name": "Yone"
+      }
+    ]
+  },
+  {
+    "title": "Ashe Hát Chính",
+    "champs": [
+      "ashe",
+      "bard",
+      "braum",
+      "galio",
+      "illaoi",
+      "renekton",
+      "seraphine",
+      "taric"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#5.12",
+    "avg_num": 5.1153,
+    "count": 9442,
+    "is_trending": false,
+    "pick_change": 0.003684714704916634,
+    "items": {
+      "ashe": [
+        "InfinityEdge",
+        "KrakensFury",
+        "StrikersFlail"
+      ],
+      "illaoi": [
+        "ProtectorsVow",
+        "ProtectorsVow",
+        "ProtectorsVow"
+      ],
+      "seraphine": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "renekton": [
+        "Evenshroud",
+        "GargoyleStoneplate",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430046",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ashe"
+      },
+      {
+        "name": "Bard"
+      },
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Illaoi"
+      },
+      {
+        "name": "Renekton"
+      },
+      {
+        "name": "Seraphine"
+      },
+      {
+        "name": "Taric"
+      }
+    ]
+  },
+  {
+    "title": "Mel R&B",
+    "champs": [
+      "bard",
+      "drmundo",
+      "galio",
+      "ksante",
+      "leona",
+      "mel",
+      "rell",
+      "swain",
+      "zeri"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#5.16",
+    "avg_num": 5.1606,
+    "count": 6789,
+    "is_trending": false,
+    "pick_change": -0.0009348866340238146,
+    "items": {
+      "mel": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "sona": [
+        "AdaptiveHelm",
+        "BlueBuff",
+        "JeweledGauntlet"
+      ],
+      "rell": [
+        "BrambleVest",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "drmundo": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430054",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Bard"
+      },
+      {
+        "name": "Drmundo"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Rell"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Zeri"
+      }
+    ]
+  },
+  {
+    "title": "Swain Vayne Rock",
+    "champs": [
+      "camille",
+      "locke",
+      "olaf",
+      "pyke",
+      "shyvana",
+      "swain",
+      "twistedfate",
+      "varus",
+      "vayne"
+    ],
+    "play_style": "Standard",
+    "avg_place": "#5.18",
+    "avg_num": 5.1826,
+    "count": 3511,
+    "is_trending": false,
+    "pick_change": -0.00033703527973303954,
+    "items": {
+      "vayne": [
+        "GuinsoosRageblade",
+        "InfinityEdge",
+        "Swiftstriker19_Emblem"
+      ],
+      "swain": [
+        "GargoyleStoneplate",
+        "ProtectorsVow",
+        "WarmogsArmor"
+      ],
+      "pyke": [
+        "Bloodthirster",
+        "EdgeOfNight",
+        "HandOfJustice"
+      ],
+      "locke": [
+        "EdgeOfNight",
+        "JeweledGauntlet",
+        "StrikersFlail"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430036",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Camille"
+      },
+      {
+        "name": "Locke"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Pyke"
+      },
+      {
+        "name": "Shyvana"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Twistedfate"
+      },
+      {
+        "name": "Varus"
+      },
+      {
+        "name": "Vayne"
+      }
+    ]
+  },
+  {
+    "title": "Ezreal Heartsteel",
+    "champs": [
+      "ezreal",
+      "galio",
+      "jhin",
+      "ksante",
+      "lucian",
+      "nasus",
+      "sett",
+      "yuumi"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#5.25",
+    "avg_num": 5.251,
+    "count": 5829,
+    "is_trending": false,
+    "pick_change": -7.519857172282518e-05,
+    "items": {
+      "ezreal": [
+        "BlueBuff",
+        "Deathblade",
+        "Deathblade"
+      ],
+      "lucian": [
+        "InfinityEdge",
+        "LastWhisper",
+        "SpearOfShojin"
+      ],
+      "nasus": [
+        "Crownguard",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "ksante": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "GargoyleStoneplate"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430030",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ezreal"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Jhin"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Lucian"
+      },
+      {
+        "name": "Nasus"
+      },
+      {
+        "name": "Sett"
+      },
+      {
+        "name": "Yuumi"
+      }
+    ]
+  },
+  {
+    "title": "Zac Dũng Sĩ",
+    "champs": [
+      "annie",
+      "braum",
+      "mel",
+      "taliyah",
+      "taric",
+      "vi",
+      "yorick",
+      "yuumi",
+      "zac"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#5.27",
+    "avg_num": 5.2716,
+    "count": 3707,
+    "is_trending": false,
+    "pick_change": -0.00015892963910836555,
+    "items": {
+      "zac": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "taliyah": [
+        "HextechGunblade",
+        "Morellonomicon",
+        "VoidStaff"
+      ],
+      "yuumi": [
+        "ArchangelsStaff",
+        "HextechGunblade",
+        "JeweledGauntlet"
+      ],
+      "mel": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430050",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Braum"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Taliyah"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Vi"
+      },
+      {
+        "name": "Yorick"
+      },
+      {
+        "name": "Yuumi"
+      },
+      {
+        "name": "Zac"
+      }
+    ]
+  },
+  {
+    "title": "Alune Phi Thường",
+    "champs": [
+      "alune",
+      "baronnashor",
+      "drmundo",
+      "ekko",
+      "leona",
+      "lux",
+      "malzahar",
+      "neeko"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#5.30",
+    "avg_num": 5.3027,
+    "count": 4463,
+    "is_trending": false,
+    "pick_change": 0.0003595300410256545,
+    "items": {
+      "alune": [
+        "BlueBuff",
+        "Morellonomicon",
+        "VoidStaff"
+      ],
+      "malzahar": [
+        "JeweledGauntlet",
+        "RabadonsDeathcap",
+        "StrikersFlail"
+      ],
+      "drmundo": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "leona": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430049",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Alune"
+      },
+      {
+        "name": "Baronnashor"
+      },
+      {
+        "name": "Drmundo"
+      },
+      {
+        "name": "Ekko"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Lux"
+      },
+      {
+        "name": "Malzahar"
+      },
+      {
+        "name": "Neeko"
+      }
+    ]
+  },
+  {
+    "title": "Lux Phi Thường",
+    "champs": [
+      "alune",
+      "annie",
+      "ekko",
+      "leona",
+      "lux",
+      "malzahar",
+      "neeko",
+      "tibbers"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#5.45",
+    "avg_num": 5.4511,
+    "count": 1964,
+    "is_trending": false,
+    "pick_change": 0.00036362618328159956,
+    "items": {
+      "lux": [
+        "HextechGunblade",
+        "JeweledGauntlet",
+        "StrikersFlail"
+      ],
+      "annie": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "shyvana": [
+        "GargoyleStoneplate",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "malzahar": [
+        "ArchangelsStaff",
+        "HextechGunblade",
+        "JeweledGauntlet"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430051",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Alune"
+      },
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Ekko"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Lux"
+      },
+      {
+        "name": "Malzahar"
+      },
+      {
+        "name": "Neeko"
+      },
+      {
+        "name": "Tibbers"
+      }
+    ]
+  },
+  {
+    "title": "Yorick Dũng Sĩ",
+    "champs": [
+      "bard",
+      "gnar",
+      "jax",
+      "ksante",
+      "smeech",
+      "twistedfate",
+      "vi",
+      "viego",
+      "yorick"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#5.46",
+    "avg_num": 5.4562,
+    "count": 1828,
+    "is_trending": false,
+    "pick_change": 0.00016817998029932475,
+    "items": {
+      "yorick": [
+        "DragonsClaw",
+        "GargoyleStoneplate",
+        "WarmogsArmor"
+      ],
+      "twistedfate": [
+        "GuinsoosRageblade",
+        "JeweledGauntlet",
+        "VoidStaff"
+      ],
+      "zeri": [
+        "InfinityEdge",
+        "SpearOfShojin",
+        "StrikersFlail"
+      ],
+      "vi": [
+        "Bloodthirster",
+        "SteraksGage",
+        "TitansResolve"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430056",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Bard"
+      },
+      {
+        "name": "Gnar"
+      },
+      {
+        "name": "Jax"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Smeech"
+      },
+      {
+        "name": "Twistedfate"
+      },
+      {
+        "name": "Vi"
+      },
+      {
+        "name": "Viego"
+      },
+      {
+        "name": "Yorick"
+      }
+    ]
+  },
+  {
+    "title": "Yuumi Illbeats",
+    "champs": [
+      "ahri",
+      "galio",
+      "garen",
+      "illaoi",
+      "ksante",
+      "leona",
+      "lucian",
+      "yuumi"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#5.61",
+    "avg_num": 5.6136,
+    "count": 3856,
+    "is_trending": false,
+    "pick_change": 0.0009906251279193925,
+    "items": {
+      "yuumi": [
+        "JeweledGauntlet",
+        "RedBuff",
+        "SpearOfShojin"
+      ],
+      "illaoi": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "SpiritVisage"
+      ],
+      "garen": [
+        "GargoyleStoneplate",
+        "SteraksGage",
+        "SteraksGage"
+      ],
+      "galio": [
+        "GargoyleStoneplate",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430055",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ahri"
+      },
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Garen"
+      },
+      {
+        "name": "Illaoi"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Leona"
+      },
+      {
+        "name": "Lucian"
+      },
+      {
+        "name": "Yuumi"
+      }
+    ]
+  },
+  {
+    "title": "Senna Hitmaker",
+    "champs": [
+      "amumu",
+      "jinx",
+      "lucian",
+      "senna",
+      "xayah"
+    ],
+    "play_style": "lvl 7",
+    "avg_place": "#5.62",
+    "avg_num": 5.616,
+    "count": 1857,
+    "is_trending": false,
+    "pick_change": -0.00048010087287838894,
+    "items": {
+      "senna": [
+        "IllBeats19_Emblem",
+        "InfinityEdge",
+        "SpearOfShojin"
+      ],
+      "amumu": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "lucian": [
+        "LastWhisper",
+        "RedBuff",
+        "SpearOfShojin"
+      ],
+      "ksante": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430060",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Amumu"
+      },
+      {
+        "name": "Jinx"
+      },
+      {
+        "name": "Lucian"
+      },
+      {
+        "name": "Senna"
+      },
+      {
+        "name": "Xayah"
+      }
+    ]
+  },
+  {
+    "title": "Kayn Heartsteel",
+    "champs": [
+      "elise",
+      "ksante",
+      "katarina",
+      "kayn",
+      "nasus",
+      "sett",
+      "yasuo",
+      "yone"
+    ],
+    "play_style": "lvl 5",
+    "avg_place": "#5.67",
+    "avg_num": 5.6735,
+    "count": 1017,
+    "is_trending": false,
+    "pick_change": -9.094694589456044e-05,
+    "items": {
+      "kayn": [
+        "HandOfJustice",
+        "InfinityEdge",
+        "SteraksGage"
+      ],
+      "katarina": [
+        "HandOfJustice",
+        "JeweledGauntlet",
+        "TitansResolve"
+      ],
+      "sett": [
+        "Evenshroud",
+        "GargoyleStoneplate",
+        "SunfireCape"
+      ],
+      "elise": [
+        "Evenshroud",
+        "GargoyleStoneplate",
+        "SunfireCape"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430038",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Elise"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Katarina"
+      },
+      {
+        "name": "Kayn"
+      },
+      {
+        "name": "Nasus"
+      },
+      {
+        "name": "Sett"
+      },
+      {
+        "name": "Yasuo"
+      },
+      {
+        "name": "Yone"
+      }
+    ]
+  },
+  {
+    "title": "Mel Pháp Sư",
+    "champs": [
+      "annie",
+      "karthus",
+      "mel",
+      "rell",
+      "shyvana",
+      "swain",
+      "vladimir",
+      "zoe"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#5.88",
+    "avg_num": 5.8815,
+    "count": 2684,
+    "is_trending": false,
+    "pick_change": -0.00028409332149725115,
+    "items": {
+      "mel": [
+        "RedBuff",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "vladimir": [
+        "JeweledGauntlet",
+        "NashorsTooth",
+        "SpearOfShojin"
+      ],
+      "rell": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "swain": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430061",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Karthus"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Rell"
+      },
+      {
+        "name": "Shyvana"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Vladimir"
+      },
+      {
+        "name": "Zoe"
+      }
+    ]
+  },
+  {
+    "title": "Syndra Zac Beach Pop",
+    "champs": [
+      "ashe",
+      "graves",
+      "renekton",
+      "swain",
+      "syndra",
+      "taric",
+      "zac",
+      "zoe"
+    ],
+    "play_style": "Standard",
+    "avg_place": "#5.92",
+    "avg_num": 5.9157,
+    "count": 1838,
+    "is_trending": false,
+    "pick_change": 0.00026040441906523693,
+    "items": {
+      "syndra": [
+        "JeweledGauntlet",
+        "NashorsTooth",
+        "RabadonsDeathcap"
+      ],
+      "zac": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ],
+      "ashe": [
+        "Deathblade",
+        "GuinsoosRageblade",
+        "InfinityEdge"
+      ],
+      "zoe": [
+        "BlueBuff",
+        "JeweledGauntlet",
+        "RabadonsDeathcap"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430045",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Ashe"
+      },
+      {
+        "name": "Graves"
+      },
+      {
+        "name": "Renekton"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Syndra"
+      },
+      {
+        "name": "Taric"
+      },
+      {
+        "name": "Zac"
+      },
+      {
+        "name": "Zoe"
+      }
+    ]
+  },
+  {
+    "title": "Karthus Pháp Sư",
+    "champs": [
+      "annie",
+      "karthus",
+      "mel",
+      "olaf",
+      "swain",
+      "vladimir",
+      "yorick",
+      "zoe"
+    ],
+    "play_style": "lvl 6",
+    "avg_place": "#5.99",
+    "avg_num": 5.994,
+    "count": 2159,
+    "is_trending": false,
+    "pick_change": 0.00020342245341339014,
+    "items": {
+      "karthus": [
+        "JeweledGauntlet",
+        "NashorsTooth",
+        "StrikersFlail"
+      ],
+      "annie": [
+        "GargoyleStoneplate",
+        "GargoyleStoneplate",
+        "WarmogsArmor"
+      ],
+      "mel": [
+        "Morellonomicon",
+        "SpearOfShojin",
+        "VoidStaff"
+      ],
+      "yorick": [
+        "Crownguard",
+        "GargoyleStoneplate",
+        "SpiritVisage"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430062",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Karthus"
+      },
+      {
+        "name": "Mel"
+      },
+      {
+        "name": "Olaf"
+      },
+      {
+        "name": "Swain"
+      },
+      {
+        "name": "Vladimir"
+      },
+      {
+        "name": "Yorick"
+      },
+      {
+        "name": "Zoe"
+      }
+    ]
+  },
+  {
+    "title": "Jhin Thresh Cổ Điển",
+    "champs": [
+      "galio",
+      "jhin",
+      "ksante",
+      "nasus",
+      "renataglasc",
+      "samira",
+      "thresh",
+      "vladimir"
+    ],
+    "play_style": "Fast 9",
+    "avg_place": "#6.01",
+    "avg_num": 6.0092,
+    "count": 3585,
+    "is_trending": false,
+    "pick_change": 0.0001985098043954627,
+    "items": {
+      "thresh": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "TitansResolve"
+      ],
+      "jhin": [
+        "HextechGunblade",
+        "InfinityEdge",
+        "LastWhisper"
+      ],
+      "vladimir": [
+        "AdaptiveHelm",
+        "Morellonomicon",
+        "VoidStaff"
+      ],
+      "renataglasc": [
+        "BlueBuff",
+        "HextechGunblade",
+        "JeweledGauntlet"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430057",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Galio"
+      },
+      {
+        "name": "Jhin"
+      },
+      {
+        "name": "Ksante"
+      },
+      {
+        "name": "Nasus"
+      },
+      {
+        "name": "Renataglasc"
+      },
+      {
+        "name": "Samira"
+      },
+      {
+        "name": "Thresh"
+      },
+      {
+        "name": "Vladimir"
+      }
+    ]
+  },
+  {
+    "title": "Yunara Ionic Spark",
+    "champs": [
+      "annie",
+      "elise",
+      "gwen",
+      "jax",
+      "jinx",
+      "shyvana",
+      "tibbers",
+      "yunara",
+      "zeri"
+    ],
+    "play_style": "lvl 5",
+    "avg_place": "#6.09",
+    "avg_num": 6.0906,
+    "count": 1126,
+    "is_trending": false,
+    "pick_change": 6.36807232116107e-05,
+    "items": {
+      "yunara": [
+        "GiantSlayer",
+        "GuinsoosRageblade",
+        "KrakensFury"
+      ],
+      "shyvana": [
+        "GargoyleStoneplate",
+        "SpiritVisage",
+        "WarmogsArmor"
+      ],
+      "zeri": [
+        "InfinityEdge",
+        "LastWhisper",
+        "SpearOfShojin"
+      ],
+      "gwen": [
+        "Bloodthirster",
+        "RedBuff",
+        "VoidStaff"
+      ]
+    },
+    "cluster_id": "430",
+    "cluster_key": "430059",
+    "tft_set": "TFTSet19",
+    "units": [
+      {
+        "name": "Annie"
+      },
+      {
+        "name": "Elise"
+      },
+      {
+        "name": "Gwen"
+      },
+      {
+        "name": "Jax"
+      },
+      {
+        "name": "Jinx"
+      },
+      {
+        "name": "Shyvana"
+      },
+      {
+        "name": "Tibbers"
+      },
+      {
+        "name": "Yunara"
+      },
+      {
+        "name": "Zeri"
+      }
+    ]
+  }
+]

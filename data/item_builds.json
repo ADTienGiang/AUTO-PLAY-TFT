@@ -1,0 +1,295 @@
+{
+    "viktor": [
+        "dronemod",
+        "jeweledgauntlet",
+        "rabadonsdeathcap"
+    ],
+    "illaoi": [
+        "bramblevest",
+        "gargoylestoneplate",
+        "warmogsarmor"
+    ],
+    "nami": [
+        "madredsbloodrazor",
+        "spearofshojin",
+        "statikkshiv"
+    ],
+    "rhaast": [
+        "frozenheart",
+        "redbuff",
+        "warmogsarmor"
+    ],
+    "ivernminion": [
+        "guardianangel",
+        "jeweledgauntlet",
+        "unstableconcoction"
+    ],
+    "rammus": [
+        "frozenheart",
+        "ionicspark",
+        "warmogsarmor"
+    ],
+    "pyke": [
+        "targetlockmod",
+        "guardianangel",
+        "infinityedge"
+    ],
+    "karma": [
+        "rabadonsdeathcap",
+        "spearofshojin",
+        "statikkshiv"
+    ],
+    "urgot": [
+        "infinityedge",
+        "madredsbloodrazor",
+        "quicksilver"
+    ],
+    "aurora": [
+        "jeweledgauntlet",
+        "rabadonsdeathcap",
+        "spearofshojin"
+    ],
+    "maokai": [
+        "dragonsclaw",
+        "spectralgauntlet",
+        "warmogsarmor"
+    ],
+    "galio": [
+        "gargoylestoneplate",
+        "redemption",
+        "steraksgage"
+    ],
+    "xayah": [
+        "battlebunnycrossbow",
+        "guinsoosrageblade",
+        "infinityedge"
+    ],
+    "nunu": [
+        "adaptivehelm",
+        "frozenheart",
+        "frozenheart"
+    ],
+    "jhin": [
+        "infinityedge",
+        "lastwhisper",
+        "madredsbloodrazor"
+    ],
+    "belveth": [
+        "madredsbloodrazor",
+        "quicksilver",
+        "runaanshurricane"
+    ],
+    "reksai": [
+        "frozenheart",
+        "redbuff",
+        "spectralgauntlet"
+    ],
+    "briar": [
+        "bloodthirster",
+        "steraksgage",
+        "titansresolve"
+    ],
+    "kindred": [
+        "deathblade",
+        "guinsoosrageblade",
+        "madredsbloodrazor"
+    ],
+    "kaisa": [
+        "deathblade",
+        "infinityedge",
+        "powergauntlet"
+    ],
+    "fizz": [
+        "jeweledgauntlet",
+        "powergauntlet",
+        "unstableconcoction"
+    ],
+    "ornn": [
+        "crownguard",
+        "frozenheart",
+        "redbuff"
+    ],
+    "twistedfate": [
+        "leviathan",
+        "leviathan",
+        "rabadonsdeathcap"
+    ],
+    "jax": [
+        "crownguard",
+        "gargoylestoneplate",
+        "gargoylestoneplate"
+    ],
+    "caitlyn": [
+        "deathblade",
+        "guinsoosrageblade",
+        "madredsbloodrazor"
+    ],
+    "talon": [
+        "guardianangel",
+        "hextechgunblade",
+        "spearofshojin"
+    ],
+    "tahmkench": [
+        "redbuff",
+        "redemption",
+        "spectralgauntlet"
+    ],
+    "teemo": [
+        "guinsoosrageblade",
+        "madredsbloodrazor",
+        "rabadonsdeathcap"
+    ],
+    "leona": [
+        "gargoylestoneplate",
+        "gargoylestoneplate",
+        "warmogsarmor"
+    ],
+    "nasus": [
+        "ionicspark",
+        "redbuff",
+        "redemption"
+    ],
+    "lissandra": [
+        "morellonomicon",
+        "spearofshojin",
+        "statikkshiv"
+    ],
+    "corki": [
+        "deathblade",
+        "powergauntlet",
+        "spearofshojin"
+    ],
+    "riven": [
+        "bloodthirster",
+        "madredsbloodrazor",
+        "steraksgage"
+    ],
+    "bard": [
+        "jeweledgauntlet",
+        "rabadonsdeathcap",
+        "spearofshojin"
+    ],
+    "veigar": [
+        "jeweledgauntlet",
+        "leviathan",
+        "leviathan"
+    ],
+    "poppy": [
+        "crownguard",
+        "frozenheart",
+        "ionicspark"
+    ],
+    "blitzcrank": [
+        "jeweledgauntlet",
+        "powergauntlet",
+        "unstableconcoction"
+    ],
+    "gwen": [
+        "jeweledgauntlet",
+        "leviathan",
+        "unstableconcoction"
+    ],
+    "pantheon": [
+        "frozenheart",
+        "gargoylestoneplate",
+        "redemption"
+    ],
+    "milio": [
+        "morellonomicon",
+        "rabadonsdeathcap",
+        "statikkshiv"
+    ],
+    "samira": [
+        "deathblade",
+        "infinityedge",
+        "spearofshojin"
+    ],
+    "leblanc": [
+        "guinsoosrageblade",
+        "madredsbloodrazor",
+        "rabadonsdeathcap"
+    ],
+    "vex": [
+        "guinsoosrageblade",
+        "madredsbloodrazor",
+        "rabadonsdeathcap"
+    ],
+    "missfortune": [
+        "deathblade",
+        "infinityedge",
+        "madredsbloodrazor"
+    ],
+    "lulu": [
+        "archangelsstaff",
+        "archangelsstaff",
+        "archangelsstaff"
+    ],
+    "aurelionsol": [
+        "bluebuff",
+        "jeweledgauntlet",
+        "rabadonsdeathcap"
+    ],
+    "masteryi": [
+        "bloodthirster",
+        "guardianangel",
+        "steraksgage"
+    ],
+    "fiora": [
+        "guardianangel",
+        "madredsbloodrazor",
+        "unstableconcoction"
+    ],
+    "aatrox": [
+        "guardianangel",
+        "steraksgage",
+        "unstableconcoction"
+    ],
+    "ezreal": [
+        "darkstaremblemitem",
+        "infinityedge",
+        "spearofshojin"
+    ],
+    "chogath": [
+        "bramblevest",
+        "redemption",
+        "warmogsarmor"
+    ],
+    "diana": [
+        "cyclonicslicers",
+        "bloodthirster",
+        "titansresolve"
+    ],
+    "jinx": [
+        "battlebunnycrossbow",
+        "guinsoosrageblade",
+        "infinityedge"
+    ],
+    "sona": [
+        "jeweledgauntlet",
+        "spearofshojin",
+        "statikkshiv"
+    ],
+    "zoe": [
+        "archangelsstaff",
+        "bluebuff",
+        "jeweledgauntlet"
+    ],
+    "mordekaiser": [
+        "gargoylestoneplate",
+        "redemption",
+        "warmogsarmor"
+    ],
+    "graves": [
+        "battlebunnycrossbow",
+        "guinsoosrageblade",
+        "infinityedge"
+    ],
+    "gragas": [
+        "redbuff",
+        "redemption",
+        "warmogsarmor"
+    ],
+    "shen": [
+        "frozenheart"
+    ]
+}

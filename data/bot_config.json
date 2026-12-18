@@ -1,0 +1,69 @@
+{
+    "language": "vi",
+    "hotkey_auto": "f2",
+    "hotkey_xa": "f3",
+    "hotkey_roll": "f4",
+    "hotkey_scout": "f5",
+    "hotkey_ai": "f5",
+    "hotkey_cat": "f6",
+    "hotkey_dinh_vi": "f7",
+    "hotkey_dinh_vi_vang": "f8",
+    "hotkey_overlay": "f9",
+    "hotkey_dao": "f10",
+    "hotkey_dinh_vi_bc": "f11",
+    "vung_cua_hang": [
+        540,
+        876,
+        1038,
+        203
+    ],
+    "vung_vang": [
+        908,
+        878,
+        64,
+        34
+    ],
+    "auto_roi_standalone": true,
+    "start_x": 500,
+    "start_y": 450,
+    "hex_w": 135,
+    "hex_h": 110,
+    "resolution": "1920x1080",
+    "season": "19",
+    "roll_key": "d",
+    "xp_key": "f",
+    "sell_key": "e",
+    "match_threshold": 0.78,
+    "gold_match_threshold": 0.7,
+    "slow_roll_min_gold": 50,
+    "roll_down_min_gold": 2,
+    "scan_interval_ms": 85,
+    "buy_click_delay_ms": 75,
+    "roll_delay_ms": 280,
+    "slot_lockout_ms": 420,
+    "require_game_focus": true,
+    "game_window_keywords": [
+        "League of Legends (TM) Client",
+        "League of Legends"
+    ],
+    "play_sounds": true,
+    "overlay_visible": false,
+    "overlay_show_shop_boxes": true,
+    "overlay_show_hex_grid": false,
+    "overlay_opacity": 0.92,
+    "overlay_pos": [
+        35,
+        71
+    ],
+    "selected_targets": [
+        "jax",
+        "ksante",
+        "kennen",
+        "leona",
+        "lillia",
+        "nasus",
+        "seraphine",
+        "vi"
+    ],
+    "active_comp_key": "430010"
+}
