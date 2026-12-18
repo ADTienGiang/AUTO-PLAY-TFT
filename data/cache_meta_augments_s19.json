@@ -1,0 +1,2734 @@
+[
+ {
+  "apiName": "DA_AdvancedLoan",
+  "name": "Vay Tạm Ứng",
+  "en_name": "Advanced Loan",
+  "traits": [],
+  "desc": "Nhận Vàng. Nâng cấp tiếp theo của bạn bị giảm 1 bậc."
+ },
+ {
+  "apiName": "DA_AdvancedLoanPlus",
+  "name": "Vay Tạm Ứng+",
+  "en_name": "Advanced Loan+",
+  "traits": [],
+  "desc": "Nhận Vàng. Nâng cấp tiếp theo của bạn bị giảm 1 bậc."
+ },
+ {
+  "apiName": "DA_19_AimHigh",
+  "name": "Hướng Tới Đỉnh Cao",
+  "en_name": "Aim High",
+  "traits": [],
+  "desc": "lần đầu tiên bạn mua 1 tướng 5 vàng có thể mở khóa riêng biệt, nhận 1 trang bị khuyên dùng cho tướng đó."
+ },
+ {
+  "apiName": "DA_AllThatShimmers",
+  "name": "Kim Long Lấp Lánh",
+  "en_name": "All That Shimmers",
+  "traits": [],
+  "desc": "Chọn 1 Tạo Tác sinh vàng. Nhận 1 Nam Châm Ma Thuật."
+ },
+ {
+  "apiName": "DA_AllThatShimmers+",
+  "name": "Kim Long Lấp Lánh+",
+  "en_name": "All That Shimmers+",
+  "traits": [],
+  "desc": "Chọn 1 Tạo Tác sinh vàng. Nhận 1 Nam Châm Ma Thuật và vàng."
+ },
+ {
+  "apiName": "DA_ArcaneViktory",
+  "name": "Arcane Viktor-y",
+  "en_name": "Arcane Viktor-y",
+  "traits": [],
+  "desc": "Sau giây giao tranh, làm choáng đội địch trong giây. Lặp lại hiệu ứng này sau giây giao tranh. ĐTCL Macao Open, 2024"
+ },
+ {
+  "apiName": "DA_ArmedAndGenerous",
+  "name": "Vũ Trang Và Hào Phóng",
+  "en_name": "Armed and Generous",
+  "traits": [],
+  "desc": "Nhận 1 Kiếm Súng Hextech. Hiệu ứng hồi máu cho đồng minh của các Kiếm Súng giờ cũng áp dụng lên mục tiêu thứ hai với hiệu quả."
+ },
+ {
+  "apiName": "DA_ArmorStand",
+  "name": "Giá Treo Giáp",
+  "en_name": "Armor Stand",
+  "traits": [],
+  "desc": "Nhận 1 Hình Nhân mang Găng Đạo Tặc. Nó luôn xuất hiện trang bị Đỡ Đòn."
+ },
+ {
+  "apiName": "DA_Ascension",
+  "name": "Thăng Hoa",
+  "en_name": "Ascension",
+  "traits": [],
+  "desc": "Sau giây giao tranh, các tướng của bạn nhận thêm Khuếch Đại Sát Thương."
+ },
+ {
+  "apiName": "DA_PartialAscension",
+  "name": "Bán Thăng Hoa",
+  "en_name": "Partial Ascension",
+  "traits": [],
+  "desc": "Sau giây giao tranh, các tướng của bạn nhận thêm Khuếch Đại Sát Thương."
+ },
+ {
+  "apiName": "DA_AugmentedPower",
+  "name": "Nâng Tầm Uy Lực",
+  "en_name": "Augmented Power",
+  "traits": [],
+  "desc": "Nâng Cấp tiếp theo của bạn được tăng một bậc."
+ },
+ {
+  "apiName": "DA_BacklineBlueprint",
+  "name": "Sơ Đồ Tuyến Sau",
+  "en_name": "Backline Blueprint",
+  "traits": [],
+  "desc": "Nhận 1 tướng 3 vàng không phải Đỡ Đòn và 1 Ấn phù hợp với hệ của tướng đó."
+ },
+ {
+  "apiName": "DA_BattleOfTheBands",
+  "name": "Ban Nhạc Đại Chiến",
+  "en_name": "Battle of the Bands",
+  "traits": [],
+  "desc": "Nếu bạn có Ban Nhạc đang kích hoạt trở lên, đội của bạn nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật."
+ },
+ {
+  "apiName": "DA_BigGrabBag",
+  "name": "Túi Đồ Cỡ Đại",
+  "en_name": "Big Grab Bag",
+  "traits": [],
+  "desc": "Nhận 3 trang bị thành phần ngẫu nhiên, vàng và 1 Búa Rèn."
+ },
+ {
+  "apiName": "DA_BirthdayPresent",
+  "name": "Quà Sinh Nhật",
+  "en_name": "Birthday Present",
+  "traits": [],
+  "desc": "Nhận một tướng 2 sao và vàng mỗi lần bạn lên cấp. Bậc của tướng sẽ là cấp của bạn trừ (tối đa: vàng)."
+ },
+ {
+  "apiName": "DA_VIPAccess",
+  "name": "Hộp Mù",
+  "en_name": "Blind Box",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất vàng."
+ },
+ {
+  "apiName": "DA_VIPAccessII",
+  "name": "Túi Mù II",
+  "en_name": "Blind Box II",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên, nhưng mất vàng."
+ },
+ {
+  "apiName": "DA_VIPAccessIIPlus",
+  "name": "Hộp Mù II",
+  "en_name": "Blind Box II",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên, nhưng mất vàng."
+ },
+ {
+  "apiName": "DA_VIPAccessPlus",
+  "name": "Hộp Mù",
+  "en_name": "Blind Box",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất vàng."
+ },
+ {
+  "apiName": "DA_VIPAccessPlusPlus",
+  "name": "Hộp Mù",
+  "en_name": "Blind Box",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên, nhưng mất vàng."
+ },
+ {
+  "apiName": "DA_BodyguardTraining",
+  "name": "Huấn Luyện Cận Vệ",
+  "en_name": "Bodyguard Training",
+  "traits": [],
+  "desc": "Các đồng minh nhận Giáp và Kháng Phép, tăng thêm với mỗi cấp người chơi. Chung Kết Thế Giới Thời Đại Công Nghệ, 2022"
+ },
+ {
+  "apiName": "DA_BonusGift",
+  "name": "Quà Tặng Thêm",
+  "en_name": "Bonus Gifts",
+  "traits": [],
+  "desc": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có cơ hội nhận được 1 hộp vật phẩm xám. Nhận hộp vật phẩm xám."
+ },
+ {
+  "apiName": "DA_BonusGiftPlus",
+  "name": "Quà Tặng Thêm+",
+  "en_name": "Bonus Gifts+",
+  "traits": [],
+  "desc": "Bất cứ khi nào bạn mở hộp vật phẩm, bạn có cơ hội nhận được 1 hộp vật phẩm xám. Nhận hộp vật phẩm xám."
+ },
+ {
+  "apiName": "DA_BoosterBox",
+  "name": "Hộp Tăng Cường",
+  "en_name": "Booster Box",
+  "traits": [],
+  "desc": "Ngay bây giờ và vào thời điểm bắt đầu của vòng tiếp theo, nhận 1 gói tướng. (Đảm bảo có ít nhất một tướng dạng ba chiều!)"
+ },
+ {
+  "apiName": "DA_BoosterPack",
+  "name": "Gói Tăng Cường",
+  "en_name": "Booster Pack",
+  "traits": [],
+  "desc": "Nhận các tướng ngẫu nhiên có tổng giá là vàng. (Đảm bảo có ít nhất một tướng vàng!)"
+ },
+ {
+  "apiName": "DA_BoosterPackPlus",
+  "name": "Gói Tăng Cường+",
+  "en_name": "Booster Pack+",
+  "traits": [],
+  "desc": "Nhận các tướng ngẫu nhiên có tổng giá là vàng. (Đảm bảo có ít nhất một tướng vàng!)"
+ },
+ {
+  "apiName": "DA_BoosterPackPlusPlus",
+  "name": "Gói Tăng Cường++",
+  "en_name": "Booster Pack++",
+  "traits": [],
+  "desc": "Nhận các tướng ngẫu nhiên có tổng giá là vàng. (Đảm bảo có ít nhất một tướng vàng!)"
+ },
+ {
+  "apiName": "DA_BoxingLessons",
+  "name": "Tập Chịu Đòn",
+  "en_name": "Boxing Lessons",
+  "traits": [],
+  "desc": "Đội của bạn nhận Máu với mỗi đồng minh bắt đầu giao tranh ở 2 hàng đầu."
+ },
+ {
+  "apiName": "DA_BranchingOut",
+  "name": "Phân Nhánh",
+  "en_name": "Branching Out",
+  "traits": [],
+  "desc": "Nhận 1 Ấn ngẫu nhiên."
+ },
+ {
+  "apiName": "DA_BranchingOutPlus",
+  "name": "Phân Nhánh+",
+  "en_name": "Branching Out+",
+  "traits": [],
+  "desc": "Nhận 1 Ấn ngẫu nhiên và 1 Búa Rèn."
+ },
+ {
+  "apiName": "DA_BronzeForLifeI",
+  "name": "Tất Tay Bậc Đồng",
+  "en_name": "Bronze For Life",
+  "traits": [],
+  "desc": "Đội của bạn nhận Khuếch Đại Sát Thương cho mỗi tộc/hệ bậc Đồng."
+ },
+ {
+  "apiName": "DA_BronzeForLifeII",
+  "name": "Tất Tay Bậc Đồng II",
+  "en_name": "Bronze For Life II",
+  "traits": [],
+  "desc": "Đội của bạn nhận Khuếch Đại Sát Thương và Giáp & Kháng Phép cho mỗi tộc/hệ bậc Đồng."
+ },
+ {
+  "apiName": "DA_BuildABud",
+  "name": "Tự Lập Đội",
+  "en_name": "Build A Bud",
+  "traits": [],
+  "desc": "Nhận 1 tướng vàng sao ngẫu nhiên. Nhận vàng."
+ },
+ {
+  "apiName": "DA_BundleOShrooms",
+  "name": "Bó Nấm II",
+  "en_name": "Bundle o' Shrooms II",
+  "traits": [],
+  "desc": "Nhận nấm, mỗi cây cho lượt đổi, XP hoặc Máu Linh Thú. Nấm có một tỉ lệ nhỏ trở nên KHỔNG LỒ và cho gấp đôi chiến lợi phẩm."
+ },
+ {
+  "apiName": "DA_BundleOShrooms",
+  "name": "Bó Nấm",
+  "en_name": "Bundle o' Shrooms",
+  "traits": [],
+  "desc": "Nhận nấm, mỗi cây cho lượt đổi, XP hoặc Máu Linh Thú. Nấm có một tỉ lệ nhỏ trở nên KHỔNG LỒ và cho gấp đôi chiến lợi phẩm."
+ },
+ {
+  "apiName": "DA_CalculatedLoss",
+  "name": "Thua Có Tính Toán",
+  "en_name": "Calculated Loss",
+  "traits": [],
+  "desc": "Sau khi thua giao tranh, nhận vàng và 1 lượt đổi Cửa Hàng miễn phí."
+ },
+ {
+  "apiName": "DA_CalledShot",
+  "name": "Đòn Quyết Định",
+  "en_name": "Called Shot",
+  "traits": [],
+  "desc": "Đặt chuỗi thắng của bạn thành + . Nhận vàng."
+ },
+ {
+  "apiName": "DA_CapitalGainsI",
+  "name": "Tăng Vốn",
+  "en_name": "Capital Gains",
+  "traits": [],
+  "desc": "Tích trữ vàng bằng với lượng lợi tức bạn kiếm được. Ở vòng - , nhận lượng vàng bằng số vàng đã tích trữ. Nhận ngay vàng."
+ },
+ {
+  "apiName": "DA_CapitalGainsII",
+  "name": "Tăng Vốn II",
+  "en_name": "Capital Gains II",
+  "traits": [],
+  "desc": "Tích trữ vàng bằng với lượng lợi tức bạn kiếm được. Ở vòng - , nhận lượng vàng bằng số vàng đã tích trữ. Nhận ngay vàng."
+ },
+ {
+  "apiName": "DA_CaretakersAlly",
+  "name": "Đồng Minh Của Bụt",
+  "en_name": "Caretaker's Ally",
+  "traits": [],
+  "desc": "Nhận ngay 1 tướng 2 vàng ngẫu nhiên. Mỗi lần thăng cấp, nhận được tướng này một lần nữa."
+ },
+ {
+  "apiName": "DA_CasterApprentice",
+  "name": "Thuật Sư Tập Sự",
+  "en_name": "Caster Apprentice",
+  "traits": [],
+  "desc": "Nhận 1 Nước Mắt Nữ Thần. Sau giao tranh người chơi, nhận 1 Gậy Quá Khổ."
+ },
+ {
+  "apiName": "DA_BeltSmith1",
+  "name": "Thợ Rèn Đai",
+  "en_name": "Beltsmith",
+  "traits": [],
+  "desc": "Nhận trang bị hoàn chỉnh ngẫu nhiên được ghép từ Đai Khổng Lồ."
+ },
+ {
+  "apiName": "DA_BeltSmith2",
+  "name": "Thợ Rèn Đai II",
+  "en_name": "Beltsmith II",
+  "traits": [],
+  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ghép từ Đai Khổng Lồ ngay lập tức và 1 trang bị nữa sau vòng đấu."
+ },
+ {
+  "apiName": "DA_StaffSmith1",
+  "name": "Thợ Rèn Gậy",
+  "en_name": "Staffsmith",
+  "traits": [],
+  "desc": "Nhận trang bị hoàn chỉnh ngẫu nhiên được ghép từ Gậy Quá Khổ."
+ },
+ {
+  "apiName": "DA_SwordSmith1",
+  "name": "Thợ Rèn Kiếm",
+  "en_name": "Swordsmith",
+  "traits": [],
+  "desc": "Nhận trang bị hoàn chỉnh ngẫu nhiên được ghép từ Kiếm B.F."
+ },
+ {
+  "apiName": "DA_CelestialBlessingI",
+  "name": "Thiên Giới Ban Phước",
+  "en_name": "Celestial Blessing",
+  "traits": [],
+  "desc": "Đội của bạn nhận Hút Máu Toàn Phần. Lượng hồi máu phụ trội sẽ được chuyển thành lá chắn, tối đa Máu."
+ },
+ {
+  "apiName": "DA_CelestialBlessingII",
+  "name": "Phước Lành Vũ Trụ II",
+  "en_name": "Celestial Blessing II",
+  "traits": [],
+  "desc": "Đội của bạn nhận Hút Máu Toàn Phần. Lượng hồi máu phụ trội sẽ được chuyển thành lá chắn, tối đa Máu."
+ },
+ {
+  "apiName": "DA_CelestialBlessingIII",
+  "name": "Phước Lành Vũ Trụ III",
+  "en_name": "Celestial Blessing III",
+  "traits": [],
+  "desc": "Đội của bạn nhận Hút Máu Toàn Phần. Lượng hồi máu phụ trội sẽ được chuyển thành lá chắn, tối đa Máu."
+ },
+ {
+  "apiName": "DA_ChallengersGrace",
+  "name": "Ân Huệ Thách Đấu",
+  "en_name": "Challenger's Grace",
+  "traits": [],
+  "desc": "Ở đầu giao tranh, đồng minh tăng Tốc Độ Đánh trong giây. Khi tham gia hạ gục, đồng minh lướt tới mục tiêu tiếp theo và nhận lại hiệu ứng này."
+ },
+ {
+  "apiName": "DA_ChampDelivery",
+  "name": "Phân Phối Tướng",
+  "en_name": "Champ Delivery",
+  "traits": [],
+  "desc": "Nhận tướng vàng. Sau vòng, nhận thêm tướng cùng bậc."
+ },
+ {
+  "apiName": "DA_ChampDeliveryPlus",
+  "name": "Phân Phối Tướng+",
+  "en_name": "Champ Delivery+",
+  "traits": [],
+  "desc": "Nhận tướng vàng. Sau vòng, nhận thêm tướng cùng bậc."
+ },
+ {
+  "apiName": "DA_ChampDeliveryPlusPlus",
+  "name": "Phân Phối Tướng++",
+  "en_name": "Champ Delivery++",
+  "traits": [],
+  "desc": "Nhận tướng vàng. Sau vòng, nhận thêm tướng cùng bậc."
+ },
+ {
+  "apiName": "DA_ChampionAirdrop",
+  "name": "Tiếp Tế Tướng",
+  "en_name": "Champion Airdrop",
+  "traits": [],
+  "desc": "Nhận ngay tướng vàng và thêm tướng nữa cùng bậc giá sau vòng. Sau mỗi lần thả vật phẩm, tăng thời gian chờ giữa các vòng và số lượng tướng thêm ."
+ },
+ {
+  "apiName": "DA_CheatCode",
+  "name": "Mã Gian Lận",
+  "en_name": "Cheat Code",
+  "traits": [],
+  "desc": "Ngay bây giờ và khi bắt đầu mỗi vòng đấu, nhận được một mã gian lận mới. Lần đầu tiên bạn thực hiện chính xác chuỗi hành động đó, nhận một phần thưởng."
+ },
+ {
+  "apiName": "DA_CheatCodeGold",
+  "name": "Mã Gian Lận II",
+  "en_name": "Cheat Code II",
+  "traits": [],
+  "desc": "Ngay bây giờ và khi bắt đầu mỗi vòng đấu, nhận được một mã gian lận mới. Lần đầu tiên bạn thực hiện chính xác chuỗi hành động đó, nhận một phần thưởng."
+ },
+ {
+  "apiName": "DA_CheatCodePrismatic",
+  "name": "Mã Gian Lận III",
+  "en_name": "Cheat Code III",
+  "traits": [],
+  "desc": "Ngay bây giờ và khi bắt đầu mỗi vòng đấu, nhận được một mã gian lận mới. Lần đầu tiên bạn thực hiện chính xác chuỗi hành động đó, nhận một phần thưởng."
+ },
+ {
+  "apiName": "DA_ClearMind",
+  "name": "Thông Thoáng",
+  "en_name": "Clear Mind",
+  "traits": [],
+  "desc": "Nếu không có tướng trong hàng chờ khi kết thúc giao tranh người chơi, nhận XP."
+ },
+ {
+  "apiName": "DA_ClockworkAccelerator",
+  "name": "Động Cơ Tăng Tốc",
+  "en_name": "Clockwork Accelerator",
+  "traits": [],
+  "desc": "Đội của bạn được tăng Tốc Độ Đánh sau mỗi giây giao tranh."
+ },
+ {
+  "apiName": "DA_Cloning",
+  "name": "Nhân Bản",
+  "en_name": "Cloning",
+  "traits": [],
+  "desc": "Sau mỗi giao tranh người chơi, nhận 1 bản sao của một tướng ngẫu nhiên trên bàn đấu của bạn. Nếu bạn có ít hơn tướng khác nhau, bạn có thể nhận vàng thay vì tướng."
+ },
+ {
+  "apiName": "DA_ClutteredMind",
+  "name": "Bừa Bộn",
+  "en_name": "Cluttered Mind",
+  "traits": [],
+  "desc": "Nhận tướng vàng ngay lập tức. Nếu hàng chờ của bạn đầy khi kết thúc giao tranh người chơi, nhận XP."
+ },
+ {
+  "apiName": "DA_CognitiveTax",
+  "name": "Thuế Nhận Thức",
+  "en_name": "Cognitive Tax",
+  "traits": [],
+  "desc": "Nhận vàng và XP."
+ },
+ {
+  "apiName": "DA_CognitiveTaxPlus",
+  "name": "Thuế Nhận Thức+",
+  "en_name": "Cognitive Tax+",
+  "traits": [],
+  "desc": "Nhận vàng và XP."
+ },
+ {
+  "apiName": "DA_ComebackStory",
+  "name": "Cố Gắng Lật Kèo",
+  "en_name": "Comeback Story",
+  "traits": [],
+  "desc": "Đội của bạn nhận Máu và Tốc Độ Đánh với mỗi Máu người chơi đã mất."
+ },
+ {
+  "apiName": "DA_CommerceCore",
+  "name": "Trung Tâm Thương Mại",
+  "en_name": "Commerce Core",
+  "traits": [],
+  "desc": "Nhận lượt đổi cửa hàng miễn phí ngay lập tức và lượt đổi mỗi vòng đấu cho đến hết trận."
+ },
+ {
+  "apiName": "DA_ConstructACompanion",
+  "name": "Người Bạn Vàng",
+  "en_name": "Construct a Companion",
+  "traits": [],
+  "desc": "Tướng vàng tiếp theo bạn mua được nâng lên sao. Nhận vàng."
+ },
+ {
+  "apiName": "DA_ForgeAFriend",
+  "name": "Chế Tạo Bằng Hữu",
+  "en_name": "Forge A Friend",
+  "traits": [],
+  "desc": "Tướng vàng tiếp theo bạn mua được nâng lên sao. Nhận vàng."
+ },
+ {
+  "apiName": "DA_Corrosion",
+  "name": "Ăn Mòn",
+  "en_name": "Corrosion",
+  "traits": [],
+  "desc": "Tướng địch đứng ở 2 hàng trên sẽ bị mất Giáp và Kháng Phép sau mỗi giây."
+ },
+ {
+  "apiName": "DA_CritQuintessence",
+  "name": "Ngọc Chí Mạng",
+  "en_name": "Crit Rune",
+  "traits": [],
+  "desc": "Nhận vàng. Đội của bạn nhận Tỉ Lệ Chí Mạng."
+ },
+ {
+  "apiName": "DA_CritQuintessence",
+  "name": "Ngọc Chí Mạng+",
+  "en_name": "Crit Rune+",
+  "traits": [],
+  "desc": "Nhận vàng. Đội của bạn nhận Tỉ Lệ Chí Mạng."
+ },
+ {
+  "apiName": "DA_CursedCrown",
+  "name": "Vương Miện Hắc Hóa",
+  "en_name": "Cursed Crown",
+  "traits": [],
+  "desc": "Tăng + số lượng tướng tối đa, nhưng bạn sẽ nhận gấp đôi sát thương lên Linh Thú khi thua giao tranh người chơi."
+ },
+ {
+  "apiName": "DA_GoldDestiny",
+  "name": "Vận Mệnh Vàng",
+  "en_name": "Gold Destiny",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_GoldDestinyPlus",
+  "name": "Vận Mệnh Vàng+",
+  "en_name": "Gold Destiny+",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Vàng ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_PrismaticDestiny",
+  "name": "Vận Mệnh Kim Cương",
+  "en_name": "Prismatic Destiny",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_PrismaticDestinyPlus",
+  "name": "Vận Mệnh Kim Cương+",
+  "en_name": "Prismatic Destiny+",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Kim Cương ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_SilverDestiny",
+  "name": "Vận Mệnh Bạc",
+  "en_name": "Silver Destiny",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Bạc và vàng."
+ },
+ {
+  "apiName": "DA_SilverDestinyPlus",
+  "name": "Vận Mệnh Bạc+",
+  "en_name": "Silver Destiny+",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Bạc và vàng."
+ },
+ {
+  "apiName": "DA_SilverDestinyPlusPlus",
+  "name": "Vận Mệnh Bạc++",
+  "en_name": "Silver Destiny++",
+  "traits": [],
+  "desc": "Nhận 1 Nâng Cấp Bạc và vàng."
+ },
+ {
+  "apiName": "DA_DoubleTrouble",
+  "name": "Cặp Đôi Hoàn Cảnh",
+  "en_name": "Double Trouble",
+  "traits": [],
+  "desc": "Khi triển khai đúng 2 bản sao của một tướng, cả 2 tướng đó được tăng SMCK & SMPT, và Giáp & Kháng Phép. Khi ghép tướng 3 sao, nhận 1 bản sao 2 sao."
+ },
+ {
+  "apiName": "DA_DuoQueue",
+  "name": "Hàng Chờ Đấu Đôi",
+  "en_name": "Duo Queue",
+  "traits": [],
+  "desc": "Nhận 2 tướng 5 vàng ngẫu nhiên và 2 bản sao của một trang bị thành phần ngẫu nhiên."
+ },
+ {
+  "apiName": "DA_DuplicatorDeal",
+  "name": "Ưu Đãi Nhân Bản",
+  "en_name": "Duplicator Deal",
+  "traits": [],
+  "desc": "Nhận Máy Sao Chép Tướng. Bạn không thể nâng tướng lên 3 sao nữa."
+ },
+ {
+  "apiName": "DA_EarlyLearnings",
+  "name": "Bài Học Sơ Khai",
+  "en_name": "Early Learnings",
+  "traits": [],
+  "desc": "Đội của bạn nhận % Sức Mạnh Công Kích & Sức Mạnh Phép Thuật. Lượng này sẽ tăng thêm % sau mỗi giao tranh người chơi. Tướng 1 vàng nhận gấp đôi."
+ },
+ {
+  "apiName": "DA_ElectrochargeI",
+  "name": "Tụ Điện",
+  "en_name": "Electrocharge",
+  "traits": [],
+  "desc": "Mỗi khi đồng minh nhận đòn đánh, họ sẽ gây - (dựa trên Giai Đoạn hiện tại) sát thương phép lên kẻ địch gần đó ( giây hồi chiêu)."
+ },
+ {
+  "apiName": "DA_ElectrochargeII",
+  "name": "Tụ Điện II",
+  "en_name": "Electrocharge II",
+  "traits": [],
+  "desc": "Mỗi khi đồng minh nhận đòn đánh, họ sẽ gây - (dựa trên Giai Đoạn hiện tại) sát thương phép lên kẻ địch gần đó ( giây hồi chiêu)."
+ },
+ {
+  "apiName": "DA_EpicRolldown",
+  "name": "Xúc Xắc Hoành Tráng",
+  "en_name": "Epic Rolldown",
+  "traits": [],
+  "desc": "Khi đạt Cấp , nhận lượt đổi Cửa Hàng. Giải Vô Địch Runeterra Tái Hợp, 2023"
+ },
+ {
+  "apiName": "DA_Epoch",
+  "name": "Kỷ Nguyên",
+  "en_name": "Epoch",
+  "traits": [],
+  "desc": "Ngay lập tức, và khi bắt đầu mỗi giai đoạn, nhận XP và lượt đổi miễn phí."
+ },
+ {
+  "apiName": "DA_EpochPlus",
+  "name": "Kỷ Nguyên+",
+  "en_name": "Epoch+",
+  "traits": [],
+  "desc": "Ngay lập tức, và khi bắt đầu mỗi giai đoạn, nhận XP và lượt đổi miễn phí."
+ },
+ {
+  "apiName": "DA_ExplosiveGrowth",
+  "name": "Tăng Trưởng Bùng Nổ",
+  "en_name": "Explosive Growth",
+  "traits": [],
+  "desc": "Nhận XP ngay bây giờ và khi bắt đầu vòng đấu tiếp theo."
+ },
+ {
+  "apiName": "DA_ExplosiveGrowthPlus",
+  "name": "Tăng Trưởng Bùng Nổ+",
+  "en_name": "Explosive Growth+",
+  "traits": [],
+  "desc": "Nhận XP ngay bây giờ và khi bắt đầu vòng đấu tiếp theo."
+ },
+ {
+  "apiName": "DA_FeelingLucky",
+  "name": "Cảm Thấy May Mắn",
+  "en_name": "Feeling Lucky",
+  "traits": [],
+  "desc": "Nhận vàng, sau đó tung đồng xu. Nếu ra mặt ngửa, nhận thêm vàng."
+ },
+ {
+  "apiName": "DA_FeelingLucky",
+  "name": "Cảm Thấy May Mắn+",
+  "en_name": "Feeling Lucky+",
+  "traits": [],
+  "desc": "Nhận vàng, sau đó tung đồng xu. Nếu ra mặt ngửa, nhận thêm vàng."
+ },
+ {
+  "apiName": "DA_FighterApprentice",
+  "name": "Đấu Sĩ Tập Sự",
+  "en_name": "Fighter Apprentice",
+  "traits": [],
+  "desc": "Nhận Găng Đấu Tập. Sau giao tranh người chơi, nhận 1 Giáp Lưới."
+ },
+ {
+  "apiName": "DA_FighterFlightII",
+  "name": "Phi Đội Đấu Sĩ II",
+  "en_name": "Fighter Flight II",
+  "traits": [],
+  "desc": "Tướng Đấu Sĩ và Sát Thủ của bạn di chuyển nhanh hơn và nhận Tốc Độ Đánh. Các hiệu ứng thưởng này được nhân đôi khi còn dưới Máu."
+ },
+ {
+  "apiName": "DA_FighterFlight",
+  "name": "Phi Đội Đấu Sĩ",
+  "en_name": "Fighter Flight",
+  "traits": [],
+  "desc": "Tướng Đấu Sĩ và Sát Thủ của bạn di chuyển nhanh hơn và nhận Tốc Độ Đánh. Các hiệu ứng thưởng này được nhân đôi khi còn dưới Máu."
+ },
+ {
+  "apiName": "DA_FindYourCenter",
+  "name": "Tiền Vệ Trung Tâm",
+  "en_name": "Find Your Center",
+  "traits": [],
+  "desc": "Tướng bắt đầu giao tranh ở chính giữa hàng trên sẽ được nhận Khuếch Đại Sát Thương và Máu tối đa."
+ },
+ {
+  "apiName": "DA_FocusedFire",
+  "name": "Tập Trung Hỏa Lực",
+  "en_name": "Focused Fire",
+  "traits": [],
+  "desc": "Đội của bạn nhận thêm Sức Mạnh Công Kích. Cứ mỗi giây, họ nhận thêm nữa."
+ },
+ {
+  "apiName": "DA_18_FOURcing",
+  "name": "Ép Bốn",
+  "en_name": "FOURcing",
+  "traits": [],
+  "desc": "Nhận 1 tướng 4 vàng ngẫu nhiên. Với mỗi trang bị được gắn trên tướng đó, đội của bạn nhận máu."
+ },
+ {
+  "apiName": "DA_FourFourTime",
+  "name": "Nhịp 4/4",
+  "en_name": "4/4 Time",
+  "traits": [],
+  "desc": "Nhận vàng, Máu Người Chơi, và lượt đổi ngay bây giờ, cùng 1 tướng vàng ngẫu nhiên trong vòng đấu."
+ },
+ {
+  "apiName": "DA_ThreeFourTime",
+  "name": "Nhịp 3/4",
+  "en_name": "3/4 Time",
+  "traits": [],
+  "desc": "Nhận vàng, Máu Người Chơi, và lượt đổi ngay bây giờ, cùng 1 tướng vàng ngẫu nhiên trong vòng đấu."
+ },
+ {
+  "apiName": "DA_FrontlineFoundation",
+  "name": "Củng Cố Tuyến Trước",
+  "en_name": "Frontline Foundation",
+  "traits": [],
+  "desc": "Nhận 1 tướng Đỡ Đòn 1 vàng 2 sao và 1 Ấn phù hợp với hệ của tướng đó."
+ },
+ {
+  "apiName": "DA_FutureFocused",
+  "name": "Định Hướng Tương Lai",
+  "en_name": "Future Focused",
+  "traits": [],
+  "desc": "Linh Thú của bạn mất Máu, nhưng sau giao tranh người chơi, nhận tướng 4 vàng và vàng."
+ },
+ {
+  "apiName": "DA_GainGold",
+  "name": "Nhận 21 Vàng",
+  "en_name": "Gain 21 Gold",
+  "traits": [],
+  "desc": "Nhận vàng."
+ },
+ {
+  "apiName": "DA_GainGold",
+  "name": "Nhận 28 Vàng",
+  "en_name": "Gain 28 Gold",
+  "traits": [],
+  "desc": "Nhận vàng."
+ },
+ {
+  "apiName": "DA_GiantAndMighty",
+  "name": "To Lớn & Mạnh Mẽ",
+  "en_name": "Giant and Mighty",
+  "traits": [],
+  "desc": "Đội của bạn hóa lớn, được tăng Máu và Máu tối đa."
+ },
+ {
+  "apiName": "DA_GildedSteel",
+  "name": "Thép Mạ Vàng",
+  "en_name": "Gilded Steel",
+  "traits": [],
+  "desc": "Nhận 2 tướng 5 vàng. Nếu bạn triển khai ít nhất 1 tướng 5 vàng, các tướng từ 1 đến 4 vàng của bạn nhận được Chống Chịu. Tactician’s Crown K.O. Đại Chiến Anh Hùng, 2025"
+ },
+ {
+  "apiName": "DA_GlassCannon_Silver",
+  "name": "Lấy Công Bù Thủ",
+  "en_name": "Glass Cannon",
+  "traits": [],
+  "desc": "Đồng minh bắt đầu giao tranh ở hàng sau sẽ khởi đầu với Máu nhưng được tăng Khuếch Đại Sát Thương."
+ },
+ {
+  "apiName": "DA_GlassCannon_Gold",
+  "name": "Lấy Công Bù Thủ II",
+  "en_name": "Glass Cannon II",
+  "traits": [],
+  "desc": "Đồng minh bắt đầu giao tranh ở hàng sau sẽ khởi đầu với Máu nhưng được tăng Khuếch Đại Sát Thương."
+ },
+ {
+  "apiName": "DA_GoingLong",
+  "name": "Thích Mở Rộng",
+  "en_name": "Going Long",
+  "traits": [],
+  "desc": "Bạn sẽ không còn nhận được lợi tức. Nhận ngay vàng. Nhận XP sau mỗi giao tranh người chơi. Lợi tức là lượng vàng bạn nhận được thêm từ mỗi vàng bạn giữ lại."
+ },
+ {
+  "apiName": "DA_GoodForSomethingI",
+  "name": "Được Cái Này Mất Cái Kia",
+  "en_name": "Good For Something",
+  "traits": [],
+  "desc": "Tướng không mang trang bị có xác suất rơi ra vàng khi hy sinh."
+ },
+ {
+  "apiName": "DA_GoodFOURtune",
+  "name": "May Mắn Nhân Bốn",
+  "en_name": "Good FOURtune",
+  "traits": [],
+  "desc": "Mở một cửa hàng gồm các tướng 4 vàng 2 sao. Bạn chỉ có thể mua 1. Nhận vàng."
+ },
+ {
+  "apiName": "DA_GroupHugI",
+  "name": "Ôm Tập Thể",
+  "en_name": "Group Hug",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Đồng minh sẽ tăng cho các đồng minh liền kề khác Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn."
+ },
+ {
+  "apiName": "DA_GroupHugII",
+  "name": "Ôm Tập Thể II",
+  "en_name": "Group Hug II",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Đồng minh sẽ tăng cho các đồng minh liền kề khác Giáp và Kháng Phép. Hiệu ứng này có thể cộng dồn."
+ },
+ {
+  "apiName": "DA_HardBargain",
+  "name": "Thương Vụ Khó Xơi",
+  "en_name": "Hard Bargain",
+  "traits": [],
+  "desc": "Bạn không thể chọn phần thưởng trong Vòng Đi Chợ. Nhận thêm máu người chơi và vàng mỗi vòng đi chợ. Khi bạn không chọn Phần Thưởng Ở Vòng Đi Chợ, bạn sẽ được trao 1 tướng chưa có người chọn cùng trang bị đi kèm."
+ },
+ {
+  "apiName": "DA_HealingOrbsI",
+  "name": "Cầu Hồi Phục",
+  "en_name": "Healing Orbs",
+  "traits": [],
+  "desc": "Khi 1 kẻ địch bị hạ gục, 1 đồng minh gần đó sẽ được hồi Máu."
+ },
+ {
+  "apiName": "DA_HealingOrbsII",
+  "name": "Cầu Hồi Phục II",
+  "en_name": "Healing Orbs II",
+  "traits": [],
+  "desc": "Khi 1 kẻ địch bị hạ gục, 1 đồng minh gần đó sẽ được hồi Máu."
+ },
+ {
+  "apiName": "DA_HedgeFund",
+  "name": "Quỹ Phòng Hộ",
+  "en_name": "Hedge Fund",
+  "traits": [],
+  "desc": "Nhận vàng. Lợi tức tối đa của bạn tăng lên thành 10."
+ },
+ {
+  "apiName": "DA_HoldTheLine",
+  "name": "Giữ Vững Hàng Ngũ",
+  "en_name": "Hold the Line",
+  "traits": [],
+  "desc": "Các đồng minh ở 2 hàng sau nhận Sức Mạnh Phép Thuật và Sức Mạnh Công Kích với mỗi đồng minh bắt đầu giao tranh ở hàng trên."
+ },
+ {
+  "apiName": "DA_Hustler",
+  "name": "Sống Vội",
+  "en_name": "Hustler",
+  "traits": [],
+  "desc": "Bạn không còn lợi tức, nhưng sẽ nhận vàng khi bắt đầu mỗi vòng giao tranh người chơi. Nhận ngay vàng. Lợi tức là lượng vàng bạn nhận được thêm từ mỗi vàng bạn giữ lại."
+ },
+ {
+  "apiName": "DA_InvestmentStrategyI",
+  "name": "Chiến Thuật Đầu Tư",
+  "en_name": "Investment Strategy",
+  "traits": [],
+  "desc": "Tướng của bạn nhận thêm vĩnh viễn máu tối đa với mỗi vàng lợi tức bạn kiếm được. Nhận ngay vàng."
+ },
+ {
+  "apiName": "DA_InvestmentStrategy",
+  "name": "Chiến Thuật Đầu Tư II",
+  "en_name": "Investment Strategy II",
+  "traits": [],
+  "desc": "Tướng của bạn nhận thêm vĩnh viễn máu tối đa với mỗi vàng lợi tức bạn kiếm được. Lợi tức tối đa của bạn được tăng thêm . Nhận ngay vàng."
+ },
+ {
+  "apiName": "DA_ItsMeBaby",
+  "name": "Là Ta Đây",
+  "en_name": "It's Me, Baby",
+  "traits": [],
+  "desc": "Nhận 1 ô vô địch ở góc dưới bên phải. Tướng bên trong nhận Khuếch Đại Sát Thương và Tốc Độ Đánh, đồng thời rơi ra vàng mỗi lần tham gia hạ gục. Tactician's Crown Truyền Thuyết & Huyền Thoại, 2026"
+ },
+ {
+  "apiName": "DA_JeweledLotus_I",
+  "name": "Khảm Bảo Thạch",
+  "en_name": "Jeweled Lotus",
+  "traits": [],
+  "desc": "Đội của bạn nhận % Tỉ Lệ Chí Mạng và Chuẩn Xác. Chuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng."
+ },
+ {
+  "apiName": "DA_JeweledLotus_II",
+  "name": "Khảm Bảo Thạch II",
+  "en_name": "Jeweled Lotus II",
+  "traits": [],
+  "desc": "Đội của bạn nhận % Tỉ Lệ Chí Mạng, % Sát Thương Chí Mạng và Chuẩn Xác . Chuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng."
+ },
+ {
+  "apiName": "DA_Steamroll",
+  "name": "Giữ Nhịp",
+  "en_name": "Keeping Tempo",
+  "traits": [],
+  "desc": "Sau khi thắng giao tranh người chơi, nhận một lượt đổi Cửa Hàng miễn phí."
+ },
+ {
+  "apiName": "DA_KickStart",
+  "name": "Khởi Động Nhanh",
+  "en_name": "Kick Start",
+  "traits": [],
+  "desc": "Nhận 1 tướng vàng sao ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_Kingslayer",
+  "name": "Đồ Vương",
+  "en_name": "Kingslayer",
+  "traits": [],
+  "desc": "Sau khi thắng giao tranh người chơi, nhận vàng. Nếu đối thủ có nhiều máu hơn bạn, thay vào đó nhận Vàng. Nhận vàng."
+ },
+ {
+  "apiName": "DA_KnowledgeDownload",
+  "name": "Tải Xuống Tri Thức",
+  "en_name": "Knowledge Download",
+  "traits": [],
+  "desc": "Nhận XP."
+ },
+ {
+  "apiName": "DA_GainGold",
+  "name": "Tải Xuống Tri Thức II",
+  "en_name": "Knowledge Download II",
+  "traits": [],
+  "desc": "Nhận XP."
+ },
+ {
+  "apiName": "DA_KnowYourEnemy",
+  "name": "Nắm Rõ Đối Thủ",
+  "en_name": "Know Your Enemy",
+  "traits": [],
+  "desc": "Bạn có thể biết được đối thủ tiếp theo của mình. Đội của bạn nhận Khuếch Đại Sát Thương, tăng lên thành nếu bạn và đối thủ kích hoạt trùng tộc/hệ bất kỳ."
+ },
+ {
+  "apiName": "DA_LateGameScaling",
+  "name": "Thăng Tiến Cuối Trận",
+  "en_name": "Late Game Scaling",
+  "traits": [],
+  "desc": "Nhận XP khi bắt đầu vòng giao tranh người chơi. Các tướng 5 vàng của bạn nhận thêm Máu và Tốc Độ Đánh. Tactician's Crown Thành Phố Công Nghệ, 2025"
+ },
+ {
+  "apiName": "DA_LateGameSpecialist",
+  "name": "Hướng Đến Hồi Kết",
+  "en_name": "Late Game Specialist",
+  "traits": [],
+  "desc": "Khi bạn đạt Cấp , nhận vàng."
+ },
+ {
+  "apiName": "DA_LevelUp",
+  "name": "Thăng Cấp!",
+  "en_name": "Level Up!",
+  "traits": [],
+  "desc": "Khi bạn mua XP, nhận thêm XP. Ngay lập tức nhận XP."
+ },
+ {
+  "apiName": "DA_LoadedDice",
+  "name": "Gian Lận",
+  "en_name": "Loaded Dice",
+  "traits": [],
+  "desc": "Xúc xắc và xu của bạn có tỉ lệ may mắn hơn. Đổ một xúc xắc và nhận số vàng bằng với số điểm đổ được. Sau đó tung đồng xu và nhận vàng nếu tung ra mặt ngửa."
+ },
+ {
+  "apiName": "DA_MadScience",
+  "name": "Khoa Học Điên Rồ",
+  "en_name": "Mad Science",
+  "traits": [],
+  "desc": "Mỗi đồng minh ngẫu nhiên trở thành khổng lồ hoặc tí hon. Đơn vị khổng lồ nhận Máu tối đa cũng như Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Đơn vị tí hon nhận Chống Chịu và Tốc Độ Đánh"
+ },
+ {
+  "apiName": "DA_MakeshiftArmorI",
+  "name": "Giáp Tự Chế",
+  "en_name": "Makeshift Armor",
+  "traits": [],
+  "desc": "Các tướng không mang trang bị nhận Giáp và Kháng Phép."
+ },
+ {
+  "apiName": "DA_MakeshiftArmorII",
+  "name": "Giáp Tự Chế II",
+  "en_name": "Makeshift Armor II",
+  "traits": [],
+  "desc": "Các tướng không mang trang bị nhận Giáp và Kháng Phép."
+ },
+ {
+  "apiName": "DA_MaliciousMonetization",
+  "name": "Dòng Tiền Mờ Ám",
+  "en_name": "Malicious Monetization",
+  "traits": [],
+  "desc": "Nhận vàng. Trong vòng tiếp theo, tướng địch sẽ rớt ra vàng khi bị tiêu diệt."
+ },
+ {
+  "apiName": "DA_MarksmanApprentice",
+  "name": "Xạ Thủ Tập Sự",
+  "en_name": "Marksman Apprentice",
+  "traits": [],
+  "desc": "Nhận 1 Cung Gỗ. Sau giao tranh người chơi, nhận 1 Kiếm B.F."
+ },
+ {
+  "apiName": "DA_MissedConnections",
+  "name": "Kết Nối Gián Đoạn",
+  "en_name": "Missed Connections",
+  "traits": [],
+  "desc": "Nhận 1 bản sao của mỗi tướng 1 vàng."
+ },
+ {
+  "apiName": "DA_MoneyHungry_NotBroken",
+  "name": "Cơn Khát Vàng",
+  "en_name": "Money Hungry",
+  "traits": [],
+  "desc": "Nhận vàng ngay lập tức, sau đó nhận thêm vàng vào khởi đầu mỗi giai đoạn. Nhặt vàng sẽ khiến Linh Thú của bạn to hơn."
+ },
+ {
+  "apiName": "DA_MoneyHungryPlus",
+  "name": "Cơn Khát Vàng+",
+  "en_name": "Money Hungry+",
+  "traits": [],
+  "desc": "Nhận vàng ngay lập tức, sau đó nhận thêm vàng vào khởi đầu mỗi giai đoạn. Nhặt vàng sẽ khiến Linh Thú của bạn to hơn."
+ },
+ {
+  "apiName": "DA_MoneyMonsoon",
+  "name": "Bão Vàng",
+  "en_name": "Money Monsoon",
+  "traits": [],
+  "desc": "Nhận vàng ngay bây giờ và mỗi vòng đấu cho đến hết trận."
+ },
+ {
+  "apiName": "DA_NoScoutNoPivot",
+  "name": "NHẮM MẮT CHƠI BỪA",
+  "en_name": "NO SCOUT NO PIVOT",
+  "traits": [],
+  "desc": "Các tướng tham gia giao tranh người chơi không thể được đưa về hàng chờ hoặc bán. Tướng của bạn nhận Máu, Sức Mạnh Công Kích và Sức Mạnh Phép Thuật sau giao tranh người chơi."
+ },
+ {
+  "apiName": "DA_OneTwoFive",
+  "name": "Một, Hai, Năm!",
+  "en_name": "One, Two, Five!",
+  "traits": [],
+  "desc": "Nhận 1 trang bị thành phần ngẫu nhiên, 2 vàng và 1 tướng 5 vàng ngẫu nhiên"
+ },
+ {
+  "apiName": "DA_OneTwosThree",
+  "name": "Một, Hai, Ba",
+  "en_name": "One Twos Three",
+  "traits": [],
+  "desc": "Nhận 2 tướng 1 vàng, 2 tướng 2 vàng và 1 tướng 3 vàng."
+ },
+ {
+  "apiName": "DA_PandorasBench",
+  "name": "Hàng Chờ Pandora",
+  "en_name": "Pandora's Bench",
+  "traits": [],
+  "desc": "Ở đầu mỗi vòng đấu, các tướng ở ô ngoài cùng bên phải hàng chờ sẽ được chuyển đổi thành tướng ngẫu nhiên cùng giá tiền. Nhận vàng."
+ },
+ {
+  "apiName": "DA_PandorasBox",
+  "name": "Hộp Pandora",
+  "en_name": "Pandora's Box",
+  "traits": [],
+  "desc": "Tất cả tướng trên sân đấu của bạn sẽ vĩnh viễn chuyển thành tướng ngẫu nhiên với giá cao hơn 1 bậc (tối đa 5). Sau đó rèn lại tất cả trang bị của bạn, nhận 1 nâng cấp vàng ngẫu nhiên và nhận 1 trang bị hoàn chỉnh ngẫu nh"
+ },
+ {
+  "apiName": "DA_PatienceIsAVirtue",
+  "name": "Kiên Nhẫn Là Một Đức Tính",
+  "en_name": "Patience Is A Virtue",
+  "traits": [],
+  "desc": "Nhận ngay lượt đổi lại. Mỗi vòng đấu, nhận lượt đổi miễn phí nếu bạn không mua tướng ở vòng đấu trước."
+ },
+ {
+  "apiName": "DA_PatientStudy",
+  "name": "Kiên Nhẫn Học Tập",
+  "en_name": "Patient Study",
+  "traits": [],
+  "desc": "Sau giao tranh người chơi, nhận thêm XP nếu bạn thắng hoặc XP nếu bạn thua."
+ },
+ {
+  "apiName": "DA_Pinata",
+  "name": "Piñata",
+  "en_name": "Piñata",
+  "traits": [],
+  "desc": "Nhận 1 Hình Nhân mang Đai Khổng Lồ. Các hình nhân của bạn sẽ rơi ra 1 vàng với mỗi sát thương gánh chịu."
+ },
+ {
+  "apiName": "DA_PlotArmor",
+  "name": "Hào Quang Nhân Vật Chính",
+  "en_name": "Plot Armor",
+  "traits": [],
+  "desc": "Đội của bạn nhận Giáp và Kháng Phép. Sau khi còn dưới Máu, tăng hiệu ứng này lên thành cho đến hết giao tranh."
+ },
+ {
+  "apiName": "DA_PrismaticTicket",
+  "name": "Vé Kim Cương",
+  "en_name": "Prismatic Ticket",
+  "traits": [],
+  "desc": "Mỗi khi cửa hàng được đổi lại, bạn có % tỉ lệ nhận được thêm 1 lượt đổi miễn phí."
+ },
+ {
+  "apiName": "DA_19_PyramidScheme",
+  "name": "Mô Hình Đa Cấp Độ",
+  "en_name": "Pyramid Scheme",
+  "traits": [],
+  "desc": "Sau khi giao đấu với một người chơi chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này. Bắt Đầu Vòng Đấu: Nhận vàng với mỗi người chơi trong Mô Hình, hoặc vàng nếu tất cả"
+ },
+ {
+  "apiName": "DA_19_PyramidScheme_Level2",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 2",
+  "en_name": "Pyramid Scheme, Level 2",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này."
+ },
+ {
+  "apiName": "DA_19_PyramidScheme_Level3",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 3",
+  "en_name": "Pyramid Scheme, Level 3",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này."
+ },
+ {
+  "apiName": "DA_19_PyramidScheme_Level4",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 4",
+  "en_name": "Pyramid Scheme, Level 4",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp, đánh cắp vàng từ họ và cho họ 1 bản sao yếu hơn của nâng cấp này."
+ },
+ {
+  "apiName": "DA_19_PyramidScheme_Level5",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 5",
+  "en_name": "Pyramid Scheme, Level 5",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này."
+ },
+ {
+  "apiName": "DA_19_PyramidScheme_Level6",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 6",
+  "en_name": "Pyramid Scheme, Level 6",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp vàng từ họ và cho họ 1 bản sao yếu hơn của nâng cấp này."
+ },
+ {
+  "apiName": "DA_19_PyramidScheme_Level7",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 7",
+  "en_name": "Pyramid Scheme, Level 7",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này."
+ },
+ {
+  "apiName": "DA_19_PyramidScheme_Level8",
+  "name": "Mô Hình Đa Cấp Độ, Cấp 8",
+  "en_name": "Pyramid Scheme, Level 8",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Nếu đối thủ của bạn chưa nằm trong Mô Hình Đa Cấp Độ, đánh cắp vàng từ họ và cho họ một bản sao yếu hơn của nâng cấp này."
+ },
+ {
+  "apiName": "DA_QuickStreaks",
+  "name": "Tích Chuỗi Nhanh",
+  "en_name": "Quick Streaks",
+  "traits": [],
+  "desc": "Bạn nhận được gấp đôi tiến trình chuỗi thắng và chuỗi thua. Nhận vàng."
+ },
+ {
+  "apiName": "DA_19_RareCollection",
+  "name": "Bộ Sưu Tập Hiếm",
+  "en_name": "Rare Collection",
+  "traits": [],
+  "desc": "Đội của bạn nhận Máu và Tốc Độ Đánh với mỗi tướng có thể mở khóa khác nhau được triển khai."
+ },
+ {
+  "apiName": "DA_ReunionShowI",
+  "name": "Chương Trình Đoàn Tụ",
+  "en_name": "Reunion Show",
+  "traits": [],
+  "desc": "Nhận các tướng có tổng giá trị vàng cùng chung 1 tộc/hệ."
+ },
+ {
+  "apiName": "DA_ReunionShowII",
+  "name": "Chương Trình Đoàn Tụ II",
+  "en_name": "Reunion Show II",
+  "traits": [],
+  "desc": "Nhận các tướng có tổng giá trị vàng cùng chung 1 tộc/hệ."
+ },
+ {
+  "apiName": "DA_RollingForDays",
+  "name": "Xúc Xắc Vô Tận",
+  "en_name": "Rolling For Days",
+  "traits": [],
+  "desc": "Nhận lượt đổi Cửa Hàng miễn phí."
+ },
+ {
+  "apiName": "DA_Royalties",
+  "name": "Tiền Bản Quyền",
+  "en_name": "Royalties",
+  "traits": [],
+  "desc": "Nhận 1 Vương Miện Chiến Thuật và vàng. Mỗi vòng đấu cho đến hết trận, nhận vàng."
+ },
+ {
+  "apiName": "DA_Omelas",
+  "name": "Hình Nhân Hiến Tế",
+  "en_name": "Sacrificial Dummy",
+  "traits": [],
+  "desc": "Nhận 1 Hình Nhân với Chống Chịu. Khi nó còn sống, mọi sát thương các tướng của bạn phải gánh chịu sẽ được chuyển hướng sang hình nhân."
+ },
+ {
+  "apiName": "DA_ShoppingSpree",
+  "name": "Tín Đồ Mua Sắm",
+  "en_name": "Shopping Spree",
+  "traits": [],
+  "desc": "Khi bạn thăng cấp, nhận số lượt đổi Cửa Hàng tương đương với cấp của bạn + . Nhận vàng."
+ },
+ {
+  "apiName": "DA_SilverSpoon",
+  "name": "Đặc Quyền Phú Gia",
+  "en_name": "Silver Spoon",
+  "traits": [],
+  "desc": "Nhận XP."
+ },
+ {
+  "apiName": "DA_SliceOfLife",
+  "name": "Chuyện Đời Thường",
+  "en_name": "Slice of Life",
+  "traits": [],
+  "desc": "Hai lần mỗi giai đoạn, nhận 1 tướng ngẫu nhiên. Giá của tướng tăng theo Giai Đoạn. Hiệu ứng này kết thúc sau khi nhận được tướng vàng."
+ },
+ {
+  "apiName": "DA_SoulAwakening",
+  "name": "Thức Tỉnh Linh Hồn",
+  "en_name": "Soul Awakening",
+  "traits": [],
+  "desc": "Bắt đầu giao tranh: Đội của bạn nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật mỗi giây trong giây. Khi đạt cộng dồn tối đa, gây thêm sát thương chuẩn."
+ },
+ {
+  "apiName": "DA_StandUnited",
+  "name": "Nhất Thống",
+  "en_name": "Stand United",
+  "traits": [],
+  "desc": "Đội của bạn nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật với mỗi tộc/hệ không phải duy nhất đang kích hoạt."
+ },
+ {
+  "apiName": "DA_StarOfTheShow",
+  "name": "Ngôi Sao Tâm Điểm",
+  "en_name": "Star of the Show",
+  "traits": [],
+  "desc": "Nhận 1 tướng không phải Đỡ Đòn vàng sao và 1 Ấn của một trong các tộc/hệ của tướng đó. Tại Vòng - , nhận thêm bản sao của tướng đó."
+ },
+ {
+  "apiName": "DA_StatsOnStats",
+  "name": "Bội Thu Chỉ Số",
+  "en_name": "Stats On Stats",
+  "traits": [],
+  "desc": "Ngay lập tức và sau mỗi vòng, nhận vật phẩm tiêu thụ tăng chỉ số."
+ },
+ {
+  "apiName": "DA_StatsOnStatsII",
+  "name": "Bội Thu Chỉ Số II",
+  "en_name": "Stats On Stats II",
+  "traits": [],
+  "desc": "Ngay lập tức và sau mỗi vòng, nhận vật phẩm tiêu thụ tăng chỉ số."
+ },
+ {
+  "apiName": "DA_DangerousDuetII",
+  "name": "Song Ca Kỳ Lạ II",
+  "en_name": "Strange Duet II",
+  "traits": [],
+  "desc": "Đồng minh bắt đầu giao tranh tách biệt theo cặp nhận Chống Chịu và Khuếch Đại Sát Thương."
+ },
+ {
+  "apiName": "DA_DangerousDuetIII",
+  "name": "Song Ca Kỳ Lạ III",
+  "en_name": "Strange Duet III",
+  "traits": [],
+  "desc": "Đồng minh bắt đầu giao tranh tách biệt theo cặp nhận Chống Chịu và Khuếch Đại Sát Thương."
+ },
+ {
+  "apiName": "DA_DangerousDuet",
+  "name": "Song Ca Kỳ Lạ",
+  "en_name": "Strange Duet",
+  "traits": [],
+  "desc": "Đồng minh bắt đầu giao tranh tách biệt theo cặp nhận Chống Chịu và Khuếch Đại Sát Thương."
+ },
+ {
+  "apiName": "DA_SubmitToThePit",
+  "name": "Quy Phục Đấu Trường",
+  "en_name": "Submit to the Pit",
+  "traits": [],
+  "desc": "2 hàng đầu của bạn và đối thủ là Đấu Trường. Đồng minh nhận Sức Mạnh Công Kích và Sức Mạnh Phép Thuật cho mỗi giây họ ở trong Đấu Trường."
+ },
+ {
+  "apiName": "DA_ChaliceOfPowerAugment",
+  "name": "Cốc Sức Mạnh",
+  "en_name": "Chalice of Power",
+  "traits": [],
+  "desc": "Nhận 1 Cốc Sức Mạnh, trang bị này cho chủ sở hữu và đồng minh trong phạm vi ô cùng hàng Sức Mạnh Phép Thuật và Hồi Năng Lượng."
+ },
+ {
+  "apiName": "DA_RanduinsOmenAugment",
+  "name": "Khiên Băng Randuin",
+  "en_name": "Randuin's Omen",
+  "traits": [],
+  "desc": "Nhận 1 Khiên Băng Randuin, trang bị trao Giáp & Kháng Phép cho chủ sở hữu và đồng minh trong phạm vi ô."
+ },
+ {
+  "apiName": "DA_ZekesHeraldAugment",
+  "name": "Tụ Bão Zeke",
+  "en_name": "Zeke's Herald",
+  "traits": [],
+  "desc": "Nhận 1 Tụ Bão Zeke, trang bị cho chủ sở hữu và các đồng minh trong phạm vi ô cùng hàng Tốc Độ Đánh."
+ },
+ {
+  "apiName": "DA_ZZRotAugment",
+  "name": "Thông Đạo Zz'rot",
+  "en_name": "Zz'Rot Portal",
+  "traits": [],
+  "desc": "Nhận 1 Thông Đạo Zz'rot, một trang bị triệu hồi 1 Bọ Hư Không lớn."
+ },
+ {
+  "apiName": "DA_TankApprentice",
+  "name": "Đỡ Đòn Tập Sự",
+  "en_name": "Tank Apprentice",
+  "traits": [],
+  "desc": "Nhận 1 Đai Khổng Lồ. Sau giao tranh người chơi, nhận 1 Áo Choàng Bạc."
+ },
+ {
+  "apiName": "DA_ThatsThatEspresso",
+  "name": "Espresso",
+  "en_name": "Espresso",
+  "traits": [],
+  "desc": "Nhận 1 Cung Gỗ. Đội của bạn nhận thêm Tốc Độ Đánh. Sau giây giao tranh, tăng lượng này lên ."
+ },
+ {
+  "apiName": "DA_TheDropGold",
+  "name": "Cực Bốc II",
+  "en_name": "The Drop II",
+  "traits": [],
+  "desc": "Sau giây giao tranh, đội của bạn hồi máu bằng Máu tối đa và kẻ địch chịu sát thương chuẩn bằng Máu tối đa."
+ },
+ {
+  "apiName": "DA_TheDrop",
+  "name": "Cực Bốc",
+  "en_name": "The Drop",
+  "traits": [],
+  "desc": "Sau giây giao tranh, đội của bạn hồi máu bằng Máu tối đa và kẻ địch chịu sát thương chuẩn bằng Máu tối đa."
+ },
+ {
+  "apiName": "DA_ThreeStepsAhead",
+  "name": "Đi Trước 3 Bước",
+  "en_name": "Three Steps Ahead",
+  "traits": [],
+  "desc": "Trong lần thua giao tranh với người chơi tiếp theo, nhận 1 tướng 5 vàng và trang bị thành phần. Tactician's Crown Thần Không Gian, 2026"
+ },
+ {
+  "apiName": "DA_TimeSkip",
+  "name": "Vượt Thời Gian",
+  "en_name": "Time Skip",
+  "traits": [],
+  "desc": "Vô hiệu hóa cửa hàng của bạn trong vòng tiếp theo. Sau đó nhận XP."
+ },
+ {
+  "apiName": "DA_TonsOfStatsI",
+  "name": "Cộng Mệt Nghỉ!",
+  "en_name": "Tons of Stats!",
+  "traits": [],
+  "desc": "Đội của bạn nhận thêm Máu, Sức Mạnh Công Kích, Sức Mạnh Phép Thuật, Giáp, Kháng Phép, Tốc Độ Đánh và Năng Lượng."
+ },
+ {
+  "apiName": "DA_TonsOfStatsII",
+  "name": "Cộng Mệt Nghỉ!",
+  "en_name": "TONS of Stats!",
+  "traits": [],
+  "desc": "Đội của bạn nhận thêm Máu, Sức Mạnh Công Kích, Sức Mạnh Phép Thuật, Giáp, Kháng Phép, Tốc Độ Đánh và Năng Lượng."
+ },
+ {
+  "apiName": "DA_TradeSector",
+  "name": "Khu Giao Dịch",
+  "en_name": "Trade Sector",
+  "traits": [],
+  "desc": "Nhận 1 lượt đổi Cửa Hàng mỗi vòng đấu. Nhận vàng."
+ },
+ {
+  "apiName": "DA_TradeSectorPlus",
+  "name": "Khu Giao Dịch+",
+  "en_name": "Trade Sector+",
+  "traits": [],
+  "desc": "Nhận 1 lượt đổi Cửa Hàng mỗi vòng đấu. Nhận vàng."
+ },
+ {
+  "apiName": "DA_TwinGuardians",
+  "name": "Song Vệ",
+  "en_name": "Twin Guardians",
+  "traits": [],
+  "desc": "Nếu bạn có đúng đồng minh ở hàng đầu, tăng cho họ Máu, Giáp và Kháng Phép."
+ },
+ {
+  "apiName": "DA_UpwardMobility",
+  "name": "Đẩy Nhanh Tiến Độ",
+  "en_name": "Upward Mobility",
+  "traits": [],
+  "desc": "Giảm vàng khi mua XP. Nhận Máu và lượt đổi Cửa Hàng mỗi khi bạn thăng cấp."
+ },
+ {
+  "apiName": "DA_VerticalityI",
+  "name": "Chỉ Một Con Đường",
+  "en_name": "Verticality",
+  "traits": [],
+  "desc": "Các Tướng nhận được Sức Mạnh Công Kích, Sức Mạnh Phép Thuật, Giáp và Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ."
+ },
+ {
+  "apiName": "DA_VerticalityII",
+  "name": "Chỉ Một Con Đường II",
+  "en_name": "Verticality II",
+  "traits": [],
+  "desc": "Các Tướng nhận được Sức Mạnh Công Kích, Sức Mạnh Phép Thuật, Giáp và Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ."
+ },
+ {
+  "apiName": "DA_VerticalityIII",
+  "name": "Chỉ Một Con Đường III",
+  "en_name": "Verticality III",
+  "traits": [],
+  "desc": "Các Tướng nhận được Sức Mạnh Công Kích, Sức Mạnh Phép Thuật, Giáp và Kháng Phép cho mỗi đồng minh có cùng tộc/hệ với họ."
+ },
+ {
+  "apiName": "DA_18_WeightTheWorth",
+  "name": "Xứng Đáng Chờ Đợi",
+  "en_name": "Weight The Worth",
+  "traits": [],
+  "desc": "Lần đầu tiên bạn nâng một tướng lên 3 sao, nhận 1 bản sao của tướng đó mỗi vòng đấu cho đến hết trận. Nâng tướng đó lên 3 sao lần nữa sẽ nhận thêm bản sao. Nhận 1 Máy Sao Chép Tướng Cỡ Nhỏ."
+ },
+ {
+  "apiName": "DA_WorldTour",
+  "name": "World Tour",
+  "en_name": "World Tour",
+  "traits": [],
+  "desc": "Sau mỗi giao tranh người chơi, nhận 1 gói trang bị hoàn chỉnh."
+ },
+ {
+  "apiName": "DA_WorththeWait",
+  "name": "Chờ Đợi Xứng Đáng",
+  "en_name": "Worth the Wait",
+  "traits": [],
+  "desc": "Nhận 1 tướng 1 vàng ngẫu nhiên. Nhận 1 bản sao nữa của tướng đó khi bắt đầu mỗi vòng đấu cho đến hết trận."
+ },
+ {
+  "apiName": "DA_WorththeWaitII",
+  "name": "Chờ Đợi Xứng Đáng II",
+  "en_name": "Worth the Wait II",
+  "traits": [],
+  "desc": "Nhận 2 bản sao của 1 tướng 2 vàng ngẫu nhiên. Nhận 1 bản sao nữa của tướng đó khi bắt đầu mỗi vòng đấu cho đến hết trận."
+ },
+ {
+  "apiName": "DA_YoungAndWildAndFree",
+  "name": "Trẻ, Khỏe & Tự Do",
+  "en_name": "Young and Wild and Free",
+  "traits": [],
+  "desc": "Bạn sẽ luôn được di chuyển tự do trong Vòng Đi Chợ. Nhận vàng."
+ },
+ {
+  "apiName": "DA_BackupBows",
+  "name": "Cung Dự Phòng",
+  "en_name": "Backup Bows",
+  "traits": [],
+  "desc": "Nhận 1 Cung Gỗ. Sau khi các tướng của bạn tấn công lần, nhận thêm Cung Gỗ."
+ },
+ {
+  "apiName": "DA_BandOfThieves",
+  "name": "Băng Trộm",
+  "en_name": "Band of Thieves",
+  "traits": [],
+  "desc": "Nhận Găng Đạo Tặc."
+ },
+ {
+  "apiName": "DA_BandOfThievesII",
+  "name": "Băng Trộm II",
+  "en_name": "Band of Thieves II",
+  "traits": [],
+  "desc": "Nhận Găng Đạo Tặc. Sau giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc."
+ },
+ {
+  "apiName": "DA_BandOfThievesIIPlus",
+  "name": "Băng Trộm II+",
+  "en_name": "Band of Thieves II+",
+  "traits": [],
+  "desc": "Nhận Găng Đạo Tặc. Sau giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc."
+ },
+ {
+  "apiName": "DA_BandOfThievesIIPlusPlus",
+  "name": "Băng Trộm II++",
+  "en_name": "Band of Thieves II++",
+  "traits": [],
+  "desc": "Nhận Găng Đạo Tặc. Sau giao tranh người chơi, nhận thêm 1 Găng Đạo Tặc."
+ },
+ {
+  "apiName": "DA_BaronsLair",
+  "name": "Hang Ổ Baron",
+  "en_name": "Baron's Lair",
+  "traits": [],
+  "desc": "Nhận 1 trang bị Đỡ Đòn ngẫu nhiên. Sau giây giao tranh, đội của bạn nhận thêm Sức Mạnh Công Kích và Sức Mạnh Phép Thuật mỗi giây cho đến hết giao tranh. TFT Paris Open, 2025"
+ },
+ {
+  "apiName": "DA_BeltOverflow",
+  "name": "Đam Mê Đai Lưng",
+  "en_name": "Belt Overflow",
+  "traits": [],
+  "desc": "Nhận Đai Khổng Lồ. Đai Khổng Lồ của bạn cho thêm + Máu."
+ },
+ {
+  "apiName": "DA_BirthdayReunion",
+  "name": "Sinh Nhật Đoàn Tụ",
+  "en_name": "Birthday Reunion",
+  "traits": [],
+  "desc": "Nhận 1 tướng vàng sao ngẫu nhiên. Ở Cấp , nhận 1 trang bị thành phần ngẫu nhiên. Ở Cấp , nhận 1 tướng vàng sao ngẫu nhiên. Tactician's Crown Họa Thế Chi Linh, 2024"
+ },
+ {
+  "apiName": "DA_BuriedTreasuresIII",
+  "name": "Kho Báu Chôn Giấu III",
+  "en_name": "Buried Treasures III",
+  "traits": [],
+  "desc": "Nhận 1 trang bị thành phần ngẫu nhiên ngay bây giờ và khi bắt đầu vòng tiếp theo."
+ },
+ {
+  "apiName": "DA_CallToChaos",
+  "name": "Triệu Gọi Hỗn Mang",
+  "en_name": "Call To Chaos",
+  "traits": [],
+  "desc": "Nhận 1 phần thưởng mạnh mẽ và ngẫu nhiên."
+ },
+ {
+  "apiName": "DA_CaretakersFavor",
+  "name": "Chúc Phúc Của Bụt",
+  "en_name": "Caretaker's Favor",
+  "traits": [],
+  "desc": "Nhận 1 gói trang bị thành phần khi bạn đạt cấp 5, 6, 7 và 8. Gói trang bị thành phần cho 4 lựa chọn."
+ },
+ {
+  "apiName": "DA_CarveAPath",
+  "name": "Mở Lối",
+  "en_name": "Carve a Path",
+  "traits": [],
+  "desc": "Nhận 1 Kiếm B.F. Sau khi các tướng của bạn gây sát thương vật lý, nhận thêm Kiếm B.F."
+ },
+ {
+  "apiName": "DA_Staffsmith",
+  "name": "Thợ Rèn Gậy II",
+  "en_name": "Staffsmith II",
+  "traits": [],
+  "desc": "Nhận trang bị hoàn chỉnh ngẫu nhiên được ghép từ Gậy Quá Khổ ngay lập tức và sau vòng đấu."
+ },
+ {
+  "apiName": "DA_Swordsmith",
+  "name": "Thợ Rèn Kiếm II",
+  "en_name": "Swordsmith II",
+  "traits": [],
+  "desc": "Nhận trang bị hoàn chỉnh ngẫu nhiên được ghép từ Kiếm B.F. ngay lập tức và sau vòng đấu."
+ },
+ {
+  "apiName": "DA_CognitiveOverload",
+  "name": "Quá Tải Tư Duy",
+  "en_name": "Cognitive Overload",
+  "traits": [],
+  "desc": "Nhận vàng, tướng vàng sao, tướng vàng, tướng vàng, XP và lượt đổi Cửa Hàng."
+ },
+ {
+  "apiName": "DA_ComponentBuffet",
+  "name": "Đại Tiệc Trang Bị",
+  "en_name": "Component Buffet",
+  "traits": [],
+  "desc": "Mỗi khi nhận 1 trang bị thành phần, nó biến đổi thành gói trang bị thành phần. Nhận 1 trang bị thành phần ngẫu nhiên. Gói trang bị này sẽ đưa ra 4 lựa chọn."
+ },
+ {
+  "apiName": "DA_ComponentQuest",
+  "name": "Nhiệm Vụ Trang Bị",
+  "en_name": "Component Quest",
+  "traits": [],
+  "desc": "Nhận 1 trang bị thành phần ngẫu nhiên và vàng. Trong 7 lần tiếp theo bạn thắng giao tranh người chơi, nhận 1 trang bị thành phần ngẫu nhiên khác nhau. Sau đó, nhận vàng."
+ },
+ {
+  "apiName": "DA_CookingPot",
+  "name": "Nồi Nấu Ăn",
+  "en_name": "Cooking Pot",
+  "traits": [],
+  "desc": "Khi bắt đầu mỗi vòng đấu, tất cả các đồng minh đang mang trang bị Xẻng Vàng hoặc Chảo Vàng sẽ vĩnh viễn tăng cho tướng gần nhất Máu. Nhận 1 Chảo Vàng."
+ },
+ {
+  "apiName": "DA_CraftedCrafting",
+  "name": "Khéo Tay Hay Làm",
+  "en_name": "Crafted Crafting",
+  "traits": [],
+  "desc": "Mỗi khi bạn chế tạo 1 trang bị hoàn chỉnh, nhận lượt đổi."
+ },
+ {
+  "apiName": "DA_CryMeARiver",
+  "name": "Giọt Lệ Bi Ai",
+  "en_name": "Cry Me A River",
+  "traits": [],
+  "desc": "Nhận 1 Nước Mắt Nữ Thần. Đội của bạn nhận Hồi Năng Lượng. Sau giây giao tranh, tăng hiệu ứng này lên thành ."
+ },
+ {
+  "apiName": "DA_CyberneticImplants_Gold",
+  "name": "Cấy Ghép Siêu Công Nghệ",
+  "en_name": "Cybernetic Implants",
+  "traits": [],
+  "desc": "Tướng có sở hữu trang bị nhận Máu và Sức Mạnh Công Kích. Nhận 1 Kiếm B.F."
+ },
+ {
+  "apiName": "DA_CyberneticUplink_Gold",
+  "name": "Trí Tuệ Siêu Công Nghệ",
+  "en_name": "Cybernetic Uplink",
+  "traits": [],
+  "desc": "Tướng có sở hữu trang bị nhận Máu và Hồi Phục Năng Lượng. Nhận 1 Nước Mắt Nữ Thần."
+ },
+ {
+  "apiName": "DA_DeadlierBlades",
+  "name": "Kiếm Tử Thần",
+  "en_name": "Deadlier Blades",
+  "traits": [],
+  "desc": "Nhận 1 Kiếm Tử Thần. Kiếm Tử Thần vĩnh viễn tăng thêm Sức Mạnh Công Kích mỗi khi chủ sở hữu tham gia hạ gục."
+ },
+ {
+  "apiName": "DA_DeadlierCaps",
+  "name": "Mũ Tử Thần",
+  "en_name": "Deadlier Caps",
+  "traits": [],
+  "desc": "Nhận 1 Mũ Phù Thủy Rabadon. Mũ Phù Thủy Rabadon cho Hồi Năng Lượng và vĩnh viễn tăng thêm Sức Mạnh Phép Thuật mỗi khi chủ sở hữu tham gia hạ gục."
+ },
+ {
+  "apiName": "DA_Dummify",
+  "name": "Hình Nhân Hóa",
+  "en_name": "Dummify",
+  "traits": [],
+  "desc": "Mất đi tất cả tướng trên bàn đấu và hàng chờ của bạn. Nhận 1 Hình Nhân mang tổng máu của tất cả các tướng đó. Hình Nhân nhận thêm Máu mỗi giai đoạn. Nhận ngẫu nhiên 1 tướng 2 vàng 2 sao không phải đỡ đòn."
+ },
+ {
+  "apiName": "DA_ExclusiveCustomization",
+  "name": "Lựa Chọn Độc Quyền",
+  "en_name": "Exclusive Customization",
+  "traits": [],
+  "desc": "Nhận 1 Rương Trang Bị May Mắn, 1 Nam Châm Ma Thuật và vàng."
+ },
+ {
+  "apiName": "DA_Expedition",
+  "name": "Cuộc Viễn Chinh",
+  "en_name": "Expedition",
+  "traits": [],
+  "desc": "Khi bắt đầu mỗi vòng đấu, mất đi vị tướng ở ô ngoài cùng bên phải hàng dự bị. Sau khi tổng giá tướng mất đi theo cách này là vàng, nhận một phần thưởng mạnh mẽ. Nhận ngay 1 tướng 3 vàng."
+ },
+ {
+  "apiName": "DA_ExtraBuckles",
+  "name": "Khóa Dự Phòng",
+  "en_name": "Extra Buckles",
+  "traits": [],
+  "desc": "Nhận 1 Đai Khổng Lồ. Sau khi các tướng của bạn chịu sát thương, nhận thêm Đai Khổng Lồ."
+ },
+ {
+  "apiName": "DA_Flexible",
+  "name": "Linh Hoạt",
+  "en_name": "Flexible",
+  "traits": [],
+  "desc": "Nhận 1 Ấn ngẫu nhiên. Khi bắt đầu mỗi Giai Đoạn, nhận 1 Ấn ngẫu nhiên. Đội của bạn nhận Máu với mỗi Ấn mà họ đang mang."
+ },
+ {
+  "apiName": "DA_FlowingTears",
+  "name": "Lệ Lưu Ly",
+  "en_name": "Flowing Tears",
+  "traits": [],
+  "desc": "Nhận 1 Nước Mắt Nữ Thần. Sau khi các tướng của bạn tiêu tốn Năng Lượng, nhận thêm Nước Mắt Nữ Thần."
+ },
+ {
+  "apiName": "DA_ForgedInStrength",
+  "name": "Tôi Luyện Sức Mạnh",
+  "en_name": "Forged In Strength",
+  "traits": [],
+  "desc": "Nhận Tạo Tác ngẫu nhiên. Khi bạn xuống dưới Máu, nhận thêm Tạo Tác ngẫu nhiên, trang bị hoàn chỉnh ngẫu nhiên, và trang bị thành phần ngẫu nhiên. Giải Vô Địch Remix Rumble, 2023"
+ },
+ {
+  "apiName": "DA_GoldenEgg",
+  "name": "Rồng Đẻ Trứng Vàng",
+  "en_name": "The Golden Egg",
+  "traits": [],
+  "desc": "Nhận 1 trứng vàng nở ra sau vòng đấu, cho lượng lớn báu vật. Chiến thắng vòng giao tranh người chơi sẽ đẩy nhanh thời gian nở trứng thêm 1 vòng đấu."
+ },
+ {
+  "apiName": "DA_GoldenGamble",
+  "name": "Ván Cược Hoàng Kim",
+  "en_name": "Golden Gamble",
+  "traits": [],
+  "desc": "Nhận vàng và tung đồng xu. Nếu ra mặt ngửa, nhận 1 Rương Trang Bị Ánh Sáng May Mắn. Nếu ra mặt sấp, nhận Gói Trang Bị Hoàn Chỉnh."
+ },
+ {
+  "apiName": "DA_GoldenGamblePlus",
+  "name": "Ván Cược Hoàng Kim+",
+  "en_name": "Golden Gamble+",
+  "traits": [],
+  "desc": "Nhận vàng và tung đồng xu. Nếu ra mặt ngửa, nhận 1 Rương Trang Bị Ánh Sáng May Mắn. Nếu ra mặt sấp, nhận Gói Trang Bị Hoàn Chỉnh."
+ },
+ {
+  "apiName": "DA_GoldenGamblePlusPlus",
+  "name": "Ván Cược Hoàng Kim++",
+  "en_name": "Golden Gamble++",
+  "traits": [],
+  "desc": "Nhận vàng và tung đồng xu. Nếu ra mặt ngửa, nhận 1 Rương Trang Bị Ánh Sáng May Mắn. Nếu ra mặt sấp, nhận Gói Trang Bị Hoàn Chỉnh."
+ },
+ {
+  "apiName": "DA_HeartOfSteel",
+  "name": "Trái Tim Sắt Đá",
+  "en_name": "Heart of Steel",
+  "traits": [],
+  "desc": "Nhận 1 Trái Tim Kiên Định. Mỗi giây mà chủ sở hữu sống sót trong giao tranh, Trái Tim Kiên Định nhận thêm vĩnh viễn Máu tối đa."
+ },
+ {
+  "apiName": "DA_HeroicGrabBag",
+  "name": "Túi Đồ Siêu Hùng",
+  "en_name": "Heroic Grab Bag",
+  "traits": [],
+  "desc": "Nhận 2 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận vàng."
+ },
+ {
+  "apiName": "DA_HeroicGrabBagPlus",
+  "name": "Túi Đồ Siêu Hùng+",
+  "en_name": "Heroic Grab Bag+",
+  "traits": [],
+  "desc": "Nhận 2 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận vàng."
+ },
+ {
+  "apiName": "DA_HeroicGrabBagPlusPlus",
+  "name": "Túi Đồ Siêu Hùng++",
+  "en_name": "Heroic Grab Bag++",
+  "traits": [],
+  "desc": "Nhận 2 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận vàng."
+ },
+ {
+  "apiName": "DA_InfinityProtection",
+  "name": "Bảo Hộ Vô Tận",
+  "en_name": "Infinity Protection",
+  "traits": [],
+  "desc": "Nhận ngay vàng. Tại Vòng - , nhận 1 Tam Luyện Kiếm. Tam Luyện Kiếm trao cho các đồng minh cùng hàng một lá chắn bằng Máu. Giải Vô Địch Quái Vật Tấn Công, 2023"
+ },
+ {
+  "apiName": "DA_InvestedPlus",
+  "name": "Đầu Tư+",
+  "en_name": "Invested+",
+  "traits": [],
+  "desc": "Nhận 26 vàng. Khi bắt đầu mỗi vòng đấu, nhận 1 lượt làm mới Cửa Hàng với mỗi 10 vàng vượt hơn 50 (tối đa 80 vàng)."
+ },
+ {
+  "apiName": "DA_InvestedPlusPlus",
+  "name": "Đầu Tư++",
+  "en_name": "Invested++",
+  "traits": [],
+  "desc": "Nhận 45 vàng. Khi bắt đầu mỗi vòng đấu, nhận 1 lượt làm mới Cửa Hàng với mỗi 10 vàng vượt hơn 50 (tối đa 80 vàng)."
+ },
+ {
+  "apiName": "DA_IronAssets",
+  "name": "Kho Báu Sắt",
+  "en_name": "Iron Assets",
+  "traits": [],
+  "desc": "Nhận 1 gói trang bị thành phần và vàng."
+ },
+ {
+  "apiName": "DA_ItemGrabBag",
+  "name": "Tiếp Tế Trang Bị",
+  "en_name": "Item Grab Bag",
+  "traits": [],
+  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên."
+ },
+ {
+  "apiName": "DA_LatentForge",
+  "name": "Lò Rèn Tiềm Ẩn",
+  "en_name": "Latent Forge",
+  "traits": [],
+  "desc": "Sau giao tranh người chơi, nhận 1 Gói Trang Bị Tạo Tác."
+ },
+ {
+  "apiName": "DA_LegionOfThrees",
+  "name": "Quân Đoàn 3 Sao",
+  "en_name": "Legion Of Threes",
+  "traits": [],
+  "desc": "Nhận 1 Ấn ngẫu nhiên. Các tướng 3 vàng của bạn và mọi đồng minh được trang bị Ấn nhận Máu và Tốc Độ Đánh. Giải Vô Địch Ngày Phán Quyết, 2021"
+ },
+ {
+  "apiName": "DA_LivingForge",
+  "name": "Chế Tạo Tại Chỗ",
+  "en_name": "Living Forge",
+  "traits": [],
+  "desc": "Nhận 1 Gói Trang Bị Tạo Tác ngay lập tức và sau mỗi giao tranh người chơi."
+ },
+ {
+  "apiName": "DA_LuckyGloves",
+  "name": "Đo Ni Đóng Giày",
+  "en_name": "Lucky Gloves",
+  "traits": [],
+  "desc": "Găng Đạo Tặc sẽ luôn cho tướng của bạn những trang bị lý tưởng. Nhận Găng Đấu Tập và vàng."
+ },
+ {
+  "apiName": "DA_LuckyGlovesPlus",
+  "name": "Đo Ni Đóng Giày+",
+  "en_name": "Lucky Gloves+",
+  "traits": [],
+  "desc": "Găng Đạo Tặc sẽ luôn cho tướng của bạn những trang bị lý tưởng. Nhận ngay Găng Đấu Tập, nhận thêm 1 găng sau giao tranh người chơi."
+ },
+ {
+  "apiName": "DA_LuxurySubscription",
+  "name": "Gói Đăng Ký Hạng Sang",
+  "en_name": "Luxury Subscription",
+  "traits": [],
+  "desc": "Nhận 1 gói quà chứa 1 tướng vàng, 1 tướng vàng 2 sao và vàng. Khi bắt đầu giai đoạn tiếp theo, nhận gói quà này một lần nữa."
+ },
+ {
+  "apiName": "DA_ExpectedUnexpectedness",
+  "name": "Kỳ Vọng Bất Ngờ",
+  "en_name": "Expected Unexpectedness",
+  "traits": [],
+  "desc": "Ngay bây giờ và khi bắt đầu 2 giai đoạn tiếp theo, đổ 3 xúc xắc. Nhận nhiều loại phần thưởng dựa trên tổng số đổ được."
+ },
+ {
+  "apiName": "DA_MagicRoll",
+  "name": "Xúc Xắc Ma Pháp",
+  "en_name": "Magic Roll",
+  "traits": [],
+  "desc": "Đổ 3 xúc xắc. Nhận nhiều loại phần thưởng dựa trên tổng số đã đổ được. {Augment.Variant.MagicRoll.Reward}"
+ },
+ {
+  "apiName": "DA_SlightlyMagicRoll",
+  "name": "Quay Trúng Thưởng",
+  "en_name": "Slightly Magic Roll",
+  "traits": [],
+  "desc": "Đổ 1 con xúc xắc. Nhận thưởng dựa trên số xúc xắc đổ ra. {Augment.Variant.SlightlyMagicRoll.Reward}"
+ },
+ {
+  "apiName": "DA_MaxBuild",
+  "name": "Đội Hình Tối Ưu",
+  "en_name": "Max Build",
+  "traits": [],
+  "desc": "Nhận lượt đổi Cửa Hàng miễn phí. Khi bạn đạt cấp , nhận lượt làm mới Cửa Hàng miễn phí và 1 Máy Sao Chép Tướng. Giải Vô Địch Thiên Hà, 2020"
+ },
+ {
+  "apiName": "DA_Min_Max",
+  "name": "Tối Đa Hóa",
+  "en_name": "Min-Max",
+  "traits": [],
+  "desc": "Nhận 1 Nam Châm Hoàng Kim, 4 trang bị thành phần ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_NestingAnvils",
+  "name": "Gói Trang Bị Bất Ngờ",
+  "en_name": "Nesting Anvils",
+  "traits": [],
+  "desc": "Nhận 1 Gói Trang Bị Tạo Tác. Sau khi bạn mở nó, nhận 1 Gói Trang Bị Thành Phần. Sau khi bạn mở thứ đó, nhận vàng."
+ },
+ {
+  "apiName": "DA_NestingAnvilsPlus",
+  "name": "Gói Trang Bị Bất Ngờ+",
+  "en_name": "Nesting Anvils+",
+  "traits": [],
+  "desc": "Nhận 1 Gói Trang Bị Tạo Tác. Sau khi bạn mở nó, nhận 1 Gói Trang Bị Thành Phần. Sau khi bạn mở thứ đó, nhận vàng."
+ },
+ {
+  "apiName": "DA_OneBuffTwoBuff",
+  "name": "Một Bùa, Hai Bùa",
+  "en_name": "One Buff Two Buff",
+  "traits": [],
+  "desc": "Nhận 1 Bùa Đỏ, 1 Bùa Xanh và 1 Máy Sao Chép Tướng."
+ },
+ {
+  "apiName": "DA_PandorasItemsI",
+  "name": "Trang Bị Pandora",
+  "en_name": "Pandora's Items",
+  "traits": [],
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên. Nhận trang bị thành phần ngẫu nhiên."
+ },
+ {
+  "apiName": "DA_PandorasItemsIIMinus",
+  "name": "Trang Bị Pandora II",
+  "en_name": "Pandora's Items II",
+  "traits": [],
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên. Nhận trang bị thành phần ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_PandorasItemsIIPlus",
+  "name": "Trang Bị Pandora II+",
+  "en_name": "Pandora's Items II+",
+  "traits": [],
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên. Nhận trang bị thành phần ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_PandorasItemsIIPlusPlus",
+  "name": "Trang Bị Pandora II++",
+  "en_name": "Pandora's Items II++",
+  "traits": [],
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên. Nhận trang bị thành phần ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_PandorasItemsIII",
+  "name": "Trang Bị Pandora III",
+  "en_name": "Pandora's Items III",
+  "traits": [],
+  "desc": "Bắt đầu vòng đấu: Các trang bị trên hàng chờ được đánh tráo ngẫu nhiên. Nhận trang bị Ánh Sáng."
+ },
+ {
+  "apiName": "DA_Pilfer",
+  "name": "Ăn Trộm",
+  "en_name": "Pilfer",
+  "traits": [],
+  "desc": "Mỗi vòng đấu, nhận 1 bản sao 1 sao của tướng đầu tiên bạn tiêu diệt ở vòng giao tranh trước. Lần đầu tiên bạn nhận được số lượng tướng trị giá vàng theo cách này, nhận 1 Găng Đạo Tặc."
+ },
+ {
+  "apiName": "DA_PortableForge",
+  "name": "Lò Rèn Thần Thoại",
+  "en_name": "Portable Forge",
+  "traits": [],
+  "desc": "Chọn 1 trong 4 Tạo Tác. Tạo Tác là những trang bị mạnh mẽ hơn với hiệu ứng đặc biệt."
+ },
+ {
+  "apiName": "DA_PromisedProtection",
+  "name": "Thệ Ước Bảo Hộ",
+  "en_name": "Promised Protection",
+  "traits": [],
+  "desc": "Nhận 1 Lời Thề Hộ Vệ. Lời Thề Hộ Vệ cho chủ sở hữu thêm Năng Lượng từ mọi nguồn và Máu tối đa."
+ },
+ {
+  "apiName": "DA_RadiantRascal",
+  "name": "Quang Lân Tiểu Yêu",
+  "en_name": "Radiant Rascal",
+  "traits": [],
+  "desc": "Nhận 1 trang bị Găng Đạo Tặc Ánh Sáng. Vật phẩm này sẽ lắp 2 trang bị Ánh Sáng ngẫu nhiên mỗi vòng đấu."
+ },
+ {
+  "apiName": "DA_RadiantRelic",
+  "name": "Kho Thần Tích",
+  "en_name": "Radiant Relics",
+  "traits": [],
+  "desc": "Chọn 1 trong 5 Trang Bị Ánh Sáng. Nhận 1 Nam Châm Ma Thuật."
+ },
+ {
+  "apiName": "DA_Recombobulator",
+  "name": "Xoay Bài Tự Động",
+  "en_name": "Recombobulator",
+  "traits": [],
+  "desc": "Tất cả tướng trên sân đấu của bạn sẽ vĩnh viễn chuyển thành tướng ngẫu nhiên với giá cao hơn 1 bậc (tối đa 5). Nhận Nam Châm Ma Thuật và lượt đổi miễn phí."
+ },
+ {
+  "apiName": "DA_Replication",
+  "name": "Nhân Bản",
+  "en_name": "Replication",
+  "traits": [],
+  "desc": "Chọn 1 trong 3 trang bị thành phần. Trong vòng đấu tiếp theo, nhận 1 bản sao của trang bị thành phần đó."
+ },
+ {
+  "apiName": "DA_Retribution",
+  "name": "Báo Oán",
+  "en_name": "Retribution",
+  "traits": [],
+  "desc": "Nhận Bàn Tay Công Lý. Đồng minh được trang bị Bàn Tay Công Lý nhận Chuẩn Xác và Tỉ Lệ Chí Mạng. Chuẩn Xác: Sát thương kỹ năng có thể chí mạng. Chỉ số Chuẩn Xác cộng thêm tăng 10% Sát Thương Chí Mạng."
+ },
+ {
+  "apiName": "DA_SalvageBin",
+  "name": "Nhà Máy Tái Chế",
+  "en_name": "Salvage Bin",
+  "traits": [],
+  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ngay lập tức, và 1 trang bị thành phần sau vòng giao tranh người chơi. Bán tướng sẽ tách trang bị hoàn chỉnh của tướng đó ra thành trang bị thành phần (ngoại trừ các trang bị Chiến T"
+ },
+ {
+  "apiName": "DA_SalvageBinPlus",
+  "name": "Nhà Máy Tái Chế+",
+  "en_name": "Salvage Bin+",
+  "traits": [],
+  "desc": "Nhận 1 trang bị hoàn chỉnh ngẫu nhiên ngay lập tức, và 1 trang bị thành phần sau vòng giao tranh người chơi. Bán tướng sẽ tách trang bị hoàn chỉnh của tướng đó ra thành trang bị thành phần (ngoại trừ các trang bị Chiến T"
+ },
+ {
+  "apiName": "DA_SeraphimsStaff",
+  "name": "Trượng Đại Thiên Sứ",
+  "en_name": "Seraphim's Staff",
+  "traits": [],
+  "desc": "Nhận 1 Quyền Trượng Thiên Thần. Quyền Trượng Thiên Thần tăng thêm Hồi Phục Năng Lượng nếu chủ sở hữu có Sức Mạnh Phép Thuật trở lên."
+ },
+ {
+  "apiName": "DA_ShimmerscaleEssence",
+  "name": "Tinh Túy Kim Long",
+  "en_name": "Shimmerscale Essence",
+  "traits": [],
+  "desc": "Nhận 1 Kiếm Của Tay Bạc. Sau giao tranh người chơi, nhận 1 Giáp Đại Hãn."
+ },
+ {
+  "apiName": "DA_Slammin",
+  "name": "Hạ Đo Ván",
+  "en_name": "Slammin'",
+  "traits": [],
+  "desc": "Nhận vàng. Sau mỗi giao tranh người chơi, nếu không có trang bị nào của bạn nằm ở hàng chờ (ngoài các trang bị tiêu thụ), nhận XP."
+ },
+ {
+  "apiName": "DA_SlamminPlus",
+  "name": "Hạ Đo Ván+",
+  "en_name": "Slammin'+",
+  "traits": [],
+  "desc": "Nhận ngay vàng và XP. Sau mỗi giao tranh người chơi, nếu không có trang bị nào của bạn nằm ở hàng chờ (ngoài các trang bị tiêu thụ), nhận XP."
+ },
+ {
+  "apiName": "DA_SmallGrabBag",
+  "name": "Túi Đồ Cỡ Nhỏ",
+  "en_name": "Small Grab Bag",
+  "traits": [],
+  "desc": "Nhận trang bị thành phần ngẫu nhiên."
+ },
+ {
+  "apiName": "DA_SoloLeveling",
+  "name": "Tôi Thăng Cấp Một Mình",
+  "en_name": "Solo Leveling",
+  "traits": [],
+  "desc": "Trong giao tranh tiếp theo, bạn chỉ được triển khai tướng, nhưng tướng đó sẽ được tăng mạnh chỉ số. Nhận XP với mỗi mạng hạ gục tướng đó đạt được. Sau đó, nhận trang bị thành phần."
+ },
+ {
+  "apiName": "DA_SoloPlate",
+  "name": "Khiên Đơn Đấu",
+  "en_name": "Solo Plate",
+  "traits": [],
+  "desc": "Nhận 1 Thú Tượng Thạch Giáp. Các đồng minh mang Thú Tượng Thạch Giáp nhận Máu tối đa nếu họ đứng một mình một hàng khi bắt đầu giao tranh."
+ },
+ {
+  "apiName": "DA_SpeedyDoubleKill",
+  "name": "Song Sát Tốc Hành",
+  "en_name": "Speedy Double Kill",
+  "traits": [],
+  "desc": "Nhận 1 Cuồng Đao Guinsoo. Sau khi người chơi đã bị loại, nhận vàng. Giải Vô Địch Định Mệnh, 2021"
+ },
+ {
+  "apiName": "DA_SpiritOfRedemption",
+  "name": "Linh Hồn Chuộc Tội",
+  "en_name": "Spirit Of Redemption",
+  "traits": [],
+  "desc": "Nhận 1 Giáp Tâm Linh. Mỗi giây, Giáp Tâm Linh hồi lại cho các đồng minh trong phạm vi ô Máu đã mất của họ."
+ },
+ {
+  "apiName": "DA_SpreadingRoots",
+  "name": "Cắm Rễ Phân Tán",
+  "en_name": "Spreading Roots",
+  "traits": [],
+  "desc": "Nhận 1 Ấn ngẫu nhiên. Sau giao tranh, nhận thêm 1 Ấn nữa."
+ },
+ {
+  "apiName": "DA_SpreadingRootsPlus",
+  "name": "Cắm Rễ Phân Tán+",
+  "en_name": "Spreading Roots+",
+  "traits": [],
+  "desc": "Nhận Ấn ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_SweetTreats",
+  "name": "Món Quà Ngọt Ngào",
+  "en_name": "Sweet Treats",
+  "traits": [],
+  "desc": "Nhận 1 gói Trang Bị Tạo Tác. Đội của bạn nhận Máu với mỗi trang bị đang mang trên tướng."
+ },
+ {
+  "apiName": "DA_SwordOverflow",
+  "name": "Đam Mê Kiếm",
+  "en_name": "Sword Overflow",
+  "traits": [],
+  "desc": "Nhận Kiếm BF. Kiếm BF của bạn sẽ cho + Tốc Độ Đánh."
+ },
+ {
+  "apiName": "DA_TacticiansKitchen",
+  "name": "Linh Thú Vào Bếp",
+  "en_name": "Tactician's Kitchen",
+  "traits": [],
+  "desc": "Nhận 1 Ấn ngẫu nhiên. Sau vòng đấu, nhận 1 Áo Choàng Chiến Thuật."
+ },
+ {
+  "apiName": "DA_TeamBuilding",
+  "name": "Xây Dựng Đội Hình",
+  "en_name": "Team Building",
+  "traits": [],
+  "desc": "Nhận 1 Máy Sao Chép Tướng Cỡ Nhỏ. Nhận thêm 1 Máy Sao Chép Tướng Cỡ Nhỏ nữa sau vòng giao tranh người chơi. Trang bị này cho phép bạn sao chép 1 tướng 3 vàng trở xuống."
+ },
+ {
+  "apiName": "DA_TheGoldenDragon",
+  "name": "Kim Long",
+  "en_name": "The Golden Dragon",
+  "traits": [],
+  "desc": "Nhận 1 Giáp Đại Hãn. Tướng sở hữu Giáp Đại Hãn chiếm + vị trí trong đội hình nhưng nhận thêm Máu và Chống Chịu. Giáp Đại Hãn này mang lại vàng và tăng sức mạnh chiến đấu. Giải Vô Địch Thế Giới Rồng, 2022"
+ },
+ {
+  "apiName": "DA_TheTower",
+  "name": "Tòa Tháp",
+  "en_name": "The Tower",
+  "traits": [],
+  "desc": "Nhận 1 Hình Nhân khổng lồ. Cứ mỗi giây, nó phóng điện vào kẻ địch gần nhất, gây sát thương chuẩn tương đương Máu tối đa."
+ },
+ {
+  "apiName": "DA_TheTraitTree",
+  "name": "Cây Tộc/Hệ",
+  "en_name": "The Trait Tree",
+  "traits": [],
+  "desc": "Nhận Ấn ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_TheTraitTreePlus",
+  "name": "Cây Tộc/Hệ+",
+  "en_name": "The Trait Tree+",
+  "traits": [],
+  "desc": "Nhận Ấn ngẫu nhiên, 1 Búa Rèn và vàng."
+ },
+ {
+  "apiName": "DA_TraitLadder",
+  "name": "Thứ Hạng Tộc Hệ",
+  "en_name": "Trait Ladder",
+  "traits": [],
+  "desc": "Nhận 1 ấn ngẫu nhiên. Sau khi triển khai tộc/hệ không độc nhất trong giao tranh người chơi, nhận 1 phần thưởng. Sau đó tăng số tộc/hệ cần thiết và giá trị của phần thưởng."
+ },
+ {
+  "apiName": "DA_URF",
+  "name": "U.R.F",
+  "en_name": "U.R.F",
+  "traits": [],
+  "desc": "Nhận 1 Xẻng Vàng. Xẻng Vàng và Chảo Vàng nhận thêm Tốc Độ Đánh và Hồi Năng Lượng."
+ },
+ {
+  "apiName": "DA_UrfsGrabBag",
+  "name": "Túi Đồ Urf",
+  "en_name": "Urf's Grab Bag",
+  "traits": [],
+  "desc": "Nhận Xẻng Vàng, trang bị thành phần ngẫu nhiên và vàng."
+ },
+ {
+  "apiName": "DA_WandOverflow",
+  "name": "Đam Mê Gậy",
+  "en_name": "Wand Overflow",
+  "traits": [],
+  "desc": "Nhận Gậy Quá Khổ. Gậy Quá Khổ của bạn sẽ cho + Tốc Độ Đánh."
+ },
+ {
+  "apiName": "DA_Warpath",
+  "name": "Đường Ra Trận",
+  "en_name": "Warpath",
+  "traits": [],
+  "desc": "Nhận 1 tướng 2 vàng 2 sao. Sau khi gây sát thương lên người chơi, nhận 1 rương chứa các trang bị và tướng bậc cao."
+ },
+ {
+  "apiName": "DA_WeStickTogether",
+  "name": "Kề Vai Sát Cánh",
+  "en_name": "We Stick Together",
+  "traits": [],
+  "desc": "Nhận 1 Ấn tộc/hệ ngẫu nhiên và một gói trang bị hoàn chỉnh. Các đồng minh mang tộc/hệ đó nhận Tốc Độ Đánh. {Augment.Variant.WeStickTogether.Tooltip} {Augment.Variant.WeStickTogether.Trait} Tactician's Crown Bước Vào Arca"
+ },
+ {
+  "apiName": "DA_WovenMagic",
+  "name": "Ma Thuật Đan Kết",
+  "en_name": "Woven Magic",
+  "traits": [],
+  "desc": "Nhận 1 trang bị thành phần ngẫu nhiên. Mỗi Năng Lượng tướng của bạn tiêu hao sẽ trao thêm 1 trang bị thành phần (tối đa: / )."
+ },
+ {
+  "apiName": "DA_Annie19_HeroAugment",
+  "name": "Tibbers! Tôi Không Thể Nhìn Thấy Sân Khấu",
+  "en_name": "Tibbers! I Can't See the Stage",
+  "traits": [],
+  "desc": "Nhận 1 Annie và mở khóa Tibbers. Annie mạnh nhất của bạn trở thành một Thuật Sư Phép và sẽ nhảy lên Tibbers mạnh nhất của bạn khi bắt đầu giao tranh."
+ },
+ {
+  "apiName": "DA_Elise19_HeroAugment",
+  "name": "Vết Cắn",
+  "en_name": "Bite Marks",
+  "traits": [],
+  "desc": "Nhận 1 Elise. Elise mạnh nhất của bạn trở thành một Sát Thủ Phép với cú cắn có thể tái thi triển lên kẻ địch thấp Máu mỗi khi hạ gục mục tiêu."
+ },
+ {
+  "apiName": "DA_Kennen19_HeroAugment",
+  "name": "Anh Chàng Sấm Sét",
+  "en_name": "He's Electric",
+  "traits": [],
+  "desc": "Nhận 1 Kennen. Kennen mạnh nhất của bạn trở thành Sát Thủ Phép, vĩnh viễn cộng thêm Sát Thương Chuẩn vào Kỹ Năng của mình khi hạ gục kẻ địch."
+ },
+ {
+  "apiName": "DA_Lillia19_HeroAugment",
+  "name": "Nhảy Múa Tung Tăng",
+  "en_name": "Dancin' n' Prancin'",
+  "traits": [],
+  "desc": "Nhận 1 Lillia. Lillia mạnh nhất của bạn trở thành Đấu Sĩ Phép, tung tăng khắp bàn đấu và gây sát thương phép cộng dồn theo thời gian."
+ },
+ {
+  "apiName": "DA_Olaf19_HeroAugment",
+  "name": "Rìu Khúc Tột Đỉnh",
+  "en_name": "Axe Crescendo",
+  "traits": [],
+  "desc": "Nhận 1 Olaf. Olaf mạnh nhất của bạn trở thành Xạ Thủ Vật Lý đánh xa với Kỹ Năng đơn mục tiêu và mạnh dần lên sau mỗi lần tung chiêu."
+ },
+ {
+  "apiName": "DA_Renekton19_HeroAugment",
+  "name": "Cứu Hộ Sẵn Sàng",
+  "en_name": "Lifeguard on Duty",
+  "traits": [],
+  "desc": "Nhận 1 Renekton. Renekton mạnh nhất của bạn trở thành một Đấu Sĩ Vật Lý, bắt đầu giao tranh bằng cách tắm nắng và sẽ lao vào hành động khi một đồng minh gặp nguy hiểm."
+ },
+ {
+  "apiName": "DA_Sett19_HeroAugment",
+  "name": "Cú Chốt",
+  "en_name": "Punch Line",
+  "traits": [],
+  "desc": "Nhận 1 Sett. Sett mạnh nhất của bạn trở thành Đấu Sĩ Vật Lý với một cú đấm có thể hành quyết kẻ địch, hất bay chúng đi."
+ },
+ {
+  "apiName": "DA_19_ArcanistCirclet",
+  "name": "Vòng Tròn Pháp Sư",
+  "en_name": "Arcanist Circlet",
+  "traits": [
+   "DA_Arcanist19"
+  ],
+  "desc": "Nhận 1 Ấn Pháp Sư, 1 Nước Mắt Nữ Thần và 1 Swain."
+ },
+ {
+  "apiName": "DA_19_ArcanistCrown",
+  "name": "Vương Miện Pháp Sư",
+  "en_name": "Arcanist Crown",
+  "traits": [
+   "DA_Arcanist19"
+  ],
+  "desc": "Nhận 1 Ấn Pháp Sư, 1 Găng Bảo Thạch và 1 Swain."
+ },
+ {
+  "apiName": "DA_19_ChoreographerCirclet",
+  "name": "Vòng Tròn Biên Đạo",
+  "en_name": "Choreographer Circlet",
+  "traits": [
+   "DA_Choreographer19"
+  ],
+  "desc": "Nhận 1 Ấn Biên Đạo, 1 Đai Khổng Lồ và 1 Garen"
+ },
+ {
+  "apiName": "DA_19_ChoreographerCrown",
+  "name": "Vương Miện Biên Đạo",
+  "en_name": "Choreographer Crown",
+  "traits": [
+   "DA_Choreographer19"
+  ],
+  "desc": "Nhận 1 Ấn Biên Đạo, 1 Mũ Thích Nghi và 1 Syndra."
+ },
+ {
+  "apiName": "DA_Choreographer19_DanceParty",
+  "name": "Đại Tiệc Khiêu Vũ",
+  "en_name": "Dance Party",
+  "traits": [
+   "DA_Choreographer19"
+  ],
+  "desc": "Khi bạn thắng giao tranh, mỗi tướng sống sót có tỉ lệ rơi ra vàng. Tỉ lệ này tăng thêm với mỗi tướng Biên Đạo bạn đang triển khai. Nhận 2 tướng Biên Đạo."
+ },
+ {
+  "apiName": "DA_19_DemonVisionCirclet",
+  "name": "Vòng Tròn Rock",
+  "en_name": "Rock Circlet",
+  "traits": [
+   "DA_DemonVision19"
+  ],
+  "desc": "Nhận 1 Ấn Rock, 1 Gậy Quá Khổ và 1 Swain."
+ },
+ {
+  "apiName": "DA_19_DemonVisionCrown",
+  "name": "Vương Miện Rock",
+  "en_name": "Rock Crown",
+  "traits": [
+   "DA_DemonVision19"
+  ],
+  "desc": "Nhận 1 Ấn Rock, 1 Bàn Tay Công Lý và 1 Camille."
+ },
+ {
+  "apiName": "DA_DemonVision19_Deathbringer",
+  "name": "Tử Thần",
+  "en_name": "Deathbringer",
+  "traits": [
+   "DA_DemonVision19"
+  ],
+  "desc": "Sau mỗi mạng hạ gục của các tướng Rock hoặc Thần Tượng Hỏa Ngục, hắn nhận vĩnh viễn Máu cùng % Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Nhận 1 Varus, 1 Olaf và 1 Camille."
+ },
+ {
+  "apiName": "DA_DemonVision19_RockAllNite",
+  "name": "Rock Xuyên Màn Đêm",
+  "en_name": "Rock All Nite",
+  "traits": [
+   "DA_DemonVision19"
+  ],
+  "desc": "Các tướng Rock nhận % Sức Mạnh Công Kích và Sức Mạnh Phép Thuật. Mỗi giây Thần Tượng Hỏa Ngục tồn tại, họ nhận thêm %. Nhận 1 Varus, 1 Olaf và 1 Camille."
+ },
+ {
+  "apiName": "DA_Glitterbomb19_RerollExe",
+  "name": "reroll.exe",
+  "en_name": "reroll.exe",
+  "traits": [
+   "DA_GlitterBomb19"
+  ],
+  "desc": "Khi bắt đầu mỗi giai đoạn, bao gồm cả giai đoạn này, nhận lượt đổi miễn phí, cộng thêm 1 cho mỗi Hyperpop Phấn Khích bạn có. Nhận 1 Ziggs 2 sao."
+ },
+ {
+  "apiName": "DA_Augment19_Heartsteel_BigSolo",
+  "name": "Màn Solo Đỉnh Cao",
+  "en_name": "Big Solo",
+  "traits": [
+   "DA_Heartsteel19"
+  ],
+  "desc": "Các Bias Heartsteel của bạn nhận thêm mọi hiệu ứng thưởng Heartsteel đang kích hoạt. Nhận 1 Sett, 1 Kayn và 1 Ezreal."
+ },
+ {
+  "apiName": "DA_19_HeartsteelCirclet",
+  "name": "Vòng Tròn Heartsteel",
+  "en_name": "Heartsteel Circlet",
+  "traits": [
+   "DA_Heartsteel19"
+  ],
+  "desc": "Nhận 1 Ấn Heartsteel, 1 Găng Đấu Tập và 1 K'Sante."
+ },
+ {
+  "apiName": "DA_19_HeartsteelCrown",
+  "name": "Vương Miện Heartsteel",
+  "en_name": "Heartsteel Crown",
+  "traits": [
+   "DA_Heartsteel19"
+  ],
+  "desc": "Nhận 1 Ấn Heartsteel, 1 Trái Tim Kiên Định và 1 K'Sante."
+ },
+ {
+  "apiName": "DA_19_HeartsteelPrismaticTour",
+  "name": "Heartsteel Nhạc Hội Muôn Màu",
+  "en_name": "Heartsteel Prismatic Tour",
+  "traits": [
+   "DA_Heartsteel19"
+  ],
+  "desc": "Nhận Nhiệm Vụ Kim Cương Heartsteel, 3 tướng Heartsteel, 1 Rương Trang Bị May Mắn và 7 vàng. Để các đồng đội Heartsteel gây sát thương, chặn sát thương và hồi máu khi đang kích hoạt 7 Heartsteel!"
+ },
+ {
+  "apiName": "DA_19_HeartsteelPrismaticTourPlus",
+  "name": "Heartsteel Nhạc Hội Muôn Màu+",
+  "en_name": "Heartsteel Prismatic Tour+",
+  "traits": [
+   "DA_Heartsteel19"
+  ],
+  "desc": "Nhận Nhiệm Vụ Kim Cương Heartsteel, 3 tướng Heartsteel, 3 trang bị thành phần và 2 vàng. Để các đồng minh Heartsteel gây sát thương, chặn sát thương và hồi máu khi đang kích hoạt 7 Heartsteel!"
+ },
+ {
+  "apiName": "DA_Augment19_Heartsteel_SmallSquad",
+  "name": "Biệt Đội Nhỏ",
+  "en_name": "Small Squad",
+  "traits": [
+   "DA_Heartsteel19"
+  ],
+  "desc": "Khi triển khai ít hơn tướng Heartsteel, tăng các chỉ số cộng thêm của họ thêm . Nhận 1 Sett và 1 Ezreal."
+ },
+ {
+  "apiName": "DA_Heavenscale19_TheImmortalJourney",
+  "name": "Hành Trình Bất Tử",
+  "en_name": "The Immortal Journey",
+  "traits": [
+   "DA_Heavenscale19"
+  ],
+  "desc": "Nhận 1 Xayah, 1 Ngọn Giáo Shojin và vàng."
+ },
+ {
+  "apiName": "DA_19_HitmakerCirclet",
+  "name": "Vòng Tròn Hitmaker",
+  "en_name": "Hitmaker Circlet",
+  "traits": [
+   "DA_Hitmaker19"
+  ],
+  "desc": "Nhận 1 Ấn Hitmaker, 1 Kiếm B.F. và 1 Senna."
+ },
+ {
+  "apiName": "DA_19_HitmakerCrown",
+  "name": "Vương Miện Hitmaker",
+  "en_name": "Hitmaker Crown",
+  "traits": [
+   "DA_Hitmaker19"
+  ],
+  "desc": "Nhận 1 Ấn Hitmaker, 1 Vô Cực Kiếm và 1 Senna."
+ },
+ {
+  "apiName": "DA_19_IllBeatsCirclet",
+  "name": "Vòng Tròn Illbeats",
+  "en_name": "Illbeats Circlet",
+  "traits": [
+   "DA_Illbeats19"
+  ],
+  "desc": "Nhận 1 Ấn Illbeats, 1 Nước Mắt Nữ Thần và 1 Draven."
+ },
+ {
+  "apiName": "DA_19_IllBeatsCrown",
+  "name": "Vương Miện Illbeats",
+  "en_name": "Illbeats Crown",
+  "traits": [
+   "DA_Illbeats19"
+  ],
+  "desc": "Nhận 1 Ấn Illbeats, 1 Ngọn Giáo Shojin và 1 Draven."
+ },
+ {
+  "apiName": "DA_19_IonicSparkCirclet",
+  "name": "Vòng Tròn Ionic Spark",
+  "en_name": "Ionic Spark Circlet",
+  "traits": [
+   "DA_IonicSpark19"
+  ],
+  "desc": "Nhận 1 Ấn Ionic Spark, 1 Gậy Quá Khổ và 1 Briar."
+ },
+ {
+  "apiName": "DA_19_IonicSparkCrown",
+  "name": "Vương Miện Ionic Spark",
+  "en_name": "Ionic Spark Crown",
+  "traits": [
+   "DA_IonicSpark19"
+  ],
+  "desc": "Nhận 1 Ấn Ionic Spark, 1 Áo Choàng Bạc và 1 Elise."
+ },
+ {
+  "apiName": "DA_IonicSpark19_ForeverBurningBrighter",
+  "name": "Mãi Mãi Cháy Sáng",
+  "en_name": "Forever Burning Brighter",
+  "traits": [
+   "DA_IonicSpark19"
+  ],
+  "desc": "Các tướng Ionic Spark của bạn nhận % Sức Mạnh Công Kích và Sức Mạnh Phép Thuật, tăng vĩnh viễn thêm % với mỗi món quà từ người hâm mộ. Nhận 1 Elise, 1 Yunara và 1 Annie."
+ },
+ {
+  "apiName": "DA_19_IonicSparkPrismaticTour",
+  "name": "Nhạc Hội Muôn Màu Ionic Spark",
+  "en_name": "Ionic Spark Prismatic Tour",
+  "traits": [
+   "DA_IonicSpark19"
+  ],
+  "desc": "Nhận Nhiệm Vụ Kim Cương Ionic Spark, 3 tướng Ionic Spark, 1 Rương Trang Bị May Mắn và 7 vàng. Khi 7 Ionic Spark đang kích hoạt, thu thập chữ ký album trong 10 vòng đấu, rồi triển khai 10 Ionic Spark!"
+ },
+ {
+  "apiName": "DA_19_IonicSparkPrismaticTourPlus",
+  "name": "Ionic Spark Nhạc Hội Muôn Màu+",
+  "en_name": "Ionic Spark Prismatic Tour+",
+  "traits": [
+   "DA_IonicSpark19"
+  ],
+  "desc": "Nhận Nhiệm Vụ Kim Cương Ionic Spark, 3 tướng Ionic Spark, 2 trang bị thành phần và 10 vàng. Khi kích hoạt 7 Ionic Spark, thu thập chữ ký album trong 10 vòng, sau đó triển khai 10 Ionic Spark!"
+ },
+ {
+  "apiName": "DA_IonicSpark19_LightUpTheSky",
+  "name": "Thắp Sáng Bầu Trời",
+  "en_name": "Light up the Sky",
+  "traits": [
+   "DA_IonicSpark19"
+  ],
+  "desc": "Sau mỗi giây, kẻ địch có Máu cao nhất chịu sát thương phép bằng Máu tối đa + với mỗi tướng Ionic Spark bạn đang triển khai. Nhận 1 Elise, 1 Yunara và 1 Annie."
+ },
+ {
+  "apiName": "DA_IonicSpark19_OurHeartsAligned",
+  "name": "Trái Tim Hòa Nhịp",
+  "en_name": "Our Hearts Aligned",
+  "traits": [
+   "DA_IonicSpark19"
+  ],
+  "desc": "Mỗi khi các tướng Ionic Spark tiêu hao tổng cộng Năng Lượng, họ nhận được Lá Chắn bằng Máu tối đa trong giây. Nhận 1 Elise, 1 Yunara và 1 Annie."
+ },
+ {
+  "apiName": "DA_19_JazzCirclet",
+  "name": "Vòng Tròn Jazz",
+  "en_name": "Jazz Circlet",
+  "traits": [
+   "DA_Jazz19"
+  ],
+  "desc": "Nhận 1 Ấn Jazz, 1 Cung Gỗ và 1 Bard."
+ },
+ {
+  "apiName": "DA_19_JazzCrown",
+  "name": "Vương Miện Jazz",
+  "en_name": "Jazz Crown",
+  "traits": [
+   "DA_Jazz19"
+  ],
+  "desc": "Nhận 1 Ấn Jazz, 1 Giáp Tâm Linh và 1 Galio."
+ },
+ {
+  "apiName": "DA_Jazz19_DigOnThis",
+  "name": "Tận Hưởng Nào",
+  "en_name": "Dig on This",
+  "traits": [
+   "DA_Jazz19"
+  ],
+  "desc": "Các tướng Jazz của bạn nhận thêm Máu và Khuếch Đại Sát Thương từ tộc/hệ Jazz. Nhận 1 Lucian và 1 Galio."
+ },
+ {
+  "apiName": "DA_19_KDACirclet",
+  "name": "Vòng Tròn K/DA",
+  "en_name": "K/DA Circlet",
+  "traits": [
+   "DA_KDA19"
+  ],
+  "desc": "Nhận 1 Ấn K/DA, 1 Gậy Quá Khổ và 1 Kai'Sa."
+ },
+ {
+  "apiName": "DA_19_KDACrown",
+  "name": "Vương Miện K/DA",
+  "en_name": "K/DA Crown",
+  "traits": [
+   "DA_KDA19"
+  ],
+  "desc": "Nhận 1 Ấn K/DA, 1 Gậy Quá Khổ và 1 Neeko."
+ },
+ {
+  "apiName": "DA_19_KDAPrismaticTour",
+  "name": "Nhạc Hội Muôn Màu K/DA",
+  "en_name": "K/DA Prismatic Tour",
+  "traits": [
+   "DA_KDA19"
+  ],
+  "desc": "Nhận Nhiệm Vụ Kim Cương K/DA, 3 tướng K/DA, 2 Máy Sao Chép Tí Hon, 1 Máy Sao Chép Tướng Cỡ Nhỏ và 10 vàng. Đạt cấp sao tướng K/DA!"
+ },
+ {
+  "apiName": "DA_19_KDAPrismaticTourPlus",
+  "name": "K/DA Nhạc Hội Muôn Màu+",
+  "en_name": "K/DA Prismatic Tour+",
+  "traits": [
+   "DA_KDA19"
+  ],
+  "desc": "Nhận Nhiệm Vụ Kim Cương K/DA, 3 tướng K/DA, Máy Sao Chép Tí Hon, Máy Sao Chép Tướng Cỡ Nhỏ và 6 lượt làm mới miễn phí. Đạt cấp sao tướng K/DA!"
+ },
+ {
+  "apiName": "DA_KDA19_RunningWild",
+  "name": "Tả Xung Hữu Đột",
+  "en_name": "Running Wild",
+  "traits": [
+   "DA_KDA19"
+  ],
+  "desc": "Khi Bắt Đầu Giao Tranh, tướng K/DA mạnh nhất không có trang bị của bạn sẽ nhận một trang bị khuyên dùng tạm thời và Máu. Nhận 1 Neeko và 1 Lillia."
+ },
+ {
+  "apiName": "DA_KDA19_StarPower",
+  "name": "Sức Mạnh Siêu Sao",
+  "en_name": "Star Power",
+  "traits": [
+   "DA_KDA19"
+  ],
+  "desc": "Khi bạn nâng 1 tướng K/DA lên 2 sao, nhận miễn phí 1 tướng K/DA. Nhận 1 Lillia và 1 Neeko."
+ },
+ {
+  "apiName": "DA_Augment19_Manager_ManagementTrack",
+  "name": "Tiến Trình Quản Lý",
+  "en_name": "Management Track",
+  "traits": [
+   "DA_Manager19"
+  ],
+  "desc": "Nhận 1 Ấn Quản Lý và 1 Leona. Khi tướng nhận hiệu ứng thưởng từ Quản Lý, có tỉ lệ nhận vàng. Sau khi thu được vàng từ tộc/hệ Quản Lý, nhận 1 Dr. Mundo và 1 Giáp Máu Warmog."
+ },
+ {
+  "apiName": "DA_Augment19_Manager_ManagementTrackPlus",
+  "name": "Tiến Trình Quản Lý+",
+  "en_name": "Management Track+",
+  "traits": [
+   "DA_Manager19"
+  ],
+  "desc": "Nhận 1 Ấn Quản Lý và 1 Leona. Khi tướng nhận hiệu ứng thưởng từ Quản Lý, có tỉ lệ nhận vàng. Sau khi thu được vàng từ tộc/hệ Quản Lý, nhận 1 Dr. Mundo và 1 Giáp Máu Warmog."
+ },
+ {
+  "apiName": "DA_Augment19_Manager_StakeholderMeeting",
+  "name": "Quản Lý Cổ Đông",
+  "en_name": "Stakeholder Management",
+  "traits": [
+   "DA_Manager19"
+  ],
+  "desc": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm Máu tối đa và thêm hiệu ứng thưởng từ ô. Sau vòng đấu, nhận 1 Leona và 2 tướng Phi Thường."
+ },
+ {
+  "apiName": "DA_Augment19_Manager_StakeholderMeetingLate",
+  "name": "Quản Lý Cổ Đông+",
+  "en_name": "Stakeholder Management+",
+  "traits": [
+   "DA_Manager19"
+  ],
+  "desc": "Nhận thêm 2 ô Quản Lý. Tướng Quản Lý đặt ở ô Quản Lý nhận thêm Máu tối đa và thêm hiệu ứng thưởng từ ô. Nhận 1 Leona và 2 tướng Phi Thường."
+ },
+ {
+  "apiName": "DA_19_MosherCirclet",
+  "name": "Vòng Tròn Đồ Tể",
+  "en_name": "Slayer Circlet",
+  "traits": [
+   "DA_Mosher19"
+  ],
+  "desc": "Nhận 1 Ấn Đồ Tể, 1 Giáp Lưới và 1 Briar."
+ },
+ {
+  "apiName": "DA_19_MosherCrown",
+  "name": "Vương Miện Đồ Tể",
+  "en_name": "Slayer Crown",
+  "traits": [
+   "DA_Mosher19"
+  ],
+  "desc": "Nhận 1 Ấn Đồ Tể, 1 Quyền Năng Khổng Lồ và 1 Camille."
+ },
+ {
+  "apiName": "DA_19_OceanSongCirclet",
+  "name": "Vòng Tròn Beach Pop",
+  "en_name": "Beach Pop Circlet",
+  "traits": [
+   "DA_OceanSong19"
+  ],
+  "desc": "Nhận 1 Ấn Beach Pop, 1 Găng Đấu Tập và 1 Syndra."
+ },
+ {
+  "apiName": "DA_19_OceanSongCrown",
+  "name": "Vương Miện Beach Pop",
+  "en_name": "Beach Pop Crown",
+  "traits": [
+   "DA_OceanSong19"
+  ],
+  "desc": "Nhận 1 Ấn Beach Pop, 1 Bùa Xanh và 1 Syndra."
+ },
+ {
+  "apiName": "DA_Oceansong19_EconAugment",
+  "name": "Kho Báu Được Khai Quật",
+  "en_name": "Unearthed Treasure",
+  "traits": [
+   "DA_OceanSong19"
+  ],
+  "desc": "Sau giao tranh người chơi, mỗi tướng Beach Pop khác nhau được cường hóa bởi một nhạc cụ Beach Pop có tỉ lệ tìm thấy báu vật! Nhận 1 Taric, 1 Zoe và 1 Renekton."
+ },
+ {
+  "apiName": "DA_19_PentakillCirclet",
+  "name": "Vòng Tròn Pentakill",
+  "en_name": "Pentakill Circlet",
+  "traits": [
+   "DA_Pentakill19"
+  ],
+  "desc": "Nhận 1 Ấn Pentakill, 1 Áo Choàng Bạc và 1 Viego."
+ },
+ {
+  "apiName": "DA_19_PentakillCrown",
+  "name": "Vương Miện Pentakill",
+  "en_name": "Pentakill Crown",
+  "traits": [
+   "DA_Pentakill19"
+  ],
+  "desc": "Nhận 1 Ấn Pentakill, 1 Cung Gỗ và 1 Gnar."
+ },
+ {
+  "apiName": "DA_Pentakill19_GatheringStorm",
+  "name": "Cuồng Phong Tích Tụ",
+  "en_name": "Gathering Storm",
+  "traits": [
+   "DA_Pentakill19"
+  ],
+  "desc": "Các tướng Pentakill của bạn nhận vĩnh viễn Máu mỗi khi tộc/hệ Pentakill hành quyết một kẻ địch. Nhận 1 Olaf, 1 Gnar và 1 Karthus."
+ },
+ {
+  "apiName": "DA_19_PentakillPrismaticTour",
+  "name": "Nhạc Hội Muôn Màu Pentakill",
+  "en_name": "Pentakill Prismatic Tour",
+  "traits": [
+   "DA_Pentakill19"
+  ],
+  "desc": "Nhận Nhiệm Vụ Kim Cương Pentakill, 3 tướng Pentakill, 1 Rương Trang Bị May Mắn và 7 vàng. Khi kích hoạt mốc 7 Pentakill, hãy để Lightbringer hạ gục kẻ địch và đạt cấp 10!"
+ },
+ {
+  "apiName": "DA_19_PentakillPrismaticTourPlus",
+  "name": "Pentakill Nhạc Hội Muôn Màu+",
+  "en_name": "Pentakill Prismatic Tour+",
+  "traits": [
+   "DA_Pentakill19"
+  ],
+  "desc": "Nhận Nhiệm Vụ Kim Cương Pentakill, 3 tướng Pentakill, 2 trang bị thành phần và 10 vàng. Khi kích hoạt mốc 7 Pentakill, hãy để Lightbringer hạ gục kẻ địch và đạt cấp 10!"
+ },
+ {
+  "apiName": "DA_19_RenegadeCirclet",
+  "name": "Vòng Tròn Ngoại Đạo",
+  "en_name": "Renegade Circlet",
+  "traits": [
+   "DA_Renegade19"
+  ],
+  "desc": "Nhận 1 Ấn Ngoại Đạo, 1 Găng Đấu Tập và 1 Qiyana 2 sao."
+ },
+ {
+  "apiName": "DA_19_RenegadeCrown",
+  "name": "Vương Miện Ngoại Đạo",
+  "en_name": "Renegade Crown",
+  "traits": [
+   "DA_Renegade19"
+  ],
+  "desc": "Nhận 1 Ấn Ngoại Đạo, 1 Bàn Tay Công Lý và 1 Qiyana."
+ },
+ {
+  "apiName": "DA_Renegade19_HighRolling",
+  "name": "Đặt Cược Rủi Ro",
+  "en_name": "High Rolling",
+  "traits": [
+   "DA_Renegade19"
+  ],
+  "desc": "Khi tướng Ngoại Đạo tiêu diệt kẻ địch, có cơ hội rớt ra báu vật, xác suất tăng theo Tỉ Lệ Chí Mạng. Giá trị của báu vật cũng có thể chí mạng, cho ra báu vật còn giá trị hơn. Nhận 1 Qiyana."
+ },
+ {
+  "apiName": "DA_19_SwiftstrikerCirclet",
+  "name": "Vòng Tròn Tốc Kích",
+  "en_name": "Swiftstriker Circlet",
+  "traits": [
+   "DA_Swiftstriker19"
+  ],
+  "desc": "Nhận 1 Ấn Tốc Kích, 1 Cung Gỗ và 1 Bard."
+ },
+ {
+  "apiName": "DA_19_SwiftstrikerCrown",
+  "name": "Vương Miện Tốc Kích",
+  "en_name": "Swiftstriker Crown",
+  "traits": [
+   "DA_Swiftstriker19"
+  ],
+  "desc": "Nhận 1 Ấn Tốc Kích, 1 Mũ Phù Thủy Rabadon và 1 Bard."
+ },
+ {
+  "apiName": "DA_Swiftstriker19_DeathByAThousandCuts",
+  "name": "Ngàn Nhát Cắt",
+  "en_name": "Death by a Thousand Cuts",
+  "traits": [
+   "DA_Swiftstriker19"
+  ],
+  "desc": "Sau và đòn đánh của tướng Tốc Kích, nhận 1 Gói Trang Bị Hoàn Chỉnh và Vàng. Nhận 1 Ziggs và 1 Yunara."
+ },
+ {
+  "apiName": "DA_19_TrueDamageCirclet",
+  "name": "Vòng Tròn True Damage",
+  "en_name": "True Damage Circlet",
+  "traits": [
+   "DA_TrueDamage19"
+  ],
+  "desc": "Nhận 1 Ấn True Damage, 1 Đai Khổng Lồ và 1 Ekko."
+ },
+ {
+  "apiName": "DA_19_TrueDamageCrown",
+  "name": "Vương Miện True Damage",
+  "en_name": "True Damage Crown",
+  "traits": [
+   "DA_TrueDamage19"
+  ],
+  "desc": "Nhận 1 Ấn True Damage, 1 Vô Cực Kiếm và 1 Senna."
+ },
+ {
+  "apiName": "DA_TrueDamage19_PainIntoPassion",
+  "name": "Đau Thương Hóa Đam Mê",
+  "en_name": "Pain into Passion",
+  "traits": [
+   "DA_TrueDamage19"
+  ],
+  "desc": "Ở Mặt A, tướng True Damage nhận % Tốc Độ Đánh và Máu cho mỗi Hào Nhoáng thu thập được. Ở Mặt B, nhận Vàng sau khi thua giao tranh. Nhận 1 Kennen, 1 Qiyana và 1 Senna."
+ },
+ {
+  "apiName": "DA_19_TrueDamagePrismaticTour",
+  "name": "True Damage Nhạc Hội Muôn Màu",
+  "en_name": "True Damage Prismatic Tour",
+  "traits": [
+   "DA_TrueDamage19"
+  ],
+  "desc": "Nhận Nhiệm Vụ Kim Cương True Damage, 3 tướng True Damage, 3 trang bị thành phần và 2 vàng. Đạt đúng chuỗi thắng và thua với 5 tướng True Damage được kích hoạt!"
+ },
+ {
+  "apiName": "DA_Classical19_CombatAugment",
+  "name": "Lưu Danh Nhà Hát",
+  "en_name": "Immortalized in Theater",
+  "traits": [
+   "DA_Virtuosos19"
+  ],
+  "desc": "đồng minh đầu tiên bị hạ gục trong mỗi giao tranh sẽ hóa thành tượng. Khi các bức tượng bị phá hủy, chúng Mê Hoặc kẻ địch liền kề trong giây. Nhận 1 Katarina và 1 Renata Glasc."
+ },
+ {
+  "apiName": "DA_19_VirtuososCirclet",
+  "name": "Vòng Tròn Cổ Điển",
+  "en_name": "Classical Circlet",
+  "traits": [
+   "DA_Virtuosos19"
+  ],
+  "desc": "Nhận 1 Ấn Cổ Điển, 1 Nước Mắt Nữ Thần và 1 Renata 2 sao."
+ },
+ {
+  "apiName": "DA_19_VirtuososCrown",
+  "name": "Vương Miện Cổ Điển",
+  "en_name": "Classical Crown",
+  "traits": [
+   "DA_Virtuosos19"
+  ],
+  "desc": "Nhận 1 Ấn Cổ Điển, 1 Thú Tượng Thạch Giáp và 1 Nasus."
+ }
+]
